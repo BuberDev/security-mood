@@ -1,0 +1,515 @@
+{
+  "version": 1,
+  "topicKey": "identity-theft-recovery-steps",
+  "slug": "identity-theft-recovery-steps",
+  "status": "published",
+  "categoryId": "cyber-shield",
+  "publishedAt": "2026-11-17",
+  "updatedAt": "2026-11-17",
+  "heroImage": "/images/blog/editorial/passkeys-hardware-keys-hero.webp",
+  "author": {
+    "name": "Security Mood Research Desk",
+    "role": {
+      "en": "Security and resilience editorial team",
+      "pl": "Redakcja bezpieczeństwa i odporności"
+    },
+    "credentials": {
+      "en": "Guidance reviewed against public-agency sources.",
+      "pl": "Porady zweryfikowane na podstawie źródeł instytucji publicznych."
+    }
+  },
+  "internalLinks": [
+    {
+      "href": "/blog",
+      "label": {
+        "en": "Explore security guides",
+        "pl": "Przeglądaj poradniki bezpieczeństwa"
+      }
+    },
+    {
+      "href": "/favorites",
+      "label": {
+        "en": "View saved resources and products",
+        "pl": "Zobacz zapisane materiały i produkty"
+      }
+    },
+    {
+      "href": "/landing",
+      "label": {
+        "en": "Explore Security Mood",
+        "pl": "Poznaj Security Mood"
+      }
+    }
+  ],
+  "productIds": [
+    "hardware-security-key"
+  ],
+  "locales": {
+    "en": {
+      "title": "Identity Theft Recovery: A Practical Checklist for Accounts, Records and Reports",
+      "excerpt": "A prioritized recovery plan for stopping misuse, disputing fraudulent accounts, reporting identity theft and keeping evidence organized, with separate guidance for Poland and the United States.",
+      "heroAlt": "Security keys used to protect online account access",
+      "quickAnswer": "Contact the affected bank or company immediately using a verified number, report the fraud and ask it to secure the account. Protect your email and other essential logins, then check financial records for unfamiliar accounts. Report the theft through the appropriate local channels, dispute each fraudulent item and keep a dated record of every contact and response.",
+      "keyTakeaways": [
+        "Start with the institution where fraud is happening and the email account that controls password resets.",
+        "A fraudulent new account and an unauthorized charge on an existing account both need a specific dispute and written follow-up.",
+        "Polish PESEL reservation and US credit freezes operate in different systems; neither replaces checking existing accounts.",
+        "Keep copies, case numbers and deadlines until corrections have been confirmed and checked again."
+      ],
+      "methodology": "The editorial team reviewed guidance from the US FTC and Consumer Financial Protection Bureau, Poland’s government services and CERT Polska. Sources were accessed on 2026-12-04; the requested publication and update date is 2026-11-17, so readers should note that the source review occurred after that date. Jurisdiction-specific measures are labeled, and practical sequencing and recordkeeping suggestions are editorial guidance. No products were tested for this article.",
+      "sections": [
+        {
+          "id": "contain",
+          "heading": "1. Stop active misuse and secure essential accounts",
+          "answer": "Contact each affected bank, card issuer or company immediately through a number you independently verify. Identify the transactions or accounts you do not recognize, ask its fraud team to secure them, and protect the email account used to reset your other passwords.",
+          "paragraphs": [
+            "Begin with money or access that is at risk now. Use the number on your card, an existing statement or the institution’s official app or website, rather than a number supplied in an unexpected message. Tell the fraud team when you discovered the problem and distinguish an unfamiliar transaction on your own account from an entirely new account you never opened. Ask what immediate restrictions are appropriate, whether cards or credentials must be replaced, and how to submit the formal dispute.",
+            "Write down the case number, the date and time, the person or team you reached, and the next step they promised. Ask for written confirmation and the deadline or expected date for a response. If more than one institution is involved, contact each separately; one notification should not be assumed to reach the others. Continue to check legitimate accounts for activity while the investigation is open.",
+            "From a device you trust, change the password for your primary email first, then for financial accounts and any account that reused a compromised password. Review recovery addresses, phone numbers, signed-in devices and forwarding rules; remove changes you do not recognize. Enable multifactor authentication where available and keep recovery methods accessible to you. A compatible hardware security key can be one option for protecting supported accounts, but it does not reverse fraud or replace a recovery plan.",
+            "If you suspect your phone number has been taken over, contact your mobile provider using a verified channel and ask it to secure the number. If you suspect malware or remote access, stop using the affected device for sensitive logins until it has been checked and secured. Preserve relevant messages or screenshots before deleting anything, without forwarding passwords or one-time codes."
+          ],
+          "bullets": [
+            "Record the exact transaction, account reference, amount and discovery date.",
+            "Ask whether to freeze, close or replace the affected account or card.",
+            "Change reused passwords and check recovery settings.",
+            "Never move money to a supposed safe account because an unexpected caller instructs you to."
+          ],
+          "image": {
+            "src": "/images/blog/editorial/passkeys-hardware-keys-setup.webp",
+            "alt": "Security key associated with online account setup",
+            "caption": "After securing affected accounts, review sign-in and recovery methods for the accounts you still control."
+          },
+          "sourceIds": [
+            "ftc-steps",
+            "cfpb-victim"
+          ],
+          "productId": "hardware-security-key"
+        },
+        {
+          "id": "records",
+          "heading": "2. Find fraudulent accounts and correct financial records",
+          "answer": "Review statements, notices and available credit records for unfamiliar accounts, inquiries, addresses and debts. Dispute each suspected fraudulent item with the company involved and, where applicable, the credit reporting organization; request written confirmation and check that the correction appears.",
+          "paragraphs": [
+            "Make a list of every suspicious item, including the institution, account or reference number, balance, date and source of the information. Check bank and card statements, loan correspondence, collection notices and account-opening messages. An unfamiliar bill or credit entry deserves investigation even if you have not lost money from an existing account. A record that looks unfamiliar is not automatically fraud: ask the company for enough information to identify it before drawing a conclusion.",
+            "For a new account you did not open, contact the provider’s fraud department. State clearly that you did not authorize the account, ask it to close or secure the account and explain its dispute process. Request written confirmation of its findings and any correction it makes. For an unauthorized charge on an account that belongs to you, identify the individual transaction and follow the institution’s process for that transaction. Ask about applicable deadlines immediately; they vary by payment method and jurisdiction.",
+            "In the United States, obtain reports from all three nationwide credit reporting companies and examine each separately. IdentityTheft.gov explains how to request a block of identity-theft information using an FTC Identity Theft Report and proof of identity. The CFPB also recommends disputing an error with the credit reporting company and the business that supplied it. Identify each entry, explain why it is wrong, request a correction or removal, and include copies of supporting documents. Keep the originals and proof of delivery.",
+            "In Poland, request and review the financial and credit information available to you through the relevant institutions, and challenge an unknown obligation directly with the lender or other provider. Ask where the disputed information has been reported and how to request its correction. The US FTC report and US credit-bureau procedures do not automatically apply in Poland. If a collector contacts you, dispute the specific debt with the collector and the purported creditor; retain the correspondence and seek local advice if court documents arrive."
+          ],
+          "bullets": [
+            "Compare the records from different providers; one report may not contain every account.",
+            "Send copies of evidence through the recipient’s verified dispute channel.",
+            "Recheck the corrected record after the provider’s response and record any remaining discrepancy."
+          ],
+          "table": {
+            "headers": [
+              "Finding",
+              "First contact",
+              "Ask for"
+            ],
+            "rows": [
+              [
+                "Unknown charge on your account",
+                "Bank or card issuer",
+                "A transaction dispute and confirmation of protective steps"
+              ],
+              [
+                "Account or loan you did not open",
+                "Provider’s fraud department",
+                "Account closure or restriction, investigation and written outcome"
+              ],
+              [
+                "Incorrect credit-record entry",
+                "Relevant reporting organization and data provider",
+                "Correction or removal, with the result in writing"
+              ]
+            ]
+          },
+          "sourceIds": [
+            "ftc-steps",
+            "cfpb-dispute",
+            "cfpb-victim"
+          ]
+        },
+        {
+          "id": "protections",
+          "heading": "3. Add the right protection for your jurisdiction",
+          "answer": "Use the identity or credit protections available where you live, while continuing to monitor existing accounts. In Poland, eligible adults can reserve their PESEL; in the United States, a fraud alert or credit freeze can help protect against certain new credit applications.",
+          "paragraphs": [
+            "In Poland, an adult with a PESEL can reserve it free of charge through the government service or at a municipal office. The reservation can also be lifted, including for a specified period. Financial institutions must check the reservation for covered transactions such as credit or loan agreements. Check your status before a transaction for which a reservation may matter, and follow the official instructions if you need to lift it temporarily.",
+            "A PESEL reservation has a defined scope: it does not undo an existing fraudulent contract, secure your email or prevent every kind of misuse. If personal data including the series and number of a Polish identity card have been misused, the government provides a separate procedure to report suspected unauthorized use and invalidate the card. The authority may request information supporting the suspicion. For adults, that report also results in PESEL reservation; follow the current official instructions for the available submission methods and obtain a replacement document as needed.",
+            "In the United States, an initial fraud alert is free and lasts one year; contacting one of the three nationwide credit bureaus is enough to initiate notification to the other two. An eligible identity-theft victim can request an extended alert. A credit freeze restricts access to the credit file and is placed separately with each bureau; it remains until lifted or removed. A freeze can make opening some new credit accounts harder, but it does not stop unauthorized activity on an existing account.",
+            "Choose based on your circumstances: an alert asks creditors to verify identity, while a freeze restricts access to the file. You may need to lift a freeze when applying for credit. Keep any credentials or confirmation details securely, and verify current requirements directly with the relevant organization."
+          ],
+          "table": {
+            "headers": [
+              "Measure",
+              "Where",
+              "Important limit"
+            ],
+            "rows": [
+              [
+                "PESEL reservation",
+                "Poland",
+                "Applies to specified uses; does not resolve existing fraud."
+              ],
+              [
+                "Fraud alert",
+                "United States",
+                "Prompts identity verification; does not freeze the file."
+              ],
+              [
+                "Credit freeze",
+                "United States",
+                "Restricts credit-file access; does not secure existing accounts."
+              ]
+            ]
+          },
+          "sourceIds": [
+            "gov-pesel",
+            "gov-id",
+            "ftc-steps",
+            "cfpb-victim"
+          ]
+        },
+        {
+          "id": "report",
+          "heading": "4. Report the theft and preserve evidence",
+          "answer": "Report identity theft to the appropriate authorities and retain the resulting reference numbers or reports. In the United States, IdentityTheft.gov can create an FTC Identity Theft Report; in Poland, report suspected crime to police and consider reporting the related cyber incident to CERT Polska.",
+          "paragraphs": [
+            "Prepare a concise timeline: when you learned of the incident, what information or accounts were affected, what you observed, and which actions you have already taken. Keep the original messages, notices, statements and relevant screenshots where practical. Note full dates and preserve the context around suspicious communications, but do not send passwords, authentication codes or unnecessary identity documents to an unverified recipient.",
+            "In the United States, submit the facts to IdentityTheft.gov to obtain an FTC Identity Theft Report and recovery plan. Save the report and instructions. If you do not create an account, the FTC says to print or save them before leaving the page. A police report can also be useful: bring identification, proof of address and evidence such as notices or statements, and ask for a copy. Requirements and reporting options may vary locally.",
+            "In Poland, report suspected criminal use to the police and keep the case reference and any confirmation. If the incident involved phishing or another cyber threat, CERT Polska accepts voluntary incident reports through its reporting form. A CERT report is useful for reporting the cyber incident; it does not replace contacting your bank, disputing a debt or notifying the police. Use the official government procedure separately if you need to report misuse of identity-card data and invalidate the card.",
+            "Share only the information needed for each report and use a verified channel. Store sensitive evidence in a protected location, keep backups, and maintain an index so you can find the right document without sending the entire file to every organization."
+          ],
+          "bullets": [
+            "Preserve the original notice or message and record when you received it.",
+            "Save the report, reference number, submission confirmation and copies of attachments.",
+            "Record which organization received which documents."
+          ],
+          "sourceIds": [
+            "ftc-steps",
+            "cfpb-victim",
+            "cert-report",
+            "gov-id"
+          ]
+        },
+        {
+          "id": "follow-up",
+          "heading": "5. Track disputes until recovery is confirmed",
+          "answer": "Maintain a recovery log for every affected account and dispute, with the contact, case number, evidence sent, expected response and next review date. Recheck statements and corrected records after each decision, and follow up on missing responses or recurring fraudulent entries.",
+          "paragraphs": [
+            "Treat recovery as a sequence of separate cases rather than a single report. A simple table can contain the organization, issue, date reported, case number, requested remedy, documents sent, response received and next action. Set a reminder for each promised response date. If an organization requires a particular form or identity verification, record exactly what it requests and use its verified submission route.",
+            "When a provider says the issue is resolved, ask what it corrected and request the outcome in writing. Compare that outcome with the account statement or credit record later. If an entry returns, send a copy of the earlier confirmation with your new dispute and ask why it reappeared. Do not assume that closing an account automatically removes every related record, or that correcting one reporting organization updates all others.",
+            "Escalate an unresolved case through the organization’s formal complaint process and the appropriate regulator or consumer assistance body for your jurisdiction. If you receive legal papers, respond by the stated deadline and seek qualified local help; a routine customer-service dispute may not stop a separate legal process. Keep a note of expenses and time spent, without assuming that every cost will be reimbursed.",
+            "Continue checking statements, mail, account security notices and relevant credit records after the immediate problem is contained. Choose a regular review schedule you can maintain and make another check after important corrections. Keep the evidence and confirmation letters securely for future reference. Recovery is more credible when the fraudulent account is closed or corrected, related records have been checked, and outstanding disputes have a documented outcome."
+          ],
+          "image": {
+            "src": "/images/blog/editorial/passkeys-hardware-keys-recovery.webp",
+            "alt": "Security key associated with account recovery",
+            "caption": "Keep recovery methods and dispute records available while you verify each correction."
+          },
+          "sourceIds": [
+            "ftc-steps",
+            "cfpb-dispute",
+            "cfpb-victim"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Should I wait for a police report before contacting my bank?",
+          "answer": "No. Contact the affected institution promptly and ask it to secure the account and explain its dispute process. Provide a report later if the institution requests one."
+        },
+        {
+          "question": "Does a credit freeze fix fraudulent transactions already on my account?",
+          "answer": "No. A US credit freeze restricts access to your credit file; report and dispute existing unauthorized transactions with the relevant institution separately."
+        },
+        {
+          "question": "Does reserving PESEL cancel a fraudulent loan in Poland?",
+          "answer": "No. PESEL reservation is a preventive measure for specified uses. Contact the lender, dispute the obligation and follow the relevant reporting and correction procedures."
+        },
+        {
+          "question": "What should I keep after a dispute is resolved?",
+          "answer": "Keep the case number, your submission, supporting documents, delivery confirmation and the written outcome. Check the relevant account or record again and retain the confirmation in case the entry reappears."
+        }
+      ],
+      "sources": [
+        {
+          "id": "ftc-steps",
+          "title": "Identity Theft Recovery Steps",
+          "publisher": "Federal Trade Commission",
+          "url": "https://www.identitytheft.gov/Steps",
+          "accessedAt": "2026-12-04"
+        },
+        {
+          "id": "cfpb-victim",
+          "title": "What do I do if I am a victim of identity theft?",
+          "publisher": "Consumer Financial Protection Bureau",
+          "url": "https://www.consumerfinance.gov/ask-cfpb/what-do-i-do-if-i-am-a-victim-of-identity-theft-en-31/",
+          "accessedAt": "2026-12-04"
+        },
+        {
+          "id": "cfpb-dispute",
+          "title": "How do I dispute an error on my credit report?",
+          "publisher": "Consumer Financial Protection Bureau",
+          "url": "https://www.consumerfinance.gov/ask-cfpb/how-do-i-dispute-an-error-on-my-credit-report-en-314/",
+          "accessedAt": "2026-12-04"
+        },
+        {
+          "id": "gov-pesel",
+          "title": "Zastrzeż swój numer PESEL lub cofnij zastrzeżenie",
+          "publisher": "Gov.pl",
+          "url": "https://www.gov.pl/web/gov/zastrzez-swoj-numer-pesel-lub-cofnij-zastrzezenie/",
+          "accessedAt": "2026-12-04"
+        },
+        {
+          "id": "gov-id",
+          "title": "Zgłoś nieuprawnione wykorzystanie swoich danych osobowych — unieważnij dowód",
+          "publisher": "Gov.pl",
+          "url": "https://www.gov.pl/web/gov/zglos-nieuprawnione-wykorzystanie-swoich-danych-osobowych-kradziez-tozsamosci--uniewaznij-dowod",
+          "accessedAt": "2026-12-04"
+        },
+        {
+          "id": "cert-report",
+          "title": "Zgłoszenie incydentu",
+          "publisher": "CERT Polska",
+          "url": "https://wiedza.cert.pl/obsluga-incydentow/zgloszenie/zgloszenie-incydentu/",
+          "accessedAt": "2026-12-04"
+        }
+      ]
+    },
+    "pl": {
+      "title": "Kradzież tożsamości: praktyczna lista działań po wykryciu oszustwa",
+      "excerpt": "Uporządkowany plan zabezpieczenia kont, zakwestionowania nieznanych zobowiązań, zgłoszenia kradzieży tożsamości i gromadzenia dowodów, z rozróżnieniem procedur polskich i amerykańskich.",
+      "heroAlt": "Klucze bezpieczeństwa służące do ochrony dostępu do kont internetowych",
+      "quickAnswer": "Niezwłocznie skontaktuj się z bankiem lub firmą, której dotyczy oszustwo, korzystając ze sprawdzonego numeru. Zgłoś problem i poproś o zabezpieczenie konta. Chroń pocztę oraz pozostałe ważne loginy, sprawdź dokumenty finansowe i nieznane zobowiązania. Zgłoś sprawę odpowiednim instytucjom, zakwestionuj każdy fałszywy wpis i zapisuj daty kontaktów oraz odpowiedzi.",
+      "keyTakeaways": [
+        "Najpierw skontaktuj się z instytucją, w której trwa oszustwo, i zabezpiecz pocztę służącą do odzyskiwania haseł.",
+        "Nieznane konto oraz nieautoryzowana transakcja na własnym koncie wymagają osobnego zgłoszenia i pisemnego potwierdzenia.",
+        "Polskie zastrzeżenie PESEL i amerykańskie zamrożenie raportu kredytowego działają w różnych systemach; żadne nie zastępuje kontroli istniejących rachunków.",
+        "Zachowuj kopie, numery spraw i terminy aż do potwierdzenia oraz ponownego sprawdzenia poprawek."
+      ],
+      "methodology": "Redakcja przeanalizowała wskazówki amerykańskich FTC i Consumer Financial Protection Bureau, polskich serwisów rządowych oraz CERT Polska. Źródła sprawdzono 2026-12-04; wskazana data publikacji i aktualizacji to 2026-11-17, a więc przegląd źródeł nastąpił później. Oznaczamy działania właściwe dla danej jurysdykcji; kolejność czynności i sposób prowadzenia notatek są rekomendacjami redakcji. Na potrzeby artykułu nie testowano produktów.",
+      "sections": [
+        {
+          "id": "contain",
+          "heading": "1. Zatrzymaj oszustwo i zabezpiecz najważniejsze konta",
+          "answer": "Niezwłocznie skontaktuj się z bankiem, wydawcą karty lub firmą, której dotyczy problem, używając samodzielnie sprawdzonego numeru. Wskaż nieznane transakcje albo konta, poproś dział bezpieczeństwa o ich zabezpieczenie i odzyskaj kontrolę nad pocztą służącą do resetowania haseł.",
+          "paragraphs": [
+            "Zacznij od pieniędzy i dostępu, które są obecnie zagrożone. Skorzystaj z numeru na karcie, wcześniejszym wyciągu albo w oficjalnej aplikacji lub na stronie instytucji. Nie oddzwaniaj bez sprawdzenia na numer z niespodziewanej wiadomości. Wyjaśnij działowi bezpieczeństwa, kiedy odkryto problem, i rozróżnij nieznaną transakcję na swoim rachunku od nowego konta, którego nigdy nie zakładano. Zapytaj o blokadę, wymianę karty lub danych dostępowych oraz sposób złożenia formalnej reklamacji.",
+            "Zapisz numer sprawy, datę i godzinę rozmowy, nazwę działu oraz uzgodniony następny krok. Poproś o pisemne potwierdzenie i termin lub przewidywaną datę odpowiedzi. Jeśli problem dotyczy kilku instytucji, skontaktuj się z każdą osobno. Nie zakładaj, że jedno zgłoszenie dotrze do pozostałych. W trakcie wyjaśniania sprawy nadal sprawdzaj swoje prawidłowe rachunki.",
+            "Na zaufanym urządzeniu zmień najpierw hasło do głównej poczty, następnie do usług finansowych i innych kont, w których używano przejętego hasła. Sprawdź adresy i numery odzyskiwania, zalogowane urządzenia oraz reguły przekazywania wiadomości. Usuń nieznane zmiany. Włącz uwierzytelnianie wieloskładnikowe tam, gdzie jest dostępne, i zadbaj o własny dostęp do metod odzyskiwania. Sprzętowy klucz bezpieczeństwa może chronić obsługujące go konta, ale nie cofa skutków oszustwa ani nie zastępuje planu odzyskiwania.",
+            "Jeśli podejrzewasz przejęcie numeru telefonu, skontaktuj się z operatorem przez sprawdzony kanał i poproś o jego zabezpieczenie. Jeśli podejrzewasz złośliwe oprogramowanie lub zdalny dostęp, nie używaj danego urządzenia do wrażliwych logowań, dopóki nie zostanie sprawdzone i zabezpieczone. Przed usunięciem wiadomości zachowaj potrzebne dowody, ale nie przekazuj nikomu haseł ani kodów jednorazowych."
+          ],
+          "bullets": [
+            "Zapisz transakcję, numer sprawy lub rachunku, kwotę i datę wykrycia.",
+            "Zapytaj, czy należy zablokować lub zamknąć konto albo wymienić kartę.",
+            "Zmień powtarzane hasła i sprawdź ustawienia odzyskiwania.",
+            "Nie przelewaj pieniędzy na rzekomo bezpieczny rachunek na polecenie osoby, która niespodziewanie zadzwoniła."
+          ],
+          "image": {
+            "src": "/images/blog/editorial/passkeys-hardware-keys-setup.webp",
+            "alt": "Klucz bezpieczeństwa związany z konfiguracją dostępu do konta",
+            "caption": "Po zabezpieczeniu zagrożonych kont sprawdź metody logowania i odzyskiwania dostępu do pozostałych usług."
+          },
+          "sourceIds": [
+            "ftc-steps",
+            "cfpb-victim"
+          ],
+          "productId": "hardware-security-key"
+        },
+        {
+          "id": "records",
+          "heading": "2. Znajdź fałszywe konta i popraw dane finansowe",
+          "answer": "Przejrzyj wyciągi, korespondencję i dostępne informacje kredytowe pod kątem nieznanych kont, zapytań, adresów i długów. Zakwestionuj każdy podejrzany wpis u właściwej firmy oraz, gdy to potrzebne, w instytucji prowadzącej rejestr. Poproś o pisemną odpowiedź i sprawdź poprawkę.",
+          "paragraphs": [
+            "Sporządź listę podejrzanych pozycji: nazwę instytucji, numer konta lub sprawy, kwotę, datę i źródło informacji. Przejrzyj wyciągi bankowe i kartowe, korespondencję o pożyczkach, wezwania do zapłaty oraz wiadomości o otwarciu kont. Nieznany rachunek lub wpis kredytowy wymaga wyjaśnienia również wtedy, gdy z istniejącego konta nie zniknęły pieniądze. Nie każdy nierozpoznany wpis musi oznaczać oszustwo; poproś firmę o informacje pozwalające go zidentyfikować.",
+            "W przypadku nowego konta, którego nie zakładano, skontaktuj się z działem bezpieczeństwa dostawcy. Wyraźnie oświadcz, że nie wyrażono zgody na jego otwarcie, i poproś o zamknięcie lub zabezpieczenie konta oraz opis procedury reklamacyjnej. Zażądaj pisemnej informacji o ustaleniach i wprowadzonych poprawkach. Jeżeli nieautoryzowana jest konkretna transakcja na Twoim rachunku, wskaż ją osobno i postępuj zgodnie z procedurą danej instytucji. Od razu zapytaj o terminy, ponieważ zależą od rodzaju płatności i jurysdykcji.",
+            "W Polsce sprawdź dostępne informacje finansowe i kredytowe we właściwych instytucjach, a nieznane zobowiązanie zakwestionuj bezpośrednio u kredytodawcy lub innego usługodawcy. Zapytaj, gdzie przekazano sporne dane i jak wystąpić o ich poprawienie. Jeśli odezwie się windykator, zakwestionuj konkretny dług zarówno u niego, jak i u wskazanego wierzyciela. Zachowuj korespondencję; po otrzymaniu pism sądowych poszukaj lokalnej pomocy i pilnuj podanych terminów.",
+            "W Stanach Zjednoczonych sprawdź raporty wszystkich trzech ogólnokrajowych biur kredytowych. IdentityTheft.gov opisuje blokowanie informacji wynikających z kradzieży tożsamości przy użyciu raportu FTC i potwierdzenia tożsamości. CFPB zaleca również zgłoszenie błędu zarówno biuru, jak i firmie, która przekazała dane. Wskaż każdy wpis, wyjaśnij błąd, zażądaj poprawy lub usunięcia i dołącz kopie dowodów. Zachowaj oryginały oraz potwierdzenie wysłania. Te amerykańskie procedury nie obowiązują automatycznie w Polsce."
+          ],
+          "bullets": [
+            "Porównaj informacje od różnych dostawców; jeden raport może nie obejmować wszystkich kont.",
+            "Wysyłaj kopie dowodów sprawdzonym kanałem reklamacyjnym.",
+            "Po odpowiedzi instytucji ponownie sprawdź poprawiony wpis i zapisz pozostałe rozbieżności."
+          ],
+          "table": {
+            "headers": [
+              "Ustalenie",
+              "Pierwszy kontakt",
+              "O co poprosić"
+            ],
+            "rows": [
+              [
+                "Nieznana transakcja na własnym rachunku",
+                "Bank lub wydawca karty",
+                "Reklamację transakcji i potwierdzenie zabezpieczeń"
+              ],
+              [
+                "Konto lub pożyczka, których nie otwierano",
+                "Dział bezpieczeństwa dostawcy",
+                "Zamknięcie lub ograniczenie dostępu, wyjaśnienie i pisemny wynik"
+              ],
+              [
+                "Błędny wpis w danych kredytowych",
+                "Właściwa instytucja prowadząca dane i podmiot, który je przekazał",
+                "Poprawienie lub usunięcie wpisu oraz pisemną odpowiedź"
+              ]
+            ]
+          },
+          "sourceIds": [
+            "ftc-steps",
+            "cfpb-dispute",
+            "cfpb-victim"
+          ]
+        },
+        {
+          "id": "protections",
+          "heading": "3. Wybierz zabezpieczenie właściwe dla kraju",
+          "answer": "Skorzystaj z ochrony tożsamości lub danych kredytowych dostępnej w kraju zamieszkania i nadal kontroluj istniejące rachunki. W Polsce uprawniona osoba pełnoletnia może zastrzec PESEL; w USA alert o oszustwie lub zamrożenie raportu mogą utrudnić część nowych wniosków kredytowych.",
+          "paragraphs": [
+            "W Polsce pełnoletnia osoba mająca PESEL może bezpłatnie zastrzec go w usłudze rządowej lub w urzędzie gminy. Zastrzeżenie można cofnąć, także na określony czas. Instytucje finansowe mają obowiązek sprawdzać status przy określonych czynnościach, takich jak zawieranie umów kredytu lub pożyczki. Przed czynnością, na którą może wpływać zastrzeżenie, sprawdź swój status i w razie potrzeby postępuj według oficjalnych instrukcji czasowego cofnięcia.",
+            "Zastrzeżenie PESEL ma określony zakres: nie unieważnia istniejącej fałszywej umowy, nie zabezpiecza poczty i nie zapobiega każdemu nadużyciu. Jeżeli nieuprawnienie wykorzystano dane osobowe obejmujące serię i numer polskiego dowodu, istnieje odrębna procedura zgłoszenia podejrzenia i unieważnienia dokumentu. Urzędnik może poprosić o informacje uprawdopodobniające zdarzenie. Zgłoszenie osoby pełnoletniej powoduje również zastrzeżenie PESEL. Sprawdź aktualne oficjalne sposoby złożenia zgłoszenia i w razie potrzeby wyrób nowy dokument.",
+            "W USA początkowy alert o oszustwie jest bezpłatny i trwa rok. Wystarczy skontaktować się z jednym z trzech ogólnokrajowych biur kredytowych, które powiadomi pozostałe. Osoba spełniająca warunki po kradzieży tożsamości może wnioskować o alert rozszerzony. Zamrożenie ogranicza dostęp do danych kredytowych i należy je założyć osobno w każdym biurze; pozostaje aktywne do cofnięcia lub zniesienia. Może utrudnić otwarcie części nowych kont kredytowych, ale nie zatrzyma nieautoryzowanych działań na istniejącym rachunku.",
+            "Dobierz rozwiązanie do sytuacji: alert skłania kredytodawcę do weryfikacji tożsamości, a zamrożenie ogranicza dostęp do raportu. Przy ubieganiu się o kredyt może być konieczne czasowe cofnięcie zamrożenia. Bezpiecznie przechowuj dane potrzebne do zarządzania ochroną i sprawdzaj aktualne wymagania bezpośrednio u właściwej instytucji."
+          ],
+          "table": {
+            "headers": [
+              "Zabezpieczenie",
+              "Kraj",
+              "Ważne ograniczenie"
+            ],
+            "rows": [
+              [
+                "Zastrzeżenie PESEL",
+                "Polska",
+                "Dotyczy określonych zastosowań; nie rozwiązuje istniejącego oszustwa."
+              ],
+              [
+                "Alert o oszustwie",
+                "USA",
+                "Służy weryfikacji tożsamości; nie zamraża raportu."
+              ],
+              [
+                "Zamrożenie raportu kredytowego",
+                "USA",
+                "Ogranicza dostęp do danych; nie zabezpiecza istniejących kont."
+              ]
+            ]
+          },
+          "sourceIds": [
+            "gov-pesel",
+            "gov-id",
+            "ftc-steps",
+            "cfpb-victim"
+          ]
+        },
+        {
+          "id": "report",
+          "heading": "4. Zgłoś kradzież i zabezpiecz dowody",
+          "answer": "Zgłoś kradzież tożsamości właściwym instytucjom i zachowaj numery spraw oraz otrzymane potwierdzenia. W Polsce zawiadom policję o podejrzeniu przestępstwa, a powiązany incydent internetowy możesz zgłosić do CERT Polska. W USA raport FTC można uzyskać przez IdentityTheft.gov.",
+          "paragraphs": [
+            "Przygotuj krótką chronologię: kiedy dowiedziano się o zdarzeniu, jakich danych lub kont dotyczy, co zaobserwowano i jakie kroki już podjęto. W miarę możliwości zachowaj oryginalne wiadomości, zawiadomienia, wyciągi i zrzuty ekranu. Zapisuj pełne daty oraz kontekst podejrzanej korespondencji. Nie wysyłaj jednak haseł, kodów uwierzytelniających ani niepotrzebnych kopii dokumentów niezweryfikowanemu odbiorcy.",
+            "W Polsce zawiadom policję o podejrzeniu wykorzystania danych w przestępstwie. Zachowaj numer sprawy i otrzymane potwierdzenie. Jeżeli zdarzenie wiązało się z phishingiem lub innym zagrożeniem internetowym, CERT Polska przyjmuje dobrowolne zgłoszenia incydentów przez formularz. Zgłoszenie do CERT pomaga przekazać informację o incydencie, ale nie zastępuje kontaktu z bankiem, reklamacji długu ani zawiadomienia policji. Oddzielnie skorzystaj z procedury rządowej, jeśli chcesz zgłosić wykorzystanie danych dowodu i unieważnić dokument.",
+            "W Stanach Zjednoczonych przekaż informacje przez IdentityTheft.gov, aby otrzymać raport FTC i plan odzyskiwania. Zapisz raport i instrukcje. FTC wskazuje, że osoba, która nie zakłada konta w serwisie, powinna je wydrukować lub zapisać przed opuszczeniem strony. Przydatny może być również raport policyjny: zabierz dokument tożsamości, potwierdzenie adresu i dowody, na przykład wezwania lub wyciągi, oraz poproś o kopię. Lokalne wymagania i sposoby zgłaszania mogą się różnić.",
+            "Każdej instytucji przekazuj tylko informacje potrzebne do danej sprawy i korzystaj ze sprawdzonego kanału. Chroń dokumenty, przygotuj ich kopię zapasową i prowadź prosty spis, aby znaleźć właściwy dowód bez wysyłania całego zbioru każdemu odbiorcy."
+          ],
+          "bullets": [
+            "Zachowaj oryginalne zawiadomienie lub wiadomość i zapisz datę otrzymania.",
+            "Zapisz zgłoszenie, numer sprawy, potwierdzenie wysłania i kopie załączników.",
+            "Odnotuj, jakie dokumenty otrzymała każda instytucja."
+          ],
+          "sourceIds": [
+            "ftc-steps",
+            "cfpb-victim",
+            "cert-report",
+            "gov-id"
+          ]
+        },
+        {
+          "id": "follow-up",
+          "heading": "5. Prowadź sprawy aż do potwierdzenia poprawek",
+          "answer": "Dla każdego konta i każdej reklamacji prowadź rejestr obejmujący kontakt, numer sprawy, wysłane dowody, oczekiwaną odpowiedź i datę kolejnej kontroli. Po decyzji sprawdź wyciągi oraz poprawione dane i ponów kontakt, jeśli odpowiedź nie nadejdzie albo fałszywy wpis powróci.",
+          "paragraphs": [
+            "Traktuj odzyskiwanie jako kilka odrębnych spraw, a nie jedno zgłoszenie. W prostej tabeli zapisz instytucję, problem, datę zgłoszenia, numer, żądane rozwiązanie, wysłane dokumenty, otrzymaną odpowiedź i kolejny krok. Ustaw przypomnienie na każdą obiecaną datę odpowiedzi. Jeśli instytucja wymaga formularza albo potwierdzenia tożsamości, zapisz dokładnie jej wymagania i skorzystaj ze sprawdzonego sposobu przekazania dokumentów.",
+            "Gdy dostawca poinformuje o zakończeniu sprawy, zapytaj, co poprawiono, i poproś o wynik na piśmie. Następnie porównaj go z wyciągiem lub informacją kredytową. Jeśli wpis pojawi się ponownie, dołącz kopię wcześniejszego potwierdzenia do kolejnej reklamacji i zapytaj o przyczynę. Nie zakładaj, że samo zamknięcie konta usuwa wszystkie powiązane dane albo że poprawka w jednym rejestrze automatycznie zmienia pozostałe.",
+            "Nierozwiązaną sprawę skieruj do formalnej procedury skargowej instytucji, a następnie do właściwego organu lub organizacji pomagającej konsumentom w danej jurysdykcji. Jeżeli otrzymasz pisma sądowe, odpowiedz w podanym terminie i poszukaj wykwalifikowanej pomocy. Zwykła reklamacja u usługodawcy może nie zatrzymać odrębnego postępowania. Zapisuj wydatki i czas poświęcony sprawie, ale nie zakładaj, że wszystkie koszty zostaną zwrócone.",
+            "Po opanowaniu sytuacji nadal sprawdzaj wyciągi, korespondencję, powiadomienia o bezpieczeństwie kont i odpowiednie dane kredytowe. Ustal realny, regularny harmonogram kontroli i wykonaj dodatkowe sprawdzenie po ważnych poprawkach. Przechowuj dowody oraz potwierdzenia w bezpiecznym miejscu. O odzyskaniu kontroli można mówić z większą pewnością, gdy fałszywe konto zamknięto lub poprawiono, sprawdzono powiązane dane, a otwarte reklamacje mają udokumentowany wynik."
+          ],
+          "image": {
+            "src": "/images/blog/editorial/passkeys-hardware-keys-recovery.webp",
+            "alt": "Klucz bezpieczeństwa związany z odzyskiwaniem dostępu do konta",
+            "caption": "Zachowaj dostęp do metod odzyskiwania i dokumentacji reklamacji podczas sprawdzania kolejnych poprawek."
+          },
+          "sourceIds": [
+            "ftc-steps",
+            "cfpb-dispute",
+            "cfpb-victim"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Czy przed kontaktem z bankiem trzeba czekać na zgłoszenie policyjne?",
+          "answer": "Nie. Szybko skontaktuj się z właściwą instytucją, poproś o zabezpieczenie rachunku i wyjaśnienie procedury reklamacyjnej. Jeśli bank poprosi o dokument ze zgłoszenia, przekaż go później."
+        },
+        {
+          "question": "Czy zamrożenie raportu kredytowego usuwa istniejące nieautoryzowane transakcje?",
+          "answer": "Nie. Amerykańskie zamrożenie ogranicza dostęp do danych kredytowych. Istniejące nieautoryzowane transakcje trzeba osobno zgłosić i zakwestionować we właściwej instytucji."
+        },
+        {
+          "question": "Czy zastrzeżenie PESEL anuluje fałszywą pożyczkę?",
+          "answer": "Nie. Zastrzeżenie PESEL jest środkiem zapobiegawczym dotyczącym określonych zastosowań. Skontaktuj się z pożyczkodawcą, zakwestionuj zobowiązanie i skorzystaj z właściwych procedur zgłaszania oraz poprawiania danych."
+        },
+        {
+          "question": "Co zachować po zakończeniu reklamacji?",
+          "answer": "Zachowaj numer sprawy, zgłoszenie, dowody, potwierdzenie doręczenia i pisemną odpowiedź. Ponownie sprawdź odpowiedni rachunek lub wpis, a potwierdzenie przechowuj na wypadek powrotu błędnych danych."
+        }
+      ],
+      "sources": [
+        {
+          "id": "ftc-steps",
+          "title": "Identity Theft Recovery Steps",
+          "publisher": "Federal Trade Commission",
+          "url": "https://www.identitytheft.gov/Steps",
+          "accessedAt": "2026-12-04"
+        },
+        {
+          "id": "cfpb-victim",
+          "title": "What do I do if I am a victim of identity theft?",
+          "publisher": "Consumer Financial Protection Bureau",
+          "url": "https://www.consumerfinance.gov/ask-cfpb/what-do-i-do-if-i-am-a-victim-of-identity-theft-en-31/",
+          "accessedAt": "2026-12-04"
+        },
+        {
+          "id": "cfpb-dispute",
+          "title": "How do I dispute an error on my credit report?",
+          "publisher": "Consumer Financial Protection Bureau",
+          "url": "https://www.consumerfinance.gov/ask-cfpb/how-do-i-dispute-an-error-on-my-credit-report-en-314/",
+          "accessedAt": "2026-12-04"
+        },
+        {
+          "id": "gov-pesel",
+          "title": "Zastrzeż swój numer PESEL lub cofnij zastrzeżenie",
+          "publisher": "Gov.pl",
+          "url": "https://www.gov.pl/web/gov/zastrzez-swoj-numer-pesel-lub-cofnij-zastrzezenie/",
+          "accessedAt": "2026-12-04"
+        },
+        {
+          "id": "gov-id",
+          "title": "Zgłoś nieuprawnione wykorzystanie swoich danych osobowych — unieważnij dowód",
+          "publisher": "Gov.pl",
+          "url": "https://www.gov.pl/web/gov/zglos-nieuprawnione-wykorzystanie-swoich-danych-osobowych-kradziez-tozsamosci--uniewaznij-dowod",
+          "accessedAt": "2026-12-04"
+        },
+        {
+          "id": "cert-report",
+          "title": "Zgłoszenie incydentu",
+          "publisher": "CERT Polska",
+          "url": "https://wiedza.cert.pl/obsluga-incydentow/zgloszenie/zgloszenie-incydentu/",
+          "accessedAt": "2026-12-04"
+        }
+      ]
+    }
+  }
+}
