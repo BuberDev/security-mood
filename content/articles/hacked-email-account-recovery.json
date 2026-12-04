@@ -1,0 +1,493 @@
+{
+  "version": 1,
+  "topicKey": "hacked-email-account-recovery",
+  "slug": "hacked-email-account-recovery",
+  "status": "published",
+  "categoryId": "cyber-shield",
+  "publishedAt": "2026-11-13",
+  "updatedAt": "2026-11-13",
+  "heroImage": "/images/blog/editorial/passkeys-hardware-keys-hero.webp",
+  "author": {
+    "name": "Security Mood Research Desk",
+    "role": {
+      "en": "Security and resilience editorial team",
+      "pl": "Redakcja bezpieczeństwa i odporności"
+    },
+    "credentials": {
+      "en": "Guidance reviewed against public primary sources; no certification or laboratory testing is claimed.",
+      "pl": "Porady zweryfikowane na podstawie publicznych źródeł pierwotnych; redakcja nie deklaruje certyfikatów ani testów laboratoryjnych."
+    }
+  },
+  "internalLinks": [
+    {
+      "href": "/blog",
+      "label": {
+        "en": "Security Mood guides",
+        "pl": "Poradniki Security Mood"
+      }
+    },
+    {
+      "href": "/favorites",
+      "label": {
+        "en": "Saved resources",
+        "pl": "Zapisane materiały"
+      }
+    },
+    {
+      "href": "/landing",
+      "label": {
+        "en": "Explore Security Mood",
+        "pl": "Poznaj Security Mood"
+      }
+    }
+  ],
+  "productIds": [
+    "hardware-security-key"
+  ],
+  "locales": {
+    "en": {
+      "title": "How to Recover a Hacked Email Account: A Step-by-Step Guide",
+      "excerpt": "Regain access, end suspicious sessions, remove forwarding rules and protect the accounts that depend on your inbox.",
+      "heroAlt": "A phone displaying a fingerprint symbol beside a hardware security key and laptop.",
+      "quickAnswer": "From a trusted device, use your email provider’s official recovery process and set a unique password. Sign out other sessions, remove unfamiliar recovery methods, apps and forwarding rules, and enable strong multi-factor authentication. Then secure linked accounts, warn contacts and contact your bank promptly if money was diverted.",
+      "keyTakeaways": [
+        "Use the provider’s official recovery route and a trusted device; report work accounts to your IT or security team.",
+        "A password change is only the start: review sessions, recovery details, connected apps and mailbox rules.",
+        "Prioritize accounts that can be reset through the compromised inbox, especially financial and password-manager accounts.",
+        "Use phishing-resistant authentication where supported, and keep a safe recovery method available.",
+        "Record relevant evidence and contact your bank immediately if a fraudulent transfer occurred."
+      ],
+      "methodology": "Security Mood Research Desk reviewed publicly accessible guidance from the FTC, CERT Polska, NIST and the FBI Internet Crime Complaint Center. Sources were accessed on 2026-12-04, after the requested publication and update date; this review should therefore not be read as a claim that the article was verified on 2026-11-13. Steps are general, not a test of a particular provider. Menus, recovery options and session-revocation behavior vary.",
+      "sections": [
+        {
+          "id": "regain-access",
+          "heading": "1. Regain access from a trusted device",
+          "answer": "Start with a device you trust and visit your email provider’s official site or app directly. If you can sign in, change the email password to a long, unique one. If you are locked out, use the provider’s account-recovery process; for a work or school mailbox, contact the administrator promptly.",
+          "paragraphs": [
+            "Unexpected sign-in alerts, missing messages, unfamiliar sent mail or a changed password can indicate an account compromise. A message apparently sent from your address alone is not conclusive: an address can also be impersonated. Treat the signs seriously and check the account through a route you choose yourself, rather than following an unexpected security alert.",
+            "If you suspect malware, stop using that device for recovery where practical. Update its security software, scan it and follow the software’s removal instructions. A scan is useful but cannot prove that a device is clean; if suspicious activity continues, seek qualified help or follow the device maker’s recovery instructions before trusting it again. For an organization-managed device, involve IT before making changes that could disrupt an investigation.",
+            "Open the provider’s sign-in page from a saved bookmark, a known app or an address you type yourself. Use its recovery form if the password or second factor has been changed. Supply the information requested through that official process, and keep any recovery reference number. Recovery can take time and may not succeed; the provider controls its identity checks. Never give a caller or a person offering paid recovery your password, one-time code or recovery code.",
+            "If you still have a valid session, do not assume it will stay available. First check whether the provider offers a safe way to update your password and recovery details. Record the time of suspicious alerts and preserve relevant messages or screenshots without sharing passwords or codes. For a business account, notify the administrator even if you regain access yourself."
+          ],
+          "bullets": [
+            "Use a trusted device and the provider’s official recovery page.",
+            "Choose a new, unique email password; a password manager can help create and store it.",
+            "If a fraudulent payment is underway, contact the bank immediately while recovery continues."
+          ],
+          "sourceIds": [
+            "ftc-recovery",
+            "cert-mail",
+            "fbi-bec"
+          ]
+        },
+        {
+          "id": "remove-access",
+          "heading": "2. Remove the attacker’s routes back in",
+          "answer": "After changing the password, use the provider’s security settings to sign out other devices and sessions, remove unfamiliar recovery details and authentication methods, and revoke access for apps you do not recognize. Review these settings separately: changing a password does not necessarily remove every existing session or authorization.",
+          "paragraphs": [
+            "Find the account’s device or session list and use the option to sign out everywhere if available. Otherwise, end each unfamiliar session and any session you cannot confidently identify, then sign back in on your own devices as needed. Locations and device names can be imprecise, so use them as clues rather than proof. If the provider warns that sign-out takes time or excludes a particular service, follow its additional instructions.",
+            "Check the recovery email address and phone number. Replace entries you do not control, and secure the recovery mailbox or phone account as well. Inspect registered passkeys, security keys, authenticator methods, trusted devices and backup codes. Remove unfamiliar methods and regenerate recovery codes if the provider offers that option; store the new codes somewhere private and accessible if your main device is lost.",
+            "Review connected applications, third-party access and any app-specific passwords. Revoke unfamiliar or unnecessary access, then reconnect only services you trust. If your provider distinguishes between browser sessions and application access, perform both checks. A work or school administrator may need to revoke access centrally.",
+            "Finally, examine recent security activity for changes you did not make. Record relevant dates and affected services. If unfamiliar access returns after these steps, use the provider’s support process and reassess the device and recovery channels; a clean session list at one moment is not proof that no data was copied."
+          ],
+          "bullets": [
+            "End sessions and inspect devices.",
+            "Verify recovery addresses, phone numbers and authentication methods.",
+            "Revoke unfamiliar connected apps and app passwords.",
+            "Keep evidence of suspicious changes without retaining or exposing secrets."
+          ],
+          "image": {
+            "src": "/images/blog/editorial/passkeys-hardware-keys-recovery.webp",
+            "alt": "Two hardware security keys and a sealed envelope in a desk drawer beside a phone.",
+            "caption": "Keep backup sign-in and recovery materials in a secure place you can still reach if your main device is unavailable."
+          },
+          "sourceIds": [
+            "ftc-recovery",
+            "cert-mail",
+            "cert-sessions"
+          ]
+        },
+        {
+          "id": "mailbox-settings",
+          "heading": "3. Check forwarding, filters and mailbox activity",
+          "answer": "Inspect automatic forwarding and every mailbox rule or filter, including rules that move, archive, delete or mark messages as read. Remove changes you did not authorize, check delegated access and reply settings, and review sent and deleted folders for clues about what happened.",
+          "paragraphs": [
+            "Forwarding is easy to overlook because the mailbox can appear normal while copies go elsewhere. Open the provider’s forwarding settings and check the destination address and whether forwarding is enabled. Then inspect individual filters or inbox rules: a rule may target only password resets, invoices or messages from a particular sender. Record suspicious settings before removing them if doing so is safe and useful for a report.",
+            "Check delegation or shared-mailbox permissions, connected mail clients, aliases, automatic replies, the reply-to address and the signature. Remove entries you cannot account for, or ask your administrator to check settings you cannot view. The names and locations of these controls differ across providers, and some may not exist on your account.",
+            "Review Sent, Trash, Spam and archived messages, as well as security notifications. Look for messages sent in your name, deleted warnings, password-reset emails and unexpected account changes. Do not open suspicious attachments or follow links while investigating. Missing messages or a quiet inbox do not establish that nothing was accessed: an attacker may have read, copied or deleted information without leaving an obvious trace.",
+            "Send a short warning through a separate trusted channel to people who may have received suspicious messages. Ask them not to use links or payment instructions from those messages, and to verify any request independently using a number they already know."
+          ],
+          "table": {
+            "headers": [
+              "What to inspect",
+              "Action if unfamiliar",
+              "Why it matters"
+            ],
+            "rows": [
+              [
+                "Forwarding and filters",
+                "Record the setting if useful, then disable or delete it",
+                "Messages can be copied, hidden or removed."
+              ],
+              [
+                "Delegates and connected clients",
+                "Remove access or ask an administrator",
+                "Another person or app may retain mailbox access."
+              ],
+              [
+                "Sent, deleted and archived mail",
+                "Preserve relevant evidence and alert affected contacts",
+                "Messages can reveal scams or linked-account resets."
+              ],
+              [
+                "Signature, reply-to and automatic replies",
+                "Restore the settings you recognize",
+                "Altered settings can redirect replies or mislead recipients."
+              ]
+            ]
+          },
+          "sourceIds": [
+            "ftc-recovery",
+            "cert-mail",
+            "cert-social"
+          ]
+        },
+        {
+          "id": "linked-accounts",
+          "heading": "4. Protect linked accounts and contain financial harm",
+          "answer": "Treat the compromised inbox as a possible route into other accounts. Start with your password manager, banking, primary cloud account, mobile carrier and recovery email, then check other services for password resets, changed contact details, unfamiliar sessions and transactions. Use each service’s own official security controls.",
+          "paragraphs": [
+            "Make a list using your password manager, account records and mailbox search. Prioritize accounts that hold money, identity documents, important files or access to other accounts. Also include accounts that use the same password or a similar one, and services where you selected the compromised address as a recovery method. Change reused passwords to different, unique passwords after you have a trusted device.",
+            "At each important service, check recent activity, recovery details, registered authentication methods, connected apps and active sessions. End unfamiliar sessions and report changes you cannot reverse. An email password reset does not automatically secure a bank, cloud account or social profile; each service has its own controls and recovery process.",
+            "If money has been sent to an unintended recipient, contact your bank or payment provider immediately using a number from a trusted source and ask whether it can stop or recall the transfer. A recall is not guaranteed. Verify changed payment instructions with the intended recipient through an independently known channel. Keep transaction references, dates and relevant correspondence for the bank and any report.",
+            "For work-related incidents, follow your employer’s reporting process and let its incident team assess notification and evidence requirements. In Poland, CERT Polska accepts incident reports, although it cannot restore your mailbox for you. In the United States, the FBI’s IC3 provides a reporting route for internet crime. The appropriate reporting body and remedies depend on where you live and what happened."
+          ],
+          "bullets": [
+            "First: password manager, financial services, main cloud account, carrier and recovery mailbox.",
+            "Next: shopping, social media, subscriptions and any account with a reused password.",
+            "Watch for new reset messages, changed payout details and unfamiliar purchases."
+          ],
+          "sourceIds": [
+            "ftc-recovery",
+            "cert-mail",
+            "fbi-bec"
+          ]
+        },
+        {
+          "id": "prevent-repeat",
+          "heading": "5. Strengthen sign-in and plan for recovery",
+          "answer": "Enable multi-factor authentication on your email and important linked accounts. Where supported, choose a phishing-resistant passkey or compatible hardware security key; keep a separate, protected recovery option. Review security alerts and account settings again after recovery, especially if unexplained activity continues.",
+          "paragraphs": [
+            "A passkey may be stored on a device or supported by a separate security key, depending on the service. Check the provider’s instructions and your devices’ compatibility before choosing. NIST describes FIDO authentication used with WebAuthn as a common phishing-resistant option; manually entered one-time codes do not have the same phishing resistance. If a passkey or security key is unavailable, enable another offered multi-factor method rather than leaving the account protected only by a password.",
+            "If you use a hardware security key, register a backup method or second key when the provider permits it. Test that you understand how to use the backup, and keep it separate from your everyday key. Protect printed or saved recovery codes like passwords; anyone with access to them may be able to use them. Check that the recovery phone and email remain under your control.",
+            "Update your operating system, browser and applications, and remove software or browser extensions you do not trust. Use unique passwords for important services and review future security alerts by opening the service directly. Do not approve sign-in prompts you did not initiate or share a one-time code with someone who contacts you.",
+            "Over the following days, revisit sign-in activity and forwarding settings and check whether affected contacts received your warning. Recovery is complete only to the extent that you have restored control and addressed known routes back in; the provider may not be able to tell you exactly which messages were read or copied."
+          ],
+          "image": {
+            "src": "/images/blog/editorial/passkeys-hardware-keys-setup.webp",
+            "alt": "A person holding a phone with a fingerprint symbol and a hardware security key beside a laptop.",
+            "caption": "A compatible security key is one possible phishing-resistant sign-in option; check the account provider’s supported methods."
+          },
+          "sourceIds": [
+            "nist-mfa",
+            "nist-63b",
+            "ftc-recovery"
+          ],
+          "productId": "hardware-security-key"
+        }
+      ],
+      "faq": [
+        {
+          "question": "Can I recover an email account if the attacker changed my password and phone number?",
+          "answer": "Possibly. Use the provider’s official recovery process from a trusted device and provide the requested information. If it is a work or school account, contact the administrator. The provider determines whether it can verify ownership, so recovery is not guaranteed."
+        },
+        {
+          "question": "Is changing my password enough?",
+          "answer": "No. Also sign out sessions, inspect recovery methods and connected apps, and remove unauthorized forwarding and rules. Review linked accounts because an attacker may have used your inbox to reset them."
+        },
+        {
+          "question": "Should I delete my compromised email account?",
+          "answer": "Usually, first try to recover and secure it: other services may depend on it for sign-in or recovery. If you decide to retire it, update those services and contacts first, and follow the provider’s instructions. A compromised address may still need monitoring during the transition."
+        },
+        {
+          "question": "Do I need to buy a security key?",
+          "answer": "No. A compatible hardware key is one option, but some providers also offer passkeys on supported devices. Choose an available multi-factor method and maintain a safe recovery option."
+        }
+      ],
+      "sources": [
+        {
+          "id": "ftc-recovery",
+          "title": "How To Recover Your Hacked Email or Social Media Account",
+          "publisher": "Federal Trade Commission",
+          "url": "https://consumer.ftc.gov/articles/how-recover-your-hacked-email-or-social-media-account",
+          "accessedAt": "2026-12-04"
+        },
+        {
+          "id": "cert-mail",
+          "title": "Przejęta skrzynka pocztowa",
+          "publisher": "CERT Polska",
+          "url": "https://wiedza.cert.pl/sciezki-postepowania/przejeta-skrzynka-pocztowa/",
+          "accessedAt": "2026-12-04"
+        },
+        {
+          "id": "cert-sessions",
+          "title": "Zarządzanie sesją",
+          "publisher": "CERT Polska",
+          "url": "https://wiedza.cert.pl/odpornosc-infrastruktury/bezpieczenstwo-webowe/zarzadzanie-sesja/",
+          "accessedAt": "2026-12-04"
+        },
+        {
+          "id": "cert-social",
+          "title": "Bezpieczeństwo kont na social mediach",
+          "publisher": "CERT Polska",
+          "url": "https://wiedza.cert.pl/bezpieczenstwo-osobiste/profilaktyka-sm/",
+          "accessedAt": "2026-12-04"
+        },
+        {
+          "id": "nist-mfa",
+          "title": "Multi-Factor Authentication",
+          "publisher": "National Institute of Standards and Technology",
+          "url": "https://www.nist.gov/system/files/documents/2024/02/15/MFA-SMB_2024_Final.pdf",
+          "accessedAt": "2026-12-04"
+        },
+        {
+          "id": "nist-63b",
+          "title": "Digital Identity Guidelines: Authentication and Authenticator Management",
+          "publisher": "National Institute of Standards and Technology",
+          "url": "https://pages.nist.gov/800-63-4/sp800-63b.html",
+          "publishedAt": "2025-08-01",
+          "accessedAt": "2026-12-04"
+        },
+        {
+          "id": "fbi-bec",
+          "title": "Business Email Compromise",
+          "publisher": "FBI Internet Crime Complaint Center",
+          "url": "https://www.ic3.gov/CrimeInfo/BEC",
+          "accessedAt": "2026-12-04"
+        }
+      ]
+    },
+    "pl": {
+      "title": "Jak odzyskać przejęte konto e-mail? Instrukcja krok po kroku",
+      "excerpt": "Odzyskaj dostęp, zakończ podejrzane sesje, usuń przekierowania i zabezpiecz konta powiązane ze skrzynką.",
+      "heroAlt": "Telefon z symbolem odcisku palca obok sprzętowego klucza bezpieczeństwa i laptopa.",
+      "quickAnswer": "Na zaufanym urządzeniu skorzystaj z oficjalnej procedury odzyskiwania dostawcy poczty i ustaw unikalne hasło. Wyloguj pozostałe sesje, usuń obce metody odzyskiwania, aplikacje i reguły przekierowania oraz włącz silne uwierzytelnianie wieloskładnikowe. Następnie zabezpiecz powiązane konta, ostrzeż kontakty i niezwłocznie powiadom bank, jeśli przekierowano pieniądze.",
+      "keyTakeaways": [
+        "Korzystaj z oficjalnej procedury odzyskiwania na zaufanym urządzeniu; przejęcie konta służbowego zgłoś działowi IT lub bezpieczeństwa.",
+        "Sama zmiana hasła nie wystarczy: sprawdź sesje, dane odzyskiwania, połączone aplikacje i reguły skrzynki.",
+        "W pierwszej kolejności zabezpiecz konta, których hasła można zresetować przez przejętą pocztę, zwłaszcza bankowość i menedżer haseł.",
+        "Tam, gdzie to możliwe, używaj uwierzytelniania odpornego na phishing i zachowaj bezpieczną metodę odzyskiwania.",
+        "Zachowaj istotne informacje o incydencie i natychmiast skontaktuj się z bankiem, jeśli doszło do oszukańczego przelewu."
+      ],
+      "methodology": "Redakcja Security Mood Research Desk przeanalizowała publicznie dostępne materiały FTC, CERT Polska, NIST oraz FBI Internet Crime Complaint Center. Źródła sprawdzono 2026-12-04, po wskazanej dacie publikacji i aktualizacji; nie oznacza to, że artykuł zweryfikowano 2026-11-13. Poradnik ma charakter ogólny i nie jest wynikiem testu konkretnego dostawcy. Nazwy ustawień, procedury odzyskiwania i sposób unieważniania sesji mogą się różnić.",
+      "sections": [
+        {
+          "id": "regain-access",
+          "heading": "1. Odzyskaj dostęp na zaufanym urządzeniu",
+          "answer": "Zacznij na urządzeniu, któremu ufasz, i wejdź bezpośrednio na oficjalną stronę lub do aplikacji dostawcy poczty. Jeśli możesz się zalogować, zmień hasło na długie i unikalne. Jeśli dostęp został zablokowany, uruchom procedurę odzyskiwania; w przypadku konta służbowego lub szkolnego szybko powiadom administratora.",
+          "paragraphs": [
+            "Nieoczekiwane powiadomienia o logowaniu, brakujące wiadomości, obca korespondencja w folderze wysłanych lub zmienione hasło mogą wskazywać na przejęcie konta. Sama wiadomość pozornie wysłana z Twojego adresu nie przesądza o włamaniu: adres nadawcy można również podszyć. Potraktuj sygnały poważnie i sprawdź konto drogą, którą wybierzesz samodzielnie, zamiast klikać nieoczekiwany alert.",
+            "Jeśli podejrzewasz złośliwe oprogramowanie, w miarę możliwości nie odzyskuj konta na tym urządzeniu. Zaktualizuj oprogramowanie zabezpieczające, uruchom skanowanie i postępuj zgodnie z instrukcjami usuwania zagrożeń. Skanowanie pomaga, ale nie dowodzi, że urządzenie jest czyste. Jeśli podejrzana aktywność trwa nadal, skorzystaj z pomocy specjalisty lub instrukcji odzyskiwania producenta urządzenia. W przypadku sprzętu służbowego najpierw skontaktuj się z IT, aby nie utrudnić wyjaśniania incydentu.",
+            "Otwórz stronę logowania przez zapisaną zakładkę, znaną aplikację albo samodzielnie wpisany adres. Gdy hasło lub drugi składnik logowania zmieniono bez Twojej zgody, użyj formularza odzyskiwania dostawcy. Podawaj dane wyłącznie w oficjalnej procedurze i zachowaj ewentualny numer zgłoszenia. Weryfikacja może potrwać i nie zawsze kończy się powodzeniem. Nie przekazuj hasła, kodu jednorazowego ani kodu odzyskiwania osobie dzwoniącej lub oferującej płatne odzyskanie konta.",
+            "Jeżeli nadal masz aktywną sesję, nie zakładaj, że pozostanie dostępna. Sprawdź najpierw, czy dostawca pozwala bezpiecznie zmienić hasło i dane odzyskiwania. Zapisz czas podejrzanych alertów i zachowaj istotne wiadomości lub zrzuty ekranu, nie ujawniając przy tym haseł ani kodów. Przejęcie konta organizacyjnego zgłoś nawet wtedy, gdy udało się odzyskać dostęp samodzielnie."
+          ],
+          "bullets": [
+            "Użyj zaufanego urządzenia i oficjalnej strony odzyskiwania konta.",
+            "Ustaw nowe, unikalne hasło do poczty; menedżer haseł może pomóc je utworzyć i przechować.",
+            "Jeśli trwa oszukańcza transakcja, skontaktuj się z bankiem natychmiast, równolegle z odzyskiwaniem konta."
+          ],
+          "sourceIds": [
+            "ftc-recovery",
+            "cert-mail",
+            "fbi-bec"
+          ]
+        },
+        {
+          "id": "remove-access",
+          "heading": "2. Usuń możliwości ponownego wejścia na konto",
+          "answer": "Po zmianie hasła wyloguj inne urządzenia i sesje w ustawieniach bezpieczeństwa dostawcy, usuń obce dane odzyskiwania oraz metody uwierzytelniania, a także cofnij dostęp nieznanym aplikacjom. Sprawdź każdą z tych pozycji osobno: zmiana hasła nie musi unieważnić wszystkich wcześniejszych sesji i uprawnień.",
+          "paragraphs": [
+            "Odszukaj listę urządzeń lub sesji i użyj opcji wylogowania ze wszystkich miejsc, jeśli jest dostępna. W przeciwnym razie zakończ nieznane sesje oraz te, których nie potrafisz pewnie rozpoznać, a następnie zaloguj się ponownie na własnych urządzeniach. Nazwy sprzętu i lokalizacje bywają niedokładne, dlatego traktuj je jako wskazówki, a nie rozstrzygający dowód. Jeśli dostawca podaje, że wylogowanie wymaga czasu albo nie obejmuje konkretnej usługi, wykonaj jego dodatkowe instrukcje.",
+            "Sprawdź zapasowy adres e-mail i numer telefonu do odzyskiwania. Zastąp dane, których nie kontrolujesz, i zabezpiecz także zapasową skrzynkę lub konto u operatora. Przejrzyj zarejestrowane klucze dostępu, klucze bezpieczeństwa, metody w aplikacji uwierzytelniającej, zaufane urządzenia oraz kody zapasowe. Usuń obce metody i, jeśli dostawca to umożliwia, wygeneruj nowe kody odzyskiwania. Przechowuj je prywatnie, w miejscu dostępnym również po utracie głównego urządzenia.",
+            "Przejrzyj połączone aplikacje, dostęp podmiotów zewnętrznych oraz hasła aplikacji. Cofnij nieznane lub zbędne uprawnienia, a potem ponownie połącz tylko zaufane usługi. Jeśli dostawca rozdziela sesje przeglądarki od dostępu aplikacji, sprawdź obie listy. Przy koncie służbowym lub szkolnym cofnięcie części uprawnień może wymagać pomocy administratora.",
+            "Na koniec przejrzyj historię zdarzeń bezpieczeństwa i poszukaj zmian, których nie wprowadzono za Twoją zgodą. Zapisz istotne daty oraz nazwy usług. Jeśli obcy dostęp powraca, skontaktuj się z pomocą dostawcy i ponownie oceń bezpieczeństwo urządzenia oraz kanałów odzyskiwania. Brak podejrzanych sesji w danej chwili nie dowodzi, że nikt nie skopiował danych."
+          ],
+          "bullets": [
+            "Zakończ sesje i sprawdź listę urządzeń.",
+            "Zweryfikuj adresy i numery odzyskiwania oraz metody uwierzytelniania.",
+            "Cofnij dostęp nieznanym aplikacjom i usuń obce hasła aplikacji.",
+            "Zachowaj informacje o podejrzanych zmianach, nie utrwalając ani nie ujawniając sekretów."
+          ],
+          "image": {
+            "src": "/images/blog/editorial/passkeys-hardware-keys-recovery.webp",
+            "alt": "Dwa sprzętowe klucze bezpieczeństwa i zamknięta koperta w szufladzie biurka obok telefonu.",
+            "caption": "Zapasowe metody logowania i materiały odzyskiwania przechowuj bezpiecznie, tak aby były dostępne także po utracie głównego urządzenia."
+          },
+          "sourceIds": [
+            "ftc-recovery",
+            "cert-mail",
+            "cert-sessions"
+          ]
+        },
+        {
+          "id": "mailbox-settings",
+          "heading": "3. Sprawdź przekierowania, filtry i zawartość skrzynki",
+          "answer": "Sprawdź automatyczne przekierowanie oraz wszystkie reguły i filtry poczty, także te przenoszące, archiwizujące, usuwające lub oznaczające wiadomości jako przeczytane. Usuń nieautoryzowane zmiany, zweryfikuj dostęp delegowany i ustawienia odpowiedzi, a w folderach wysłanych i usuniętych poszukaj śladów działań intruza.",
+          "paragraphs": [
+            "Przekierowanie łatwo przeoczyć: skrzynka może wyglądać normalnie, choć kopie wiadomości trafiają do kogoś innego. Otwórz ustawienia przekazywania poczty i sprawdź, czy funkcja jest włączona oraz jaki adres wskazano jako docelowy. Następnie przejrzyj poszczególne filtry i reguły. Mogą dotyczyć wyłącznie wiadomości o resetowaniu haseł, faktur albo poczty od określonego nadawcy. Jeśli jest to bezpieczne i przydatne do zgłoszenia, zapisz podejrzaną konfigurację przed jej usunięciem.",
+            "Sprawdź dostęp delegowany lub uprawnienia do współdzielonej skrzynki, podłączone programy pocztowe, aliasy, automatyczne odpowiedzi, adres odpowiedzi i podpis. Usuń wpisy, których nie potrafisz wyjaśnić, albo poproś administratora o sprawdzenie ustawień niedostępnych z Twojego poziomu. Nazwy i położenie tych funkcji zależą od dostawcy; część może nie występować na Twoim koncie.",
+            "Przejrzyj foldery Wysłane, Kosz, Spam i archiwum oraz powiadomienia bezpieczeństwa. Poszukaj wiadomości wysłanych w Twoim imieniu, usuniętych ostrzeżeń, informacji o resetowaniu haseł i nieoczekiwanych zmian kont. Podczas sprawdzania nie otwieraj podejrzanych załączników ani odnośników. Brak widocznych śladów nie dowodzi, że nikt nie czytał ani nie skopiował wiadomości.",
+            "Osobom, które mogły otrzymać podejrzaną korespondencję, wyślij krótkie ostrzeżenie innym zaufanym kanałem. Poproś, aby nie korzystały z linków ani instrukcji płatności z tych wiadomości i sprawdziły każdą taką prośbę niezależnie, na przykład przez wcześniej znany numer telefonu."
+          ],
+          "table": {
+            "headers": [
+              "Co sprawdzić",
+              "Co zrobić z nieznaną zmianą",
+              "Dlaczego to ważne"
+            ],
+            "rows": [
+              [
+                "Przekierowania i filtry",
+                "W razie potrzeby zapisz ustawienie, a następnie je wyłącz lub usuń",
+                "Wiadomości mogą być kopiowane, ukrywane albo usuwane."
+              ],
+              [
+                "Dostęp delegowany i połączone programy",
+                "Usuń dostęp lub poproś o pomoc administratora",
+                "Inna osoba lub aplikacja może nadal mieć dostęp do skrzynki."
+              ],
+              [
+                "Wysłane, usunięte i zarchiwizowane wiadomości",
+                "Zachowaj istotne informacje i ostrzeż zagrożone osoby",
+                "Korespondencja może ujawnić oszustwa lub resetowanie powiązanych kont."
+              ],
+              [
+                "Podpis, adres odpowiedzi i automatyczne odpowiedzi",
+                "Przywróć rozpoznawane ustawienia",
+                "Zmienione ustawienia mogą przekierowywać odpowiedzi lub wprowadzać odbiorców w błąd."
+              ]
+            ]
+          },
+          "sourceIds": [
+            "ftc-recovery",
+            "cert-mail",
+            "cert-social"
+          ]
+        },
+        {
+          "id": "linked-accounts",
+          "heading": "4. Zabezpiecz powiązane konta i ogranicz straty finansowe",
+          "answer": "Potraktuj przejętą skrzynkę jako możliwą drogę dostępu do innych usług. Zacznij od menedżera haseł, bankowości, głównego konta w chmurze, operatora telefonu i zapasowej poczty. Następnie sprawdź inne usługi pod kątem resetów haseł, zmienionych danych kontaktowych, obcych sesji i transakcji.",
+          "paragraphs": [
+            "Sporządź listę na podstawie menedżera haseł, własnych dokumentów i wyszukiwania w skrzynce. Pierwszeństwo daj kontom przechowującym pieniądze, dokumenty tożsamości, ważne pliki lub dostęp do kolejnych usług. Uwzględnij też serwisy, w których używasz tego samego lub podobnego hasła, oraz te, dla których przejęty adres służy do odzyskiwania dostępu. Na zaufanym urządzeniu zastąp powtarzane hasła nowymi i różnymi dla każdej usługi.",
+            "W każdej ważnej usłudze sprawdź ostatnią aktywność, dane odzyskiwania, zarejestrowane metody uwierzytelniania, połączone aplikacje i aktywne sesje. Zakończ nieznane sesje, a zmiany, których nie możesz cofnąć, zgłoś dostawcy. Zresetowanie hasła do poczty nie zabezpiecza automatycznie banku, konta w chmurze ani profilu społecznościowego: każda usługa ma własne ustawienia i procedurę odzyskiwania.",
+            "Jeśli pieniądze trafiły do niewłaściwego odbiorcy, niezwłocznie zadzwoń do banku lub dostawcy płatności pod numer z zaufanego źródła i zapytaj o możliwość zatrzymania albo odwołania przelewu. Odzyskanie środków nie jest gwarantowane. Zmianę instrukcji płatności potwierdzaj u właściwego odbiorcy niezależnym, wcześniej znanym kanałem. Zachowaj numery transakcji, daty i istotną korespondencję dla banku oraz na potrzeby ewentualnego zgłoszenia.",
+            "W przypadku incydentu służbowego zastosuj procedurę organizacji i pozostaw ocenę obowiązków informacyjnych oraz zabezpieczenia dowodów jej zespołowi. W Polsce incydent można zgłosić do CERT Polska, choć zespół nie odzyska skrzynki za użytkownika. W Stanach Zjednoczonych zgłoszenia przestępstw internetowych przyjmuje między innymi FBI IC3. Właściwa instytucja i dostępne środki zależą od miejsca zamieszkania oraz okoliczności."
+          ],
+          "bullets": [
+            "Najpierw: menedżer haseł, usługi finansowe, główna chmura, operator telefonu i zapasowa skrzynka.",
+            "Następnie: zakupy, media społecznościowe, subskrypcje i wszystkie konta z powtarzanym hasłem.",
+            "Zwracaj uwagę na nowe wiadomości o resetowaniu haseł, zmienione dane wypłat i nieznane zakupy."
+          ],
+          "sourceIds": [
+            "ftc-recovery",
+            "cert-mail",
+            "fbi-bec"
+          ]
+        },
+        {
+          "id": "prevent-repeat",
+          "heading": "5. Wzmocnij logowanie i przygotuj odzyskiwanie",
+          "answer": "Włącz uwierzytelnianie wieloskładnikowe w poczcie i ważnych usługach powiązanych. Jeśli dostawca to obsługuje, wybierz odporny na phishing klucz dostępu lub zgodny sprzętowy klucz bezpieczeństwa i zachowaj oddzielną, chronioną metodę odzyskiwania. Po odzyskaniu konta ponownie sprawdzaj alerty oraz ustawienia, zwłaszcza gdy pojawia się obca aktywność.",
+          "paragraphs": [
+            "Klucz dostępu może być przechowywany na urządzeniu albo obsługiwany przez osobny klucz bezpieczeństwa, zależnie od usługi. Przed wyborem sprawdź instrukcje dostawcy i zgodność własnych urządzeń. NIST wskazuje uwierzytelnianie FIDO używane z WebAuthn jako popularne rozwiązanie odporne na phishing. Ręcznie wpisywane kody jednorazowe nie zapewniają takiej samej odporności. Jeśli klucz dostępu lub sprzętowy klucz nie jest dostępny, włącz inną oferowaną metodę wieloskładnikową.",
+            "Jeżeli korzystasz ze sprzętowego klucza bezpieczeństwa, zarejestruj zapasową metodę lub drugi klucz, o ile dostawca na to pozwala. Sprawdź, czy wiesz, jak użyć rozwiązania zapasowego, i przechowuj je oddzielnie od klucza codziennego. Wydrukowane lub zapisane kody odzyskiwania chroń jak hasła: osoba, która je zdobędzie, może móc z nich skorzystać. Upewnij się też, że telefon i adres odzyskiwania pozostają pod Twoją kontrolą.",
+            "Aktualizuj system operacyjny, przeglądarkę i aplikacje oraz usuń programy i rozszerzenia, którym nie ufasz. Stosuj unikalne hasła do ważnych usług, a przyszłe alerty sprawdzaj po samodzielnym otwarciu strony lub aplikacji. Nie zatwierdzaj prób logowania, których nie rozpoczynasz, i nie podawaj kodu jednorazowego osobie, która sama się z Tobą kontaktuje.",
+            "W kolejnych dniach ponownie sprawdź historię logowania i przekierowania oraz upewnij się, że ostrzeżone osoby otrzymały informację. Odzyskanie bezpieczeństwa oznacza przywrócenie kontroli i usunięcie znanych dróg ponownego dostępu. Dostawca nie zawsze będzie w stanie ustalić, które wiadomości zostały przeczytane lub skopiowane."
+          ],
+          "image": {
+            "src": "/images/blog/editorial/passkeys-hardware-keys-setup.webp",
+            "alt": "Osoba trzyma telefon z symbolem odcisku palca i sprzętowy klucz bezpieczeństwa obok laptopa.",
+            "caption": "Zgodny klucz sprzętowy jest jedną z metod logowania odpornych na phishing; sprawdź, jakie rozwiązania obsługuje dostawca konta."
+          },
+          "sourceIds": [
+            "nist-mfa",
+            "nist-63b",
+            "ftc-recovery"
+          ],
+          "productId": "hardware-security-key"
+        }
+      ],
+      "faq": [
+        {
+          "question": "Czy odzyskam konto, jeśli intruz zmienił hasło i numer telefonu?",
+          "answer": "To możliwe, ale niepewne. Na zaufanym urządzeniu uruchom oficjalną procedurę odzyskiwania dostawcy i podaj wymagane informacje. W przypadku konta służbowego lub szkolnego skontaktuj się z administratorem. O możliwości potwierdzenia własności decyduje dostawca."
+        },
+        {
+          "question": "Czy wystarczy zmienić hasło do poczty?",
+          "answer": "Nie. Zakończ również sesje, sprawdź metody odzyskiwania i połączone aplikacje oraz usuń nieautoryzowane przekierowania i reguły. Sprawdź powiązane usługi, ponieważ intruz mógł użyć skrzynki do zresetowania ich haseł."
+        },
+        {
+          "question": "Czy należy usunąć przejęte konto e-mail?",
+          "answer": "Zwykle najpierw warto spróbować je odzyskać i zabezpieczyć, ponieważ inne usługi mogą używać tego adresu do logowania lub odzyskiwania dostępu. Jeśli zdecydujesz się z niego zrezygnować, najpierw zmień dane w powiązanych usługach i poinformuj kontakty."
+        },
+        {
+          "question": "Czy muszę kupić sprzętowy klucz bezpieczeństwa?",
+          "answer": "Nie. Zgodny klucz sprzętowy jest jedną z opcji, ale niektórzy dostawcy obsługują również klucze dostępu na urządzeniach. Wybierz dostępną metodę wieloskładnikową i zachowaj bezpieczny sposób odzyskiwania konta."
+        }
+      ],
+      "sources": [
+        {
+          "id": "ftc-recovery",
+          "title": "How To Recover Your Hacked Email or Social Media Account",
+          "publisher": "Federal Trade Commission",
+          "url": "https://consumer.ftc.gov/articles/how-recover-your-hacked-email-or-social-media-account",
+          "accessedAt": "2026-12-04"
+        },
+        {
+          "id": "cert-mail",
+          "title": "Przejęta skrzynka pocztowa",
+          "publisher": "CERT Polska",
+          "url": "https://wiedza.cert.pl/sciezki-postepowania/przejeta-skrzynka-pocztowa/",
+          "accessedAt": "2026-12-04"
+        },
+        {
+          "id": "cert-sessions",
+          "title": "Zarządzanie sesją",
+          "publisher": "CERT Polska",
+          "url": "https://wiedza.cert.pl/odpornosc-infrastruktury/bezpieczenstwo-webowe/zarzadzanie-sesja/",
+          "accessedAt": "2026-12-04"
+        },
+        {
+          "id": "cert-social",
+          "title": "Bezpieczeństwo kont na social mediach",
+          "publisher": "CERT Polska",
+          "url": "https://wiedza.cert.pl/bezpieczenstwo-osobiste/profilaktyka-sm/",
+          "accessedAt": "2026-12-04"
+        },
+        {
+          "id": "nist-mfa",
+          "title": "Multi-Factor Authentication",
+          "publisher": "National Institute of Standards and Technology",
+          "url": "https://www.nist.gov/system/files/documents/2024/02/15/MFA-SMB_2024_Final.pdf",
+          "accessedAt": "2026-12-04"
+        },
+        {
+          "id": "nist-63b",
+          "title": "Digital Identity Guidelines: Authentication and Authenticator Management",
+          "publisher": "National Institute of Standards and Technology",
+          "url": "https://pages.nist.gov/800-63-4/sp800-63b.html",
+          "publishedAt": "2025-08-01",
+          "accessedAt": "2026-12-04"
+        },
+        {
+          "id": "fbi-bec",
+          "title": "Business Email Compromise",
+          "publisher": "FBI Internet Crime Complaint Center",
+          "url": "https://www.ic3.gov/CrimeInfo/BEC",
+          "accessedAt": "2026-12-04"
+        }
+      ]
+    }
+  }
+}
