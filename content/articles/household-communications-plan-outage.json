@@ -1,0 +1,512 @@
+{
+  "version": 1,
+  "topicKey": "household-communications-plan-outage",
+  "slug": "household-communications-plan-outage",
+  "status": "published",
+  "categoryId": "emergency-prep",
+  "publishedAt": "2026-11-06",
+  "updatedAt": "2026-11-06",
+  "heroImage": "/images/blog/portable_power_station_guide.png",
+  "author": {
+    "name": "Security Mood Research Desk",
+    "role": {
+      "en": "Security and resilience editorial team",
+      "pl": "Redakcja bezpieczeństwa i odporności"
+    },
+    "credentials": {
+      "en": "Guidance reviewed against public-agency sources; no certification or laboratory testing is implied.",
+      "pl": "Porady zweryfikowane na podstawie źródeł instytucji publicznych; nie oznacza to posiadania certyfikatów ani przeprowadzenia badań laboratoryjnych."
+    }
+  },
+  "internalLinks": [
+    {
+      "href": "/blog",
+      "label": {
+        "en": "More preparedness guides",
+        "pl": "Więcej poradników o przygotowaniu na kryzys"
+      }
+    },
+    {
+      "href": "/favorites",
+      "label": {
+        "en": "Your saved resources",
+        "pl": "Zapisane materiały"
+      }
+    },
+    {
+      "href": "/landing",
+      "label": {
+        "en": "Explore Security Mood",
+        "pl": "Poznaj Security Mood"
+      }
+    }
+  ],
+  "productIds": [
+    "solar-emergency-radio",
+    "portable-power-station"
+  ],
+  "locales": {
+    "en": {
+      "title": "A Household Communication Plan for Mobile and Internet Outages",
+      "excerpt": "Build a practical plan for checking in, finding trusted information and reuniting when mobile service, internet access or electricity fails.",
+      "heroAlt": "Portable power station shown in an emergency preparedness guide.",
+      "quickAnswer": "Write down household contacts, an out-of-area contact, check-in times and safe meeting places, then give everyone a paper copy. Agree on short text messages and a fallback if messages fail. Keep a battery-powered radio and charged backup power, practice the plan, and use emergency numbers only for emergencies.",
+      "keyTakeaways": [
+        "A useful plan says who checks on whom, where to meet and what to do when no message gets through.",
+        "SMS, internet messaging and voice calls can all fail; a radio and an agreed in-person fallback serve different purposes.",
+        "Keep printed contacts and accessible instructions with each household member, including children and caregivers.",
+        "Charge backup power, test compatible cables and arrange a separate plan for anyone dependent on powered medical equipment.",
+        "Practice at least annually and update the plan whenever contacts, routines or needs change."
+      ],
+      "methodology": "Security Mood Research Desk reviewed the linked FEMA, Polish Government Centre for Security, CDC and FCC materials, plus a Polish government response about emergency-call disruption. The sources were accessed on 2026-12-04, after the stated publication and update date of 2026-11-06; this retrospective review cannot establish exactly what was available on the publication date. Recommendations combine source guidance with clearly practical household planning choices. No equipment was independently tested, and service availability varies by location and incident.",
+      "sections": [
+        {
+          "id": "write-the-plan",
+          "heading": "What should a household communication plan contain?",
+          "answer": "A household communication plan should name each person's contacts, an out-of-area contact, check-in arrangements, meeting places and a fallback when messages fail. Put the information on paper as well as on devices, share it with everyone involved and adapt it to children, caregivers and people who need assistance.",
+          "paragraphs": [
+            "Start with the people who may need to find one another: household members, a trusted neighbor, caregivers and anyone who normally collects a child or assists a dependent adult. Record names and telephone numbers, addresses where useful, and the number of a contact outside your immediate area who has agreed to relay updates. Include school, childcare, workplace, medical provider and utility contacts where relevant. Ask each organization how it communicates and releases people during an emergency; do not assume a child can leave with someone who is not authorized.",
+            "Choose a safe place near home for an evacuation from the building, another outside the neighborhood if returning home is unsafe, and an out-of-town option if your circumstances justify one. Write complete addresses and practical routes. A meeting place is a destination only when travel is safe and authorities have not instructed people to shelter or evacuate elsewhere. Decide who checks on a neighbor or pet and who takes responsibility if the first person is unavailable.",
+            "Give each person a small paper copy and keep another at home. Store sensitive health details separately or limit them to what the intended reader needs; a lost card can expose personal information. Save the same numbers offline on phones, but do not rely on a phone battery or cloud address book. For children, practice identifying a trusted adult and showing the card rather than expecting them to memorize a complicated procedure."
+          ],
+          "bullets": [
+            "Write the plan owner, revision date and contact details for each person.",
+            "Record the out-of-area contact, two meeting places, routes and an alternative if a place is unsafe.",
+            "Agree who collects dependents and what happens if that person cannot get there.",
+            "Carry copies and make accessible versions, such as large print or a format usable with assistive technology."
+          ],
+          "image": {
+            "src": "/images/blog/survival_kit_checklist.svg",
+            "alt": "Illustration for an emergency kit checklist.",
+            "caption": "Keep the written communication plan with supplies that household members can find quickly."
+          },
+          "sourceIds": [
+            "fema-plan"
+          ]
+        },
+        {
+          "id": "choose-channels",
+          "heading": "Which communication method should you try first?",
+          "answer": "For a routine safety update during network congestion, try a short SMS and avoid repeated calls. If it does not arrive, use the next option your household agreed on, such as another available connection or an in-person check. No mobile or internet channel is guaranteed during an outage.",
+          "paragraphs": [
+            "Agree on a compact message format: name, status, current location, immediate need and next intended action. For example: “Marta OK, at school, staying here; next check 18:00.” Include the time when useful, because a delayed message may describe an earlier situation. A sent message is not proof it was received. Ask for a brief acknowledgment when possible, and avoid sending the same message repeatedly if there is no response.",
+            "Set a realistic check-in schedule, such as an agreed morning and evening time, and decide how long to wait before using the fallback. These are household choices, not a promise that a network will work at those times. The out-of-area contact can collect updates and relay them when a connection exists. If there is no connection, the plan must still work: remain at a safe location or use the agreed meeting procedure, subject to current official instructions.",
+            "Distinguish receiving information from sending it. A battery-powered radio can help you hear broadcasts but does not normally let you contact family. Internet messaging needs an available data connection; Wi-Fi at home also needs functioning equipment and an upstream connection. Test your own alternatives in advance and write down their limitations rather than assuming that a powered router restores internet access."
+          ],
+          "bullets": [
+            "Use short, clear updates; avoid photos and long conversations when service is unreliable.",
+            "Treat an undelivered or unanswered message as uncertainty, not proof that someone is unsafe.",
+            "Agree on a safe in-person fallback and a point at which to use it.",
+            "Follow local emergency instructions if they conflict with the household schedule."
+          ],
+          "table": {
+            "headers": [
+              "Option",
+              "Useful for",
+              "Main limitation"
+            ],
+            "rows": [
+              [
+                "SMS",
+                "Short check-ins when mobile service is available",
+                "Can be delayed or fail; delivery is not guaranteed"
+              ],
+              [
+                "Voice call",
+                "Urgent discussion when a connection works",
+                "Can fail or encounter congestion"
+              ],
+              [
+                "Internet message",
+                "Updates when a working data connection exists",
+                "Depends on devices, power and internet service"
+              ],
+              [
+                "Battery-powered radio",
+                "Receiving broadcast information",
+                "Usually one-way; station coverage and batteries matter"
+              ],
+              [
+                "Agreed meeting place",
+                "Reuniting without a working network",
+                "Travel may be unsafe or prohibited"
+              ]
+            ]
+          },
+          "sourceIds": [
+            "fema-plan",
+            "rcb-guide",
+            "fcc-outage"
+          ]
+        },
+        {
+          "id": "power-and-information",
+          "heading": "How do you keep devices powered and find reliable updates?",
+          "answer": "Keep charged backup power, suitable cables and a battery-powered or hand-crank radio, and test them before an outage. Write down local broadcast stations and official information sources. Backup electricity can power a device, but it cannot guarantee that mobile networks, internet providers or broadcasters remain available.",
+          "paragraphs": [
+            "List essential devices in order of priority: for example, a phone used by the primary caregiver, a radio, assistive equipment and a second phone. Check that each charging cable and connector actually fits. Charge power banks in advance, follow their manufacturer's storage and charging instructions, and periodically test a complete charging cycle. A larger portable power station may be useful for compatible equipment, but its usable runtime depends on the load, condition and operating setup; check the manufacturer's specifications and test safely instead of relying on a generic runtime.",
+            "Write down the frequencies of local stations that carry official information, and learn how to tune your radio without an internet connection. In Poland, the Government Centre for Security advises listening to radio and following official alerts and instructions. Elsewhere, identify the equivalent local authority and its broadcast channels. Note the source and time of an update, and verify alarming claims with an official source before passing them on.",
+            "If someone depends on electrically powered medical equipment, discuss a tailored backup and relocation plan with their healthcare provider and equipment supplier before an outage. A household phone charger is not automatically suitable for medical equipment. If using a fuel-powered generator, follow local safety rules and the manufacturer's instructions: CDC warns never to operate it indoors or in a garage, and to keep it outdoors away from doors, windows and vents because exhaust contains carbon monoxide."
+          ],
+          "bullets": [
+            "Keep a charged power bank, compatible cables, spare radio batteries and a flashlight together.",
+            "Record radio stations and official local information channels on paper.",
+            "Test the equipment with the devices you intend to use.",
+            "Keep fuel-burning equipment outside and away from openings; use an appropriate carbon monoxide alarm."
+          ],
+          "image": {
+            "src": "/images/blog/emergency_vehicle_kit.svg",
+            "alt": "Illustration for an emergency vehicle kit.",
+            "caption": "If a vehicle is part of your plan, include compatible charging accessories and a paper copy of your contacts."
+          },
+          "sourceIds": [
+            "cdc-power",
+            "cdc-co",
+            "rcb-guide"
+          ],
+          "productId": "portable-power-station"
+        },
+        {
+          "id": "during-outage",
+          "heading": "What should you do when an outage starts?",
+          "answer": "Check for immediate danger, conserve device power and use the household's agreed check-in method. Listen for official updates, record what you know and switch to the agreed fallback if contact fails. For an emergency, call the local emergency number and use another available route to help if the call cannot connect.",
+          "paragraphs": [
+            "First establish whether the problem affects one device, the home connection or a wider area, without spending so long troubleshooting that you miss a safety instruction. Check the phone's battery and available signal, and ask someone nearby if their service works. If it is safe, reduce unnecessary screen use and background activity. Keep a device available for emergency calls and official alerts; turning it off entirely can also mean missing a warning.",
+            "Send one concise status message using the agreed format. Note when it was sent and whether anyone acknowledged it. Check on people with support needs according to the plan, using a trusted neighbor if appropriate and safe. Do not travel through a dangerous area merely to follow a meeting schedule. If authorities direct evacuation or sheltering, their current instructions take priority.",
+            "In Poland and elsewhere in the EU, 112 is an emergency number; use the relevant local emergency number in other countries. Explain the location, what happened, immediate danger and any access needs. Emergency calling can also be disrupted: a Polish government response documented a 112 outage in 2025, and the FCC has investigated the effects of a 2026 mobile outage on emergency communications. If a call fails, try another available phone or provider, ask someone nearby to call, or seek help from a staffed emergency-service location if reaching it is safe. Do not assume a text to an emergency number is supported where you are.",
+            "If separated and no communication works, use the prearranged fallback: stay at the agreed safe location or move to the designated meeting place only when safe. Leave a dated note at the agreed private location if the household has chosen this method, avoiding unnecessary personal details. A note or missed check-in is not a substitute for emergency help when someone is in immediate danger."
+          ],
+          "bullets": [
+            "Safety first: follow evacuation, shelter and other local instructions.",
+            "Send a short status, conserve power and check the agreed schedule.",
+            "Use emergency services for emergencies; if a call fails, seek another workable way to reach help.",
+            "Do not interpret silence as confirmation of either safety or danger."
+          ],
+          "sourceIds": [
+            "rcb-guide",
+            "fema-plan",
+            "poland-112",
+            "fcc-outage"
+          ]
+        },
+        {
+          "id": "practice-recovery",
+          "heading": "How do you practice and recover after service returns?",
+          "answer": "Practice sending a short update, reaching the out-of-area contact and finding the meeting places without relying on a phone. After service returns, confirm everyone's status, recharge equipment and review failures. Update contact details and repeat the exercise at least annually or whenever circumstances change.",
+          "paragraphs": [
+            "Run a short household exercise while conditions are normal. Give each person a scenario: the internet is down, one adult is away, and a child is at school. Have them find their paper card, explain whom they contact, identify where they would wait and describe what changes if travel is unsafe. Check that each person can actually use the chosen method, including anyone with a hearing, vision, mobility, language or cognitive access need. Agree on a helper and an alternative if the usual helper is absent.",
+            "Practice at different times of day and check school and care arrangements rather than inventing them. Test the radio at home, inspect batteries and cables, and confirm the out-of-area contact still agrees to the role. FEMA recommends reviewing and practicing the family plan at least once a year or when information changes. A move, a new phone number, a change in medication or a different pickup arrangement is a reason to update sooner.",
+            "When service returns, send a final brief update and confirm that messages reflect the present situation: queued messages may be old. Tell the out-of-area contact when they can stop relaying updates. Recharge phones and backup batteries, replace used supplies, and inspect equipment according to its instructions. Write down which contacts, routes or devices failed and revise the paper copies as well as digital records. If an incident exposed a recurring care or access problem, resolve it with the relevant provider or support network before the next exercise."
+          ],
+          "bullets": [
+            "Run one realistic scenario and let each person explain their own next step.",
+            "Check accessibility, authorized pickup arrangements and the safety of routes.",
+            "After an outage, close the communication loop and replenish power and supplies.",
+            "Date the revised plan and replace outdated copies."
+          ],
+          "sourceIds": [
+            "fema-plan",
+            "cdc-power"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Will SMS always work when mobile calls fail?",
+          "answer": "No. An SMS may be delayed or fail, and a sent message does not prove receipt. Try the household's next agreed option and keep an in-person fallback for a complete loss of service."
+        },
+        {
+          "question": "Will a power bank restore my home internet?",
+          "answer": "No. It may power a compatible device, but internet access also depends on the router, any other required equipment and the provider's network. Check compatibility and test your setup in advance."
+        },
+        {
+          "question": "Should everyone travel to the meeting place immediately?",
+          "answer": "Only if the plan calls for it and travel is safe. Current evacuation or shelter instructions take priority. Agree in advance on a safe place to wait when travel is dangerous."
+        },
+        {
+          "question": "How often should we update the plan?",
+          "answer": "Review and practice it at least annually and whenever important information or household needs change. Replace both paper and offline digital copies."
+        }
+      ],
+      "sources": [
+        {
+          "id": "fema-plan",
+          "title": "Family Emergency Communication Planning Document",
+          "publisher": "Federal Emergency Management Agency",
+          "url": "https://www.ready.gov/sites/default/files/2020-03/family-emergency-communication-planning-document.pdf",
+          "accessedAt": "2026-12-04"
+        },
+        {
+          "id": "rcb-guide",
+          "title": "Bądź gotowy!",
+          "publisher": "Rządowe Centrum Bezpieczeństwa",
+          "url": "https://www.gov.pl/attachment/84667242-de38-4a41-ac7f-7e3f6d86375e",
+          "accessedAt": "2026-12-04"
+        },
+        {
+          "id": "cdc-power",
+          "title": "Power Sources",
+          "publisher": "Centers for Disease Control and Prevention",
+          "url": "https://www.cdc.gov/prepare-your-health/take-action/power-sources.html",
+          "publishedAt": "2024-04-18",
+          "accessedAt": "2026-12-04"
+        },
+        {
+          "id": "cdc-co",
+          "title": "What to Do to Protect Yourself During a Power Outage",
+          "publisher": "Centers for Disease Control and Prevention",
+          "url": "https://www.cdc.gov/natural-disasters/response/what-to-do-protect-yourself-during-a-power-outage.html",
+          "publishedAt": "2026-08-26",
+          "accessedAt": "2026-12-04"
+        },
+        {
+          "id": "fcc-outage",
+          "title": "Public Safety and Homeland Security Bureau Seeks Information on Effects of January 2026 Verizon Outage",
+          "publisher": "Federal Communications Commission",
+          "url": "https://docs.fcc.gov/public/attachments/DA-26-94A1.pdf",
+          "publishedAt": "2026-01-28",
+          "accessedAt": "2026-12-04"
+        },
+        {
+          "id": "poland-112",
+          "title": "Odpowiedź na interpelację nr 12924 w sprawie awarii numeru 112",
+          "publisher": "Sejm Rzeczypospolitej Polskiej",
+          "url": "https://www.sejm.gov.pl/sejm10.nsf/InterpelacjaTresc.xsp?key=DN6EL9",
+          "publishedAt": "2025-11-05",
+          "accessedAt": "2026-12-04"
+        }
+      ]
+    },
+    "pl": {
+      "title": "Plan łączności dla domu na wypadek awarii sieci komórkowej i internetu",
+      "excerpt": "Przygotuj domowy plan kontaktu, zdobywania wiarygodnych informacji i spotkania bliskich na wypadek braku zasięgu, internetu lub prądu.",
+      "heroAlt": "Przenośna stacja zasilania przedstawiona w poradniku o przygotowaniu na sytuacje awaryjne.",
+      "quickAnswer": "Spisz kontakty domowników, osobę kontaktową spoza okolicy, godziny meldowania się i bezpieczne miejsca spotkania. Każdemu przekaż papierową kopię. Ustal krótkie wiadomości oraz sposób działania, gdy nie dotrą. Przygotuj radio na baterie i naładowane zasilanie awaryjne, przećwicz plan, a numerów alarmowych używaj w nagłych sytuacjach.",
+      "keyTakeaways": [
+        "Dobry plan określa, kto sprawdza sytuację poszczególnych osób, gdzie się spotkać i co zrobić, gdy wiadomość nie dotrze.",
+        "SMS, komunikatory i połączenia głosowe mogą zawieść; radio i ustalony sposób spotkania pełnią różne funkcje.",
+        "Każdy domownik, dziecko i opiekun powinien mieć dostęp do papierowych kontaktów oraz zrozumiałych instrukcji.",
+        "Naładuj zasilanie awaryjne, sprawdź przewody i osobno zaplanuj potrzeby osób korzystających z elektrycznego sprzętu medycznego.",
+        "Ćwicz plan co najmniej raz w roku i aktualizuj go po zmianie kontaktów, codziennych obowiązków lub potrzeb."
+      ],
+      "methodology": "Redakcja Security Mood przeanalizowała podane materiały FEMA, Rządowego Centrum Bezpieczeństwa, CDC i FCC oraz odpowiedź polskiego rządu dotyczącą zakłócenia połączeń alarmowych. Źródła sprawdzono 2026-12-04, po podanej dacie publikacji i aktualizacji 2026-11-06; ta późniejsza weryfikacja nie potwierdza, jaki był stan wszystkich materiałów w dniu publikacji. Porady łączą wskazówki źródeł z praktycznymi propozycjami organizacji domu. Nie przeprowadzono niezależnych testów sprzętu, a dostępność usług zależy od miejsca i rodzaju awarii.",
+      "sections": [
+        {
+          "id": "write-the-plan",
+          "heading": "Co powinien zawierać domowy plan łączności?",
+          "answer": "Domowy plan łączności powinien wskazywać kontakty każdej osoby, osobę kontaktową spoza okolicy, zasady meldowania się, miejsca spotkania i sposób działania przy braku wiadomości. Zapisz te informacje także na papierze, przekaż wszystkim zainteresowanym i dostosuj do potrzeb dzieci, opiekunów oraz osób wymagających pomocy.",
+          "paragraphs": [
+            "Zacznij od osób, które mogą potrzebować wzajemnej pomocy lub odnalezienia się: domowników, zaufanego sąsiada, opiekunów i osób odbierających dziecko albo wspierających niesamodzielnego dorosłego. Spisz imiona i nazwiska, numery telefonów, przydatne adresy oraz kontakt do osoby spoza najbliższej okolicy, która zgodziła się przekazywać informacje. Wpisz także dane szkoły, placówki opiekuńczej, pracy, lekarza czy dostawców mediów, jeśli są potrzebne. Zapytaj placówki o zasady informowania i wydawania podopiecznych; nie zakładaj, że dziecko zostanie przekazane osobie bez upoważnienia.",
+            "Wybierz bezpieczne miejsce blisko domu na wypadek opuszczenia budynku, drugie poza okolicą, gdy powrót do domu będzie niemożliwy, oraz miejsce poza miejscowością, jeśli odpowiada to sytuacji rodziny. Zapisz pełne adresy i możliwe trasy. Idź tam tylko wtedy, gdy droga jest bezpieczna, a służby nie nakazały pozostania w schronieniu lub ewakuacji w innym kierunku. Ustal, kto sprawdza sytuację sąsiada lub zajmuje się zwierzęciem oraz kto przejmie zadanie, gdy pierwsza osoba nie będzie dostępna.",
+            "Każdemu przekaż małą papierową kopię, a dodatkowy egzemplarz zostaw w domu. Wrażliwe informacje zdrowotne przechowuj osobno albo ogranicz je do danych potrzebnych odbiorcy: zgubiona kartka może ujawnić informacje osobiste. Zapisz numery również w telefonach do użycia bez internetu, ale nie polegaj wyłącznie na baterii ani książce adresowej w chmurze. Z dziećmi ćwicz rozpoznanie zaufanej osoby dorosłej i pokazanie jej kartki, zamiast wymagać zapamiętania skomplikowanej procedury."
+          ],
+          "bullets": [
+            "Zapisz osobę odpowiedzialną za plan, datę aktualizacji i dane kontaktowe domowników.",
+            "Podaj kontakt spoza okolicy, dwa miejsca spotkania, trasy i wariant na wypadek zagrożenia w wybranym miejscu.",
+            "Ustal, kto odbiera osoby zależne i co zrobić, gdy nie może dotrzeć.",
+            "Przygotuj kopie w dostępnej formie, na przykład dużym drukiem lub w formacie obsługiwanym przez technologie asystujące."
+          ],
+          "image": {
+            "src": "/images/blog/survival_kit_checklist.svg",
+            "alt": "Ilustracja dotycząca listy wyposażenia awaryjnego.",
+            "caption": "Przechowuj pisemny plan łączności razem z rzeczami, które domownicy łatwo odnajdą."
+          },
+          "sourceIds": [
+            "fema-plan"
+          ]
+        },
+        {
+          "id": "choose-channels",
+          "heading": "Który sposób kontaktu wybrać jako pierwszy?",
+          "answer": "Aby przekazać zwykłą informację o bezpieczeństwie podczas przeciążenia sieci, spróbuj wysłać krótki SMS i unikaj wielokrotnych połączeń. Jeśli wiadomość nie dotrze, zastosuj kolejny ustalony sposób, na przykład inne dostępne łącze lub osobiste sprawdzenie sytuacji. Żaden kanał komórkowy ani internetowy nie daje gwarancji działania.",
+          "paragraphs": [
+            "Ustal prosty format wiadomości: imię, sytuacja, obecne miejsce, pilna potrzeba i następny zamiar. Na przykład: „Marta bezpieczna, w szkole, zostaję tutaj; następny kontakt 18:00”. W razie potrzeby dodaj godzinę, ponieważ opóźniona wiadomość może opisywać wcześniejszą sytuację. Wysłanie nie jest dowodem odbioru. Jeśli to możliwe, poproś o krótkie potwierdzenie i nie wysyłaj tej samej treści wielokrotnie, gdy nie ma odpowiedzi.",
+            "Ustalcie możliwe do zapamiętania pory kontaktu, na przykład rano i wieczorem, oraz czas oczekiwania przed uruchomieniem wariantu zastępczego. To ustalenia domowe, a nie obietnica, że sieć będzie wtedy działać. Osoba spoza okolicy może zbierać wiadomości i przekazywać je dalej, gdy istnieje połączenie. Jeśli go nie ma, plan nadal musi działać: pozostań w bezpiecznym miejscu lub zastosuj uzgodnioną procedurę spotkania, uwzględniając bieżące polecenia służb.",
+            "Oddziel odbieranie informacji od ich wysyłania. Radio na baterie może pomóc usłyszeć komunikaty, ale zwykle nie pozwala skontaktować się z rodziną. Komunikator internetowy potrzebuje działającego połączenia z internetem; domowe Wi-Fi wymaga także sprawnego sprzętu i połączenia operatora. Sprawdź wcześniej dostępne alternatywy i zapisz ich ograniczenia, zamiast zakładać, że zasilony router automatycznie przywróci internet."
+          ],
+          "bullets": [
+            "Przekazuj krótkie, jasne informacje; przy zawodnej łączności ogranicz zdjęcia i długie rozmowy.",
+            "Brak doręczenia lub odpowiedzi oznacza niepewność, a nie dowód, że komuś grozi niebezpieczeństwo.",
+            "Uzgodnij bezpieczny sposób osobistego sprawdzenia sytuacji oraz moment jego zastosowania.",
+            "Jeśli lokalne polecenia są sprzeczne z harmonogramem rodziny, postępuj zgodnie z nimi."
+          ],
+          "table": {
+            "headers": [
+              "Sposób",
+              "Do czego się przydaje",
+              "Główne ograniczenie"
+            ],
+            "rows": [
+              [
+                "SMS",
+                "Krótkie meldunki przy dostępnej sieci komórkowej",
+                "Może dotrzeć z opóźnieniem lub wcale"
+              ],
+              [
+                "Połączenie głosowe",
+                "Pilne ustalenia, gdy połączenie działa",
+                "Może się nie udać albo trafić na przeciążenie"
+              ],
+              [
+                "Komunikator internetowy",
+                "Wiadomości przy działającym dostępie do danych",
+                "Zależy od urządzeń, zasilania i internetu"
+              ],
+              [
+                "Radio na baterie",
+                "Odbieranie komunikatów radiowych",
+                "Zwykle działa jednokierunkowo; znaczenie mają zasięg i baterie"
+              ],
+              [
+                "Ustalone miejsce spotkania",
+                "Spotkanie bez działającej sieci",
+                "Droga może być niebezpieczna lub niedostępna"
+              ]
+            ]
+          },
+          "sourceIds": [
+            "fema-plan",
+            "rcb-guide",
+            "fcc-outage"
+          ]
+        },
+        {
+          "id": "power-and-information",
+          "heading": "Jak zapewnić zasilanie urządzeń i znaleźć wiarygodne informacje?",
+          "answer": "Przygotuj naładowane zasilanie awaryjne, pasujące przewody i radio na baterie lub z korbką, a przed awarią sprawdź ich działanie. Zapisz lokalne stacje i oficjalne źródła informacji. Zapas energii może zasilić urządzenie, ale nie gwarantuje działania sieci komórkowej, internetu ani nadawcy radiowego.",
+          "paragraphs": [
+            "Ułóż listę najważniejszych urządzeń według priorytetu: może to być telefon głównego opiekuna, radio, sprzęt wspomagający i drugi telefon. Sprawdź, czy każdy przewód i wtyczka rzeczywiście pasują. Naładuj powerbanki wcześniej, przestrzegaj instrukcji producenta dotyczących przechowywania i ładowania oraz okresowo sprawdzaj pełny cykl ładowania. Większa przenośna stacja zasilania może przydać się do zgodnych urządzeń, ale czas pracy zależy od obciążenia, stanu sprzętu i sposobu użycia. Sprawdź dane producenta i wykonaj bezpieczną próbę zamiast przyjmować uniwersalny czas działania.",
+            "Zapisz częstotliwości lokalnych stacji przekazujących komunikaty urzędowe i naucz się ustawiać radio bez dostępu do internetu. W Polsce Rządowe Centrum Bezpieczeństwa zaleca słuchanie radia oraz stosowanie się do oficjalnych alertów i poleceń. W innym kraju ustal właściwy lokalny organ i jego kanały nadawania. Notuj źródło oraz godzinę informacji, a niepokojące doniesienia potwierdzaj w oficjalnym źródle przed przekazaniem ich dalej.",
+            "Jeśli ktoś korzysta ze sprzętu medycznego wymagającego prądu, omów indywidualny plan zasilania awaryjnego i ewentualnego przeniesienia z lekarzem oraz dostawcą sprzętu jeszcze przed awarią. Ładowarka do telefonu nie jest automatycznie odpowiednia do aparatury medycznej. Jeśli używasz agregatu spalinowego, przestrzegaj lokalnych zasad i instrukcji producenta. CDC ostrzega, aby nie uruchamiać go w domu ani garażu i ustawić go na zewnątrz, z dala od drzwi, okien i wentylacji, ponieważ spaliny zawierają tlenek węgla."
+          ],
+          "bullets": [
+            "Trzymaj razem naładowany powerbank, pasujące przewody, zapas baterii do radia i latarkę.",
+            "Zapisz na papierze stacje radiowe oraz oficjalne lokalne kanały informacji.",
+            "Sprawdź sprzęt z urządzeniami, których rzeczywiście zamierzasz używać.",
+            "Urządzenia spalające paliwo ustawiaj na zewnątrz, z dala od otworów, i używaj odpowiedniego czujnika czadu."
+          ],
+          "image": {
+            "src": "/images/blog/emergency_vehicle_kit.svg",
+            "alt": "Ilustracja dotycząca samochodowego zestawu awaryjnego.",
+            "caption": "Jeśli samochód jest częścią planu, dodaj pasujące akcesoria do ładowania i papierową kopię kontaktów."
+          },
+          "sourceIds": [
+            "cdc-power",
+            "cdc-co",
+            "rcb-guide"
+          ],
+          "productId": "portable-power-station"
+        },
+        {
+          "id": "during-outage",
+          "heading": "Co zrobić, gdy zacznie się awaria?",
+          "answer": "Najpierw sprawdź, czy nie ma bezpośredniego zagrożenia, oszczędzaj energię urządzeń i zastosuj ustalony sposób kontaktu. Słuchaj oficjalnych komunikatów, zapisuj potwierdzone informacje i przejdź do wariantu zastępczego, jeśli kontakt się nie uda. W nagłym zagrożeniu dzwoń pod numer alarmowy, a gdy połączenie nie działa, poszukaj innej dostępnej drogi wezwania pomocy.",
+          "paragraphs": [
+            "Ustal, czy problem dotyczy jednego urządzenia, domowego łącza czy większego obszaru, ale nie poświęcaj diagnostyce tyle czasu, by przeoczyć ostrzeżenie. Sprawdź baterię telefonu i dostępny sygnał, a jeśli jest to bezpieczne, zapytaj kogoś w pobliżu o działanie jego usługi. Ogranicz niepotrzebne korzystanie z ekranu i aktywność w tle. Zachowaj urządzenie dostępne do połączeń alarmowych i odbioru ostrzeżeń; całkowite wyłączenie może oznaczać przeoczenie komunikatu.",
+            "Wyślij jeden krótki meldunek według uzgodnionego wzoru. Zanotuj godzinę wysłania i to, czy ktoś potwierdził odbiór. Sprawdź sytuację osób potrzebujących wsparcia zgodnie z planem; jeśli jest to odpowiednie i bezpieczne, poproś zaufanego sąsiada o pomoc. Nie przemieszczaj się przez niebezpieczny teren tylko po to, aby dotrzymać godziny spotkania. Jeśli służby nakazują ewakuację lub pozostanie w schronieniu, ich aktualne polecenia mają pierwszeństwo.",
+            "W Polsce i innych krajach Unii Europejskiej numerem alarmowym jest 112; w pozostałych krajach użyj właściwego lokalnego numeru. Podaj miejsce, rodzaj zdarzenia, bezpośrednie zagrożenie i szczególne potrzeby dotyczące dostępu. Łączność alarmowa również może zostać zakłócona: odpowiedź polskiego rządu opisuje awarię numeru 112 w 2025 r., a FCC badała wpływ awarii sieci komórkowej w 2026 r. na łączność alarmową. Jeśli połączenie się nie uda, spróbuj innego dostępnego telefonu lub operatora, poproś osobę w pobliżu o telefon albo udaj się po pomoc do obsadzonej placówki służb, o ile droga jest bezpieczna. Nie zakładaj, że wysłanie SMS-a pod numer alarmowy jest obsługiwane w danym miejscu.",
+            "Jeśli domownicy są rozdzieleni i żadna łączność nie działa, zastosuj wcześniej ustalony wariant: pozostań w bezpiecznym miejscu albo idź do miejsca spotkania tylko wtedy, gdy jest to bezpieczne. Jeżeli rodzina uzgodniła taką metodę, zostaw opatrzoną datą wiadomość w umówionym, niepublicznym miejscu, bez zbędnych danych osobowych. Kartka ani brak meldunku nie zastąpią wezwania pomocy w razie bezpośredniego zagrożenia."
+          ],
+          "bullets": [
+            "Najpierw bezpieczeństwo: przestrzegaj lokalnych poleceń ewakuacji, schronienia i innych instrukcji.",
+            "Wyślij krótki meldunek, oszczędzaj baterię i sprawdź uzgodniony harmonogram.",
+            "W nagłych sytuacjach korzystaj ze służb alarmowych; jeśli połączenie zawiedzie, poszukaj innego sposobu wezwania pomocy.",
+            "Nie uznawaj ciszy za potwierdzenie ani bezpieczeństwa, ani zagrożenia."
+          ],
+          "sourceIds": [
+            "rcb-guide",
+            "fema-plan",
+            "poland-112",
+            "fcc-outage"
+          ]
+        },
+        {
+          "id": "practice-recovery",
+          "heading": "Jak ćwiczyć plan i co zrobić po przywróceniu usług?",
+          "answer": "Przećwicz wysłanie krótkiego meldunku, kontakt z osobą spoza okolicy i odnalezienie miejsc spotkania bez polegania na telefonie. Po przywróceniu usług potwierdź sytuację wszystkich, naładuj sprzęt i przeanalizuj problemy. Aktualizuj dane oraz powtarzaj ćwiczenie co najmniej raz w roku lub po zmianie okoliczności.",
+          "paragraphs": [
+            "Przeprowadź krótkie ćwiczenie w normalnych warunkach. Przedstaw domownikom scenariusz: internet nie działa, jeden dorosły jest poza domem, a dziecko w szkole. Poproś, aby każdy znalazł papierową kartkę, powiedział, z kim się kontaktuje i gdzie będzie czekać, oraz wyjaśnił, co zrobi, gdy droga jest niebezpieczna. Sprawdź, czy każda osoba rzeczywiście może skorzystać z wybranej metody, w tym osoby z potrzebami związanymi ze słuchem, wzrokiem, poruszaniem się, językiem lub rozumieniem informacji. Ustal pomocnika oraz zastępstwo na wypadek jego nieobecności.",
+            "Ćwicz o różnych porach dnia i sprawdź rzeczywiste zasady szkoły oraz placówek opiekuńczych, zamiast ich domyślać się. Wypróbuj radio w domu, obejrzyj baterie i przewody oraz potwierdź, że osoba kontaktowa spoza okolicy nadal zgadza się pełnić tę funkcję. FEMA zaleca przegląd i ćwiczenie rodzinnego planu co najmniej raz w roku albo po zmianie informacji. Przeprowadzka, nowy numer, zmiana leków lub osoby odbierającej dziecko to powód do wcześniejszej aktualizacji.",
+            "Po powrocie usług wyślij krótki końcowy meldunek i upewnij się, że wiadomości opisują obecną sytuację: oczekujące w kolejce komunikaty mogą być stare. Powiedz osobie kontaktowej spoza okolicy, kiedy może przestać przekazywać wiadomości. Naładuj telefony i zapasowe baterie, uzupełnij zużyte rzeczy oraz sprawdź urządzenia zgodnie z instrukcjami. Zapisz, które kontakty, trasy lub urządzenia zawiodły, i popraw zarówno kopie papierowe, jak i zapisane cyfrowo. Jeśli zdarzenie ujawniło stały problem z opieką lub dostępnością, rozwiąż go z właściwą placówką albo siecią wsparcia przed kolejnym ćwiczeniem."
+          ],
+          "bullets": [
+            "Przećwicz realistyczny scenariusz i poproś każdą osobę o wyjaśnienie jej następnego kroku.",
+            "Sprawdź dostępność planu, upoważnienia do odbioru i bezpieczeństwo tras.",
+            "Po awarii potwierdź zakończenie wymiany informacji oraz uzupełnij energię i zapasy.",
+            "Opatrz poprawiony plan datą i wymień nieaktualne kopie."
+          ],
+          "sourceIds": [
+            "fema-plan",
+            "cdc-power"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Czy SMS zawsze zadziała, gdy nie można zadzwonić?",
+          "answer": "Nie. SMS może dotrzeć z opóźnieniem albo wcale, a jego wysłanie nie dowodzi odbioru. Wypróbuj kolejny uzgodniony sposób i zachowaj plan osobistego kontaktu na wypadek całkowitej utraty łączności."
+        },
+        {
+          "question": "Czy powerbank przywróci domowy internet?",
+          "answer": "Nie. Może zasilić zgodne urządzenie, ale dostęp do internetu zależy także od routera, innych niezbędnych urządzeń i sieci operatora. Sprawdź zgodność oraz przetestuj zestaw wcześniej."
+        },
+        {
+          "question": "Czy wszyscy powinni od razu iść do miejsca spotkania?",
+          "answer": "Tylko jeśli przewiduje to plan i droga jest bezpieczna. Aktualne polecenia ewakuacji lub pozostania w schronieniu mają pierwszeństwo. Wcześniej uzgodnijcie bezpieczne miejsce oczekiwania, gdy podróż jest niebezpieczna."
+        },
+        {
+          "question": "Jak często aktualizować plan?",
+          "answer": "Przeglądaj i ćwicz go co najmniej raz w roku oraz po każdej istotnej zmianie informacji lub potrzeb domowników. Wymień zarówno papierowe, jak i cyfrowe kopie dostępne bez internetu."
+        }
+      ],
+      "sources": [
+        {
+          "id": "fema-plan",
+          "title": "Family Emergency Communication Planning Document",
+          "publisher": "Federal Emergency Management Agency",
+          "url": "https://www.ready.gov/sites/default/files/2020-03/family-emergency-communication-planning-document.pdf",
+          "accessedAt": "2026-12-04"
+        },
+        {
+          "id": "rcb-guide",
+          "title": "Bądź gotowy!",
+          "publisher": "Rządowe Centrum Bezpieczeństwa",
+          "url": "https://www.gov.pl/attachment/84667242-de38-4a41-ac7f-7e3f6d86375e",
+          "accessedAt": "2026-12-04"
+        },
+        {
+          "id": "cdc-power",
+          "title": "Power Sources",
+          "publisher": "Centers for Disease Control and Prevention",
+          "url": "https://www.cdc.gov/prepare-your-health/take-action/power-sources.html",
+          "publishedAt": "2024-04-18",
+          "accessedAt": "2026-12-04"
+        },
+        {
+          "id": "cdc-co",
+          "title": "What to Do to Protect Yourself During a Power Outage",
+          "publisher": "Centers for Disease Control and Prevention",
+          "url": "https://www.cdc.gov/natural-disasters/response/what-to-do-protect-yourself-during-a-power-outage.html",
+          "publishedAt": "2026-08-26",
+          "accessedAt": "2026-12-04"
+        },
+        {
+          "id": "fcc-outage",
+          "title": "Public Safety and Homeland Security Bureau Seeks Information on Effects of January 2026 Verizon Outage",
+          "publisher": "Federal Communications Commission",
+          "url": "https://docs.fcc.gov/public/attachments/DA-26-94A1.pdf",
+          "publishedAt": "2026-01-28",
+          "accessedAt": "2026-12-04"
+        },
+        {
+          "id": "poland-112",
+          "title": "Odpowiedź na interpelację nr 12924 w sprawie awarii numeru 112",
+          "publisher": "Sejm Rzeczypospolitej Polskiej",
+          "url": "https://www.sejm.gov.pl/sejm10.nsf/InterpelacjaTresc.xsp?key=DN6EL9",
+          "publishedAt": "2025-11-05",
+          "accessedAt": "2026-12-04"
+        }
+      ]
+    }
+  }
+}
