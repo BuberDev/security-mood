@@ -3,6 +3,7 @@ const approvedPrimaryHosts = new Set([
   "cisa.gov", "www.cisa.gov", "nist.gov", "www.nist.gov", "pages.nist.gov",
   "fbi.gov", "www.fbi.gov", "ready.gov", "www.ready.gov", "fema.gov", "www.fema.gov",
   "ftc.gov", "www.ftc.gov", "enisa.europa.eu", "www.enisa.europa.eu", "europol.europa.eu",
+  "nfpa.org", "www.nfpa.org",
   "www.europol.europa.eu", "cert.pl", "www.cert.pl", "gov.pl", "www.gov.pl",
   "bezpieczny.szczecin.eu", "www.bezpieczny.szczecin.eu",
   "etsi.org", "www.etsi.org",
