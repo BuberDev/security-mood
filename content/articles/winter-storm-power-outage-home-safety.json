@@ -1,0 +1,583 @@
+{
+  "version": 1,
+  "topicKey": "winter-storm-power-outage-home-safety",
+  "slug": "winter-storm-power-outage-home-safety",
+  "status": "published",
+  "categoryId": "emergency-prep",
+  "publishedAt": "2026-11-24",
+  "updatedAt": "2026-11-24",
+  "heroImage": "/images/blog/portable_power_station_guide.png",
+  "author": {
+    "name": "Security Mood Research Desk",
+    "role": {
+      "en": "Security and resilience editorial team",
+      "pl": "Redakcja bezpieczeństwa i odporności"
+    },
+    "credentials": {
+      "en": "Editorial guidance reviewed against public-agency sources; no certification or laboratory testing is claimed.",
+      "pl": "Porady redakcyjne sprawdzone na podstawie źródeł instytucji publicznych; nie deklarujemy certyfikacji ani badań laboratoryjnych."
+    }
+  },
+  "internalLinks": [
+    {
+      "href": "/blog",
+      "label": {
+        "en": "More safety and preparedness guides",
+        "pl": "Więcej poradników o bezpieczeństwie i przygotowaniu"
+      }
+    },
+    {
+      "href": "/favorites",
+      "label": {
+        "en": "Review your saved items",
+        "pl": "Przejrzyj zapisane produkty"
+      }
+    },
+    {
+      "href": "/landing",
+      "label": {
+        "en": "Explore Security Mood",
+        "pl": "Poznaj Security Mood"
+      }
+    }
+  ],
+  "productIds": [
+    "solar-emergency-radio",
+    "emergency-blanket-set",
+    "portable-power-station"
+  ],
+  "locales": {
+    "en": {
+      "title": "Home Safety During a Winter Storm and Power Outage",
+      "excerpt": "Prepare for a winter storm with a practical plan for warmth, safe backup power, food, communication and deciding when to leave.",
+      "heroAlt": "Portable power station shown as part of an emergency power guide.",
+      "quickAnswer": "Before a winter storm, stock water, ready-to-eat food, medicines, warm layers and battery-powered lights, and agree on a communication and evacuation plan. During an outage, stay indoors when safe, monitor alerts, use combustion equipment only as directed, and keep generators outdoors. Leave early if your home cannot remain safe.",
+      "keyTakeaways": [
+        "Prepare supplies and a destination before bad weather makes travel difficult; plan extra support for people who depend on medical equipment.",
+        "Use a battery-backed carbon monoxide alarm and never heat a home with a gas oven, outdoor grill or generator.",
+        "Keep a portable generator outdoors at least 20 feet, or about 6 metres, from doors, windows and vents.",
+        "Keep refrigerator and freezer doors closed, and use food-safety time limits rather than taste to decide what to discard.",
+        "Monitor local alerts and reassess warmth, medical needs, water and road conditions throughout the outage."
+      ],
+      "methodology": "The editorial team compared public-agency guidance on winter weather, outages, carbon monoxide and food safety. The requested FEMA consolidated hazard-sheet PDF was found in search indexing, but its direct file could not be fetched in this research session; the winter-storm guidance here was therefore checked against accessible CDC, National Weather Service and Polish government pages. Sources were checked on 2026-12-04, after the specified publication and update date of 2026-11-24. This is general guidance, not a local forecast, medical assessment or equipment test. Follow current local instructions and the manufacturer's directions.",
+      "sections": [
+        {
+          "id": "prepare-before-storm",
+          "heading": "Prepare the home and household before the storm",
+          "answer": "Before severe weather arrives, assemble supplies for at least three days, check the forecast, charge essential devices and agree on where your household will go if home becomes unsafe. Include water, food that needs no cooking, medicines, lighting, warm clothing and a way to receive official alerts without relying solely on mains power.",
+          "paragraphs": [
+            "Start with the people who live in or depend on the home. List prescriptions, mobility or communication needs, infant supplies, pet food and any equipment that requires electricity. Ask the equipment provider and healthcare team how long backup power will actually run the device and what to do if it fails. A battery's labelled capacity alone does not establish a safe medical runtime.",
+            "Poland's government preparedness guide recommends at least three days of household supplies and at least three litres of water per person per day. Adjust for pets, health needs and local conditions. Store ready-to-eat food and a manual can opener, and keep some cash available in case electronic payments fail.",
+            "Charge phones, power banks and any suitable backup battery before the storm. Test flashlights, spare batteries, smoke alarms and battery-backed carbon monoxide alarms. A battery or hand-crank radio can provide another way to hear emergency information; confirm which local stations carry official updates.",
+            "Reduce drafts around doors and windows, insulate exposed water lines and arrange annual inspection of a chimney or flue if you intend to use a fireplace or wood stove. Check on neighbours who may need help, while respecting their preferences and making a specific plan for contact."
+          ],
+          "bullets": [
+            "Write down emergency contacts, your address, medication details and the number for your electricity provider on paper.",
+            "Pack a small bag with medicines, identification, chargers, warm layers and pet necessities in case you must leave.",
+            "Check weather alerts and road information from the authority responsible for your location."
+          ],
+          "image": {
+            "src": "/images/blog/survival_kit_checklist.svg",
+            "alt": "Illustrated emergency supply checklist.",
+            "caption": "Build a household supply list around water, food, medicines, light and individual needs."
+          },
+          "sourceIds": [
+            "cdc-winter",
+            "nws-before",
+            "poland-blackout",
+            "cdc-power"
+          ],
+          "productId": "solar-emergency-radio"
+        },
+        {
+          "id": "safe-warmth-and-power",
+          "heading": "Stay warm without creating a fire or carbon monoxide hazard",
+          "answer": "Conserve heat by gathering in one suitable room, wearing dry layers and using blankets. Use only heating equipment intended for its setting and operated according to its instructions. Never use a gas oven for heat or run a generator, grill or other outdoor combustion device inside a home, garage or carport.",
+          "paragraphs": [
+            "Close unused rooms and reduce drafts under doors, but do not block ventilation required by heating equipment. Wear loose layers and change damp clothing promptly. Use an indoor thermometer and check vulnerable household members regularly: older adults may not notice falling temperatures as readily. Bring pets indoors where possible and make sure they have unfrozen water.",
+            "Carbon monoxide is colourless and odourless. A working battery-powered or battery-backed carbon monoxide alarm is essential when fuel-burning equipment is present, but it does not make unsafe equipment safe. Headache, dizziness, weakness, nausea or confusion can be warning signs. If an alarm sounds or poisoning is suspected, move everyone outside to fresh air immediately and call emergency services; do not re-enter until responders say it is safe.",
+            "Keep portable generators outdoors at least 20 feet, approximately 6 metres, from every door, window and vent, with exhaust directed away from buildings. Open garage doors do not make a garage safe. Use an outdoor-rated extension cord suitable for the load, follow the manufacturer's instructions and keep the generator dry as directed. Never connect it to household wiring through a wall outlet; use a professionally installed transfer arrangement when supplying household circuits.",
+            "A portable battery power station does not burn fuel while delivering stored electricity, but its capacity and output limit what it can run. Check the actual appliance power requirements, recharge options and manufacturer guidance before relying on one. Never assume it will run a space heater or medical device for the duration of an outage."
+          ],
+          "bullets": [
+            "Use flashlights or battery lanterns for lighting; keep any flame away from combustible materials and never leave it unattended.",
+            "Keep fireplace and stove flues and outdoor vents clear of snow when it is safe to check them.",
+            "If you cannot maintain a safe environment, move to a suitable warm place before the situation becomes urgent."
+          ],
+          "table": {
+            "headers": [
+              "Option",
+              "Appropriate use",
+              "Important limit"
+            ],
+            "rows": [
+              [
+                "Warm clothing and blankets",
+                "Conserve body heat indoors",
+                "They do not replace a safe destination when the home becomes too cold."
+              ],
+              [
+                "Portable battery power station",
+                "Power compatible devices within its rated output",
+                "Runtime depends on the load and available charge."
+              ],
+              [
+                "Fuel-powered generator",
+                "Use outdoors, away from openings, following instructions",
+                "Produces carbon monoxide; never operate in a garage or other enclosed space."
+              ]
+            ]
+          },
+          "image": {
+            "src": "/images/blog/bug_out_bag.svg",
+            "alt": "Illustration of an emergency evacuation bag.",
+            "caption": "Keep warm layers and essentials ready if a safe move becomes necessary."
+          },
+          "sourceIds": [
+            "cdc-winter",
+            "cdc-co",
+            "cdc-outage",
+            "poland-co",
+            "nws-before"
+          ],
+          "productId": "emergency-blanket-set"
+        },
+        {
+          "id": "outage-communication",
+          "heading": "Manage the outage and keep in touch",
+          "answer": "When power fails, check immediate hazards, report the outage to your provider and follow local weather and emergency updates. Use battery lights, conserve phone charge and check in with your agreed contact. Keep refrigerator and freezer doors closed and confirm whether tap water remains safe.",
+          "paragraphs": [
+            "Note the time the power went out. If you can do so safely, establish whether the outage affects neighbours and report it through the provider's published channel. Avoid fallen power lines and anything touching them; report the hazard to the utility or emergency services. Do not go outside simply to investigate during dangerous conditions.",
+            "Switch off or unplug sensitive appliances and equipment as appropriate, leaving a light on to signal when power returns. Follow the manufacturer's directions for medical devices. Use low-power mode on phones, reduce unnecessary screen use and keep a charged battery in reserve. A radio provides a useful alternative, but coverage and local alert channels vary.",
+            "Agree on an outside-area contact and a schedule for brief check-ins. Tell that person your location and whether anyone needs help. If a call does not connect, try a short text when service is available. If communications fail, follow the household plan and listen for official instructions rather than assuming someone has received your message.",
+            "A closed refrigerator keeps food safe for up to four hours without power. A closed, full freezer can hold its temperature for about 48 hours, or 24 hours if half full. After four hours without power or another cold source, discard refrigerated perishables such as meat, milk, eggs and leftovers. Never taste food to test its safety. Follow local health advice on drinking water and ask a pharmacist or healthcare professional about temperature-sensitive medicines."
+          ],
+          "bullets": [
+            "Record the outage start time and any temperature readings; keep doors closed as much as possible.",
+            "Use bottled, boiled or treated water according to local health instructions when the safety of the supply is uncertain.",
+            "Check household members and neighbours by an agreed method without taking unsafe travel risks."
+          ],
+          "image": {
+            "src": "/images/blog/emergency_vehicle_kit.svg",
+            "alt": "Illustration of an emergency kit for a vehicle.",
+            "caption": "If travel becomes necessary, take a vehicle kit as well as your household essentials."
+          },
+          "sourceIds": [
+            "cdc-food",
+            "cdc-outage",
+            "poland-blackout",
+            "poland-power"
+          ],
+          "productId": "portable-power-station"
+        },
+        {
+          "id": "leave-or-shelter",
+          "heading": "Decide when to stay and when to leave",
+          "answer": "Stay indoors and off dangerous roads when your home remains safe and local authorities advise sheltering. Leave early for a confirmed warm destination if you cannot meet essential heating, water or medical needs and the route is safe. Follow evacuation orders; for immediate danger, call emergency services.",
+          "paragraphs": [
+            "Before the storm, identify a friend, relative, accessible public warming centre or other suitable destination, plus a backup. Confirm that it is open and can accommodate mobility needs, medical equipment, children and pets. Plan transport and an alternative route; do not assume public transport or charging facilities will operate during the outage.",
+            "Reassess the decision as conditions change. A falling indoor temperature, inability to power essential medical equipment, lack of safe water, a worsening forecast or a lengthy expected outage can make an early move prudent. There is no single indoor temperature or outage duration that is safe for every person. Consider the most vulnerable person's needs and seek medical advice when uncertain.",
+            "If authorities order evacuation, follow their route and instructions. If a carbon monoxide alarm sounds, there is fire or another immediate danger, leave the building for fresh air and call emergency services even if the weather is severe. Do not delay for belongings.",
+            "If roads are already impassable and there is no immediate building hazard, shelter in the safest available room, conserve warmth, contact emergency services if someone is in danger and tell your contact where you are. Avoid strenuous snow clearing: overexertion in cold weather can be dangerous. If travel is necessary, tell someone your route and expected arrival time and carry a winter vehicle kit."
+          ],
+          "sourceIds": [
+            "nws-winter",
+            "nws-local",
+            "cdc-winter",
+            "fema-winter",
+            "cdc-co"
+          ]
+        },
+        {
+          "id": "recovery",
+          "heading": "Recover safely after power returns",
+          "answer": "After power returns, check people first, then assess food, water, heating and electrical equipment before returning to normal use. Avoid damaged wiring and fallen lines, follow official water advisories and restock supplies. Seek professional help for damaged heating or electrical systems.",
+          "paragraphs": [
+            "Turn appliances back on gradually and inspect them for damage before use. If you see damaged wiring, smell burning or suspect a gas leak, leave the area and contact the relevant emergency service or utility from a safe place. Do not touch fallen lines or attempt electrical repairs yourself.",
+            "Use the outage start time and food temperatures to assess the contents of the refrigerator and freezer. Food that still contains ice crystals and feels refrigerator-cold can generally be refrozen or cooked; consult the applicable food-safety guidance for the specific item. Discard questionable perishables rather than relying on smell or taste.",
+            "Continue following local water instructions until officials confirm the supply is safe. Contact a pharmacist or healthcare professional about medicines that may have exceeded their storage temperature. Replace used batteries, water, food and medicines, recharge backup devices and record what your household needs to improve before the next storm."
+          ],
+          "sourceIds": [
+            "cdc-outage",
+            "cdc-food",
+            "poland-power"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Can I run a generator in an open garage?",
+          "answer": "No. An open door does not prevent dangerous carbon monoxide buildup. Keep a portable generator outdoors at least 20 feet, about 6 metres, from doors, windows and vents, with exhaust directed away from buildings."
+        },
+        {
+          "question": "How long is food safe in a refrigerator without power?",
+          "answer": "If the door stays closed, a refrigerator keeps food safe for up to four hours. After four hours without power or another cold source, discard refrigerated perishables. Never taste food to judge its safety."
+        },
+        {
+          "question": "What should I do if the carbon monoxide alarm sounds?",
+          "answer": "Take everyone outside to fresh air immediately and call emergency services. Do not re-enter until responders say it is safe."
+        },
+        {
+          "question": "Should I leave as soon as the power goes out?",
+          "answer": "Not necessarily. Consider local instructions, road conditions, indoor warmth, available water and each person's medical needs. Leave early for a confirmed safe destination if essential needs cannot be met and travel is safe; leave immediately for an imminent hazard."
+        }
+      ],
+      "sources": [
+        {
+          "id": "fema-winter",
+          "title": "Be Prepared for Any Disaster: Full Suite of Hazard Information Sheets",
+          "publisher": "Federal Emergency Management Agency",
+          "url": "https://www.ready.gov/sites/default/files/2025-02/fema_full-suite-hazard-info-sheets.pdf",
+          "accessedAt": "2026-12-04"
+        },
+        {
+          "id": "cdc-winter",
+          "title": "Preparing for a Winter Storm",
+          "publisher": "Centers for Disease Control and Prevention",
+          "url": "https://www.cdc.gov/winter-weather/safety/index.html",
+          "publishedAt": "2026-11-19",
+          "accessedAt": "2026-12-04"
+        },
+        {
+          "id": "nws-winter",
+          "title": "Winter",
+          "publisher": "National Weather Service",
+          "url": "https://www.weather.gov/safety/winter",
+          "accessedAt": "2026-12-04"
+        },
+        {
+          "id": "nws-before",
+          "title": "Prepare! Don't Let a Winter Storm Take You by Surprise",
+          "publisher": "National Weather Service",
+          "url": "https://www.weather.gov/safety/winter-before",
+          "accessedAt": "2026-12-04"
+        },
+        {
+          "id": "nws-local",
+          "title": "Winter Weather Awareness Week",
+          "publisher": "National Weather Service",
+          "url": "https://www.weather.gov/buf/winterawareness2026",
+          "accessedAt": "2026-12-04"
+        },
+        {
+          "id": "cdc-co",
+          "title": "Avoiding Carbon Monoxide Poisoning",
+          "publisher": "Centers for Disease Control and Prevention",
+          "url": "https://www.cdc.gov/natural-disasters/psa-toolkit/avoiding-carbon-monoxide-poisoning.html",
+          "publishedAt": "2026-08-26",
+          "accessedAt": "2026-12-04"
+        },
+        {
+          "id": "cdc-outage",
+          "title": "What to Do to Protect Yourself During a Power Outage",
+          "publisher": "Centers for Disease Control and Prevention",
+          "url": "https://www.cdc.gov/natural-disasters/response/what-to-do-protect-yourself-during-a-power-outage.html",
+          "accessedAt": "2026-12-04"
+        },
+        {
+          "id": "cdc-food",
+          "title": "Discarding Food After a Power Outage",
+          "publisher": "Centers for Disease Control and Prevention",
+          "url": "https://www.cdc.gov/natural-disasters/psa-toolkit/discarding-food-after-a-power-outage.html",
+          "publishedAt": "2026-08-26",
+          "accessedAt": "2026-12-04"
+        },
+        {
+          "id": "cdc-power",
+          "title": "Power Sources",
+          "publisher": "Centers for Disease Control and Prevention",
+          "url": "https://www.cdc.gov/prepare-your-health/take-action/power-sources.html",
+          "publishedAt": "2024-04-18",
+          "accessedAt": "2026-12-04"
+        },
+        {
+          "id": "poland-blackout",
+          "title": "Długotrwały brak prądu (blackout)",
+          "publisher": "Poradnik bezpieczeństwa, Gov.pl",
+          "url": "https://www.gov.pl/web/poradnikbezpieczenstwa/dlugotrwaly-brak-pradu-blackout",
+          "accessedAt": "2026-12-04"
+        },
+        {
+          "id": "poland-co",
+          "title": "Nie dla czadu",
+          "publisher": "Rządowe Centrum Bezpieczeństwa",
+          "url": "https://www.gov.pl/web/rcb/nie-dla-czadu2",
+          "accessedAt": "2026-12-04"
+        },
+        {
+          "id": "poland-power",
+          "title": "Ważne informacje",
+          "publisher": "Ministerstwo Spraw Wewnętrznych i Administracji",
+          "url": "https://www.gov.pl/web/mswia/wazne-informacje",
+          "accessedAt": "2026-12-04"
+        }
+      ]
+    },
+    "pl": {
+      "title": "Bezpieczeństwo w domu podczas zimowej burzy i awarii zasilania",
+      "excerpt": "Przygotuj dom na zimową burzę: zaplanuj bezpieczne ogrzewanie, zasilanie awaryjne, zapasy, łączność i ewentualną ewakuację.",
+      "heroAlt": "Przenośna stacja zasilania przedstawiona w poradniku o energii awaryjnej.",
+      "quickAnswer": "Przed zimową burzą przygotuj wodę, żywność niewymagającą gotowania, leki, ciepłą odzież i latarki oraz ustal plan kontaktu i ewakuacji. Podczas awarii pozostań w domu, jeśli jest bezpieczny, śledź komunikaty i używaj urządzeń grzewczych zgodnie z instrukcją. Agregat ustawiaj wyłącznie na zewnątrz. Wyjedź odpowiednio wcześnie, jeśli dom przestaje zapewniać bezpieczeństwo.",
+      "keyTakeaways": [
+        "Zgromadź zapasy i ustal miejsce schronienia, zanim pogoda utrudni podróż; szczególnie zadbaj o osoby korzystające ze sprzętu medycznego.",
+        "Sprawdź czujkę czadu z zasilaniem bateryjnym i nigdy nie ogrzewaj domu piekarnikiem gazowym, grillem ani agregatem.",
+        "Przenośny agregat ustaw na zewnątrz, co najmniej 6 metrów od drzwi, okien i otworów wentylacyjnych.",
+        "Nie otwieraj bez potrzeby lodówki ani zamrażarki; bezpieczeństwa żywności nie sprawdza się przez próbowanie.",
+        "Śledź lokalne komunikaty i regularnie oceniaj temperaturę, potrzeby zdrowotne, dostęp do wody oraz stan dróg."
+      ],
+      "methodology": "Redakcja porównała zalecenia instytucji publicznych dotyczące zimowej pogody, awarii prądu, czadu i bezpieczeństwa żywności. Wskazany zbiorczy plik FEMA ze wskazówkami dotyczącymi zagrożeń odnaleziono w indeksie wyszukiwarki, ale nie udało się bezpośrednio pobrać go podczas tego przeglądu; zalecenia dotyczące zimowej burzy sprawdzono więc także w dostępnych materiałach CDC, amerykańskiej służby meteorologicznej i polskich instytucji publicznych. Źródła sprawdzono 2026-12-04, po wskazanej dacie publikacji i aktualizacji 2026-11-24. To ogólne wskazówki, a nie lokalna prognoza, ocena medyczna ani test sprzętu. Stosuj aktualne zalecenia lokalnych służb i instrukcje producentów.",
+      "sections": [
+        {
+          "id": "prepare-before-storm",
+          "heading": "Przygotuj dom i domowników przed burzą",
+          "answer": "Przed nadejściem trudnej pogody zgromadź zapasy na co najmniej trzy dni, sprawdź prognozę, naładuj potrzebne urządzenia i ustal miejsce, do którego możecie się udać, gdy dom stanie się niebezpieczny. Uwzględnij wodę, żywność bez gotowania, leki, oświetlenie, ciepłą odzież i sposób odbierania komunikatów bez zasilania sieciowego.",
+          "paragraphs": [
+            "Zacznij od potrzeb osób mieszkających w domu i tych, które liczą na twoją pomoc. Spisz leki, potrzeby związane z poruszaniem się i komunikacją, artykuły dla niemowląt, karmę dla zwierząt oraz urządzenia wymagające prądu. Zapytaj dostawcę sprzętu i personel medyczny, jak długo rzeczywiście wystarczy zasilanie awaryjne i co zrobić w razie jego utraty. Sama pojemność podana na baterii nie potwierdza bezpiecznego czasu pracy urządzenia medycznego.",
+            "Polski poradnik bezpieczeństwa zaleca zapasy domowe na co najmniej trzy dni oraz minimum trzy litry wody dziennie na osobę. Zwiększ ilość odpowiednio do potrzeb zdrowotnych, zwierząt i lokalnych warunków. Przygotuj żywność gotową do spożycia, ręczny otwieracz oraz trochę gotówki na wypadek niedziałających płatności elektronicznych.",
+            "Przed burzą naładuj telefony, powerbanki i odpowiednie akumulatory awaryjne. Sprawdź latarki, zapas baterii, czujki dymu i czujki czadu z zasilaniem bateryjnym lub podtrzymaniem. Radio na baterie albo korbkę może być dodatkowym źródłem informacji; wcześniej sprawdź, które lokalne stacje przekazują oficjalne komunikaty.",
+            "Uszczelnij drzwi i okna, zaizoluj narażone na mróz rury i zadbaj o coroczny przegląd komina lub przewodu dymowego, jeśli zamierzasz używać kominka albo pieca na drewno. Ustal sposób kontaktu z sąsiadami, którzy mogą potrzebować pomocy, szanując ich decyzje i potrzeby."
+          ],
+          "bullets": [
+            "Zapisz na papierze numery alarmowe, adres, informacje o lekach i numer operatora energetycznego.",
+            "Spakuj niewielką torbę z lekami, dokumentami, ładowarkami, ciepłą odzieżą i rzeczami dla zwierząt.",
+            "Sprawdzaj ostrzeżenia pogodowe i komunikaty drogowe właściwe dla swojej miejscowości."
+          ],
+          "image": {
+            "src": "/images/blog/survival_kit_checklist.svg",
+            "alt": "Ilustrowana lista wyposażenia awaryjnego.",
+            "caption": "Dopasuj domowe zapasy wody, żywności, leków i oświetlenia do potrzeb domowników."
+          },
+          "sourceIds": [
+            "cdc-winter",
+            "nws-before",
+            "poland-blackout",
+            "cdc-power"
+          ],
+          "productId": "solar-emergency-radio"
+        },
+        {
+          "id": "safe-warmth-and-power",
+          "heading": "Ogrzewaj się bez ryzyka pożaru i zatrucia czadem",
+          "answer": "Oszczędzaj ciepło, zbierając domowników w jednym odpowiednim pokoju, zakładając suche warstwy odzieży i korzystając z koców. Używaj urządzeń grzewczych wyłącznie zgodnie z ich przeznaczeniem i instrukcją. Nigdy nie ogrzewaj domu piekarnikiem gazowym ani nie uruchamiaj agregatu czy grilla w domu, garażu lub wiacie.",
+          "paragraphs": [
+            "Zamknij nieużywane pomieszczenia i ogranicz przeciągi pod drzwiami, ale nie zasłaniaj wentylacji potrzebnej urządzeniom grzewczym. Noś luźne warstwy i szybko zmieniaj wilgotną odzież. Korzystaj z termometru pokojowego i regularnie sprawdzaj samopoczucie osób bardziej narażonych: osoby starsze mogą słabiej odczuwać spadek temperatury. Jeśli to możliwe, zabierz zwierzęta do środka i zapewnij im niezamarzniętą wodę.",
+            "Tlenek węgla, czyli czad, jest bezbarwny i bezwonny. Sprawna czujka czadu z baterią lub podtrzymaniem jest niezbędna przy urządzeniach spalających paliwo, lecz nie usprawiedliwia ich niebezpiecznego używania. Ból i zawroty głowy, osłabienie, nudności lub dezorientacja mogą być sygnałami zatrucia. Jeśli czujka alarmuje albo podejrzewasz zatrucie, natychmiast wyprowadź wszystkich na świeże powietrze i wezwij służby; nie wracaj do budynku bez ich zgody.",
+            "Przenośny agregat ustaw na zewnątrz, co najmniej 20 stóp, czyli około 6 metrów, od każdych drzwi, okna i otworu wentylacyjnego, kierując spaliny od budynków. Otwarcie bramy nie czyni garażu bezpiecznym. Użyj przedłużacza przeznaczonego do pracy na zewnątrz i odpowiedniego do obciążenia, przestrzegaj instrukcji oraz chroń agregat przed wilgocią zgodnie z zaleceniami producenta. Nigdy nie podłączaj go do instalacji przez gniazdko; zasilanie obwodów domu wymaga profesjonalnie zainstalowanego układu przełączającego.",
+            "Przenośna stacja zasilania z akumulatorem nie spala paliwa podczas oddawania zgromadzonej energii, ale jej pojemność i moc wyjściowa ograniczają możliwe zastosowania. Przed zakupem lub użyciem sprawdź rzeczywiste zapotrzebowanie urządzeń, możliwości ładowania i instrukcję producenta. Nie zakładaj, że stacja zasili grzejnik albo sprzęt medyczny przez cały czas awarii."
+          ],
+          "bullets": [
+            "Do oświetlenia wybieraj latarki lub lampy bateryjne; otwarty płomień trzymaj z dala od materiałów palnych i nigdy nie zostawiaj go bez nadzoru.",
+            "Gdy można to zrobić bezpiecznie, usuwaj śnieg blokujący zewnętrzne wyloty i przewody odprowadzające spaliny.",
+            "Jeśli nie możesz utrzymać bezpiecznych warunków, przenieś się do odpowiedniego, ogrzewanego miejsca, zanim sytuacja stanie się nagła."
+          ],
+          "table": {
+            "headers": [
+              "Rozwiązanie",
+              "Zastosowanie",
+              "Ważne ograniczenie"
+            ],
+            "rows": [
+              [
+                "Ciepła odzież i koce",
+                "Ograniczają utratę ciepła w pomieszczeniu",
+                "Nie zastąpią bezpiecznego schronienia, gdy w domu zrobi się zbyt zimno."
+              ],
+              [
+                "Przenośna stacja zasilania",
+                "Zasila zgodne urządzenia w granicach swojej mocy",
+                "Czas pracy zależy od obciążenia i poziomu naładowania."
+              ],
+              [
+                "Agregat spalinowy",
+                "Pracuje na zewnątrz, z dala od otworów, zgodnie z instrukcją",
+                "Wytwarza czad; nigdy nie uruchamiaj go w garażu ani innym zamkniętym miejscu."
+              ]
+            ]
+          },
+          "image": {
+            "src": "/images/blog/bug_out_bag.svg",
+            "alt": "Ilustracja plecaka ewakuacyjnego.",
+            "caption": "Przygotuj ciepłą odzież i niezbędne rzeczy na wypadek konieczności opuszczenia domu."
+          },
+          "sourceIds": [
+            "cdc-winter",
+            "cdc-co",
+            "cdc-outage",
+            "poland-co",
+            "nws-before"
+          ],
+          "productId": "emergency-blanket-set"
+        },
+        {
+          "id": "outage-communication",
+          "heading": "Postępuj podczas awarii i utrzymuj kontakt",
+          "answer": "Gdy zabraknie prądu, sprawdź bezpośrednie zagrożenia, zgłoś awarię operatorowi i śledź lokalne komunikaty pogodowe oraz alarmowe. Korzystaj z oświetlenia bateryjnego, oszczędzaj telefon i skontaktuj się z ustaloną osobą. Nie otwieraj bez potrzeby lodówki ani zamrażarki i sprawdź, czy woda jest bezpieczna.",
+          "paragraphs": [
+            "Zanotuj godzinę zaniku zasilania. Jeśli możesz to zrobić bezpiecznie, ustal, czy sąsiedzi również nie mają prądu, i zgłoś awarię oficjalnym kanałem operatora. Nie zbliżaj się do zerwanych przewodów ani przedmiotów, które ich dotykają; zgłoś zagrożenie służbom lub operatorowi. Nie wychodź na zewnątrz tylko po to, by sprawdzić sytuację podczas niebezpiecznej pogody.",
+            "Wyłącz lub odłącz wrażliwe urządzenia, jeśli jest to właściwe, pozostawiając jedną lampę jako sygnał powrotu prądu. W przypadku sprzętu medycznego postępuj według instrukcji. Włącz oszczędzanie energii w telefonie, ogranicz korzystanie z ekranu i zachowaj naładowany akumulator w rezerwie. Radio jest dodatkowym źródłem informacji, lecz jego zasięg i dostępne komunikaty zależą od miejsca.",
+            "Ustal osobę kontaktową spoza okolicy i pory krótkich meldunków. Przekaż jej swoją lokalizację oraz informację, czy ktoś potrzebuje pomocy. Jeśli połączenie nie dochodzi do skutku, spróbuj wysłać krótki SMS, gdy sieć będzie dostępna. Przy utracie łączności korzystaj z wcześniej ustalonego planu i nasłuchuj komunikatów, zamiast zakładać, że wiadomość dotarła.",
+            "Zamknięta lodówka utrzymuje żywność bezpieczną przez maksymalnie cztery godziny bez prądu. Zamknięta, pełna zamrażarka utrzymuje odpowiednie warunki przez około 48 godzin, a w połowie pełna przez 24 godziny. Po czterech godzinach bez prądu lub innego źródła chłodu wyrzuć łatwo psujące się produkty z lodówki, takie jak mięso, mleko, jajka i resztki potraw. Nigdy nie próbuj jedzenia, aby ocenić jego bezpieczeństwo. Stosuj lokalne zalecenia dotyczące wody, a o leki wymagające chłodzenia zapytaj farmaceutę lub pracownika ochrony zdrowia."
+          ],
+          "bullets": [
+            "Zapisz godzinę awarii i ewentualne odczyty temperatury; jak najrzadziej otwieraj urządzenia chłodnicze.",
+            "Jeśli bezpieczeństwo wody jest niepewne, używaj wody butelkowanej, przegotowanej lub uzdatnionej zgodnie z lokalnymi zaleceniami.",
+            "Sprawdzaj sytuację domowników i sąsiadów ustalonym sposobem, nie podejmując niebezpiecznej podróży."
+          ],
+          "image": {
+            "src": "/images/blog/emergency_vehicle_kit.svg",
+            "alt": "Ilustracja samochodowego zestawu awaryjnego.",
+            "caption": "Jeśli podróż okaże się konieczna, zabierz zestaw samochodowy oraz najważniejsze rzeczy domowników."
+          },
+          "sourceIds": [
+            "cdc-food",
+            "cdc-outage",
+            "poland-blackout",
+            "poland-power"
+          ],
+          "productId": "portable-power-station"
+        },
+        {
+          "id": "leave-or-shelter",
+          "heading": "Zdecyduj, czy zostać, czy wyjechać",
+          "answer": "Pozostań w domu i unikaj niebezpiecznych dróg, jeśli budynek jest bezpieczny, a lokalne służby zalecają pozostanie na miejscu. Wyjedź odpowiednio wcześnie do potwierdzonego ciepłego schronienia, jeśli nie możesz zapewnić ogrzewania, wody lub opieki medycznej, a droga jest przejezdna. Wykonuj polecenia ewakuacji; w bezpośrednim zagrożeniu wezwij służby.",
+          "paragraphs": [
+            "Jeszcze przed burzą ustal miejsce u bliskich, dostępny punkt ogrzewania lub inne odpowiednie schronienie oraz wariant zapasowy. Potwierdź, że miejsce jest otwarte i przyjmie osoby o ograniczonej mobilności, sprzęt medyczny, dzieci oraz zwierzęta. Zaplanuj transport i alternatywną trasę; nie zakładaj, że komunikacja publiczna lub punkty ładowania będą działały podczas awarii.",
+            "Ponawiaj ocenę wraz ze zmianą warunków. Spadająca temperatura w domu, brak zasilania niezbędnego sprzętu medycznego, brak bezpiecznej wody, pogarszająca się prognoza lub przewidywana długa awaria mogą przemawiać za wcześniejszym wyjazdem. Nie istnieje jedna temperatura ani jeden czas awarii bezpieczny dla wszystkich. Uwzględnij potrzeby najbardziej narażonej osoby i w razie wątpliwości zasięgnij porady medycznej.",
+            "Jeżeli służby zarządzą ewakuację, stosuj się do wskazanej trasy i poleceń. Jeśli uruchomi się czujka czadu, wybuchnie pożar lub wystąpi inne bezpośrednie zagrożenie, opuść budynek, wyjdź na świeże powietrze i wezwij służby nawet podczas złej pogody. Nie zwlekaj z powodu rzeczy osobistych.",
+            "Jeśli drogi są już nieprzejezdne, a budynek nie stwarza bezpośredniego zagrożenia, schroń się w najbezpieczniejszym dostępnym pomieszczeniu i oszczędzaj ciepło. Gdy ktoś jest zagrożony, wezwij pomoc i przekaż osobie kontaktowej swoją lokalizację. Unikaj nadmiernego wysiłku przy odśnieżaniu. Jeśli podróż jest konieczna, poinformuj kogoś o trasie i przewidywanej godzinie przyjazdu oraz zabierz zimowy zestaw samochodowy."
+          ],
+          "sourceIds": [
+            "nws-winter",
+            "nws-local",
+            "cdc-winter",
+            "fema-winter",
+            "cdc-co"
+          ]
+        },
+        {
+          "id": "recovery",
+          "heading": "Bezpiecznie wróć do codzienności po awarii",
+          "answer": "Po przywróceniu prądu najpierw sprawdź stan domowników, a następnie oceń bezpieczeństwo żywności, wody, ogrzewania i urządzeń elektrycznych. Omijaj uszkodzone przewody, stosuj komunikaty dotyczące wody i uzupełnij zapasy. Naprawę uszkodzonej instalacji lub ogrzewania powierz fachowcom.",
+          "paragraphs": [
+            "Włączaj urządzenia stopniowo i przed użyciem sprawdź, czy nie są uszkodzone. Jeśli widzisz uszkodzone przewody, czujesz zapach spalenizny lub podejrzewasz wyciek gazu, opuść zagrożone miejsce i z bezpiecznej odległości skontaktuj się z właściwymi służbami lub operatorem. Nie dotykaj zerwanych linii i nie naprawiaj instalacji samodzielnie.",
+            "Oceń zawartość lodówki i zamrażarki na podstawie czasu awarii oraz odczytów temperatury. Produkty z zamrażarki, które nadal zawierają kryształki lodu i są zimne jak żywność z lodówki, zwykle można ponownie zamrozić albo ugotować; sprawdź szczegółowe zalecenia dla danego produktu. Wątpliwą łatwo psującą się żywność wyrzuć, nie kierując się zapachem ani smakiem.",
+            "Przestrzegaj lokalnych zaleceń dotyczących wody do czasu potwierdzenia jej bezpieczeństwa. Skontaktuj się z farmaceutą lub pracownikiem ochrony zdrowia w sprawie leków, które mogły przekroczyć dopuszczalną temperaturę przechowywania. Uzupełnij baterie, wodę, żywność i leki, naładuj urządzenia awaryjne oraz zapisz, co warto poprawić przed kolejną burzą."
+          ],
+          "sourceIds": [
+            "cdc-outage",
+            "cdc-food",
+            "poland-power"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Czy można uruchomić agregat w otwartym garażu?",
+          "answer": "Nie. Otwarta brama nie zapobiega niebezpiecznemu gromadzeniu się czadu. Przenośny agregat ustaw na zewnątrz, co najmniej około 6 metrów od drzwi, okien i otworów wentylacyjnych, kierując spaliny od budynków."
+        },
+        {
+          "question": "Jak długo żywność jest bezpieczna w lodówce bez prądu?",
+          "answer": "Przy zamkniętych drzwiach lodówka utrzymuje żywność bezpieczną przez maksymalnie cztery godziny. Po czterech godzinach bez zasilania lub innego źródła chłodu wyrzuć łatwo psujące się produkty. Nie próbuj jedzenia, aby ocenić jego bezpieczeństwo."
+        },
+        {
+          "question": "Co zrobić, gdy włączy się alarm czujki czadu?",
+          "answer": "Natychmiast wyprowadź wszystkich na świeże powietrze i wezwij służby ratunkowe. Nie wracaj do budynku, dopóki służby nie potwierdzą, że jest to bezpieczne."
+        },
+        {
+          "question": "Czy trzeba wyjechać od razu po zaniku prądu?",
+          "answer": "Niekoniecznie. Uwzględnij zalecenia służb, stan dróg, temperaturę w domu, dostęp do wody i potrzeby zdrowotne domowników. Jeśli podstawowe potrzeby nie mogą być zaspokojone, wyjedź odpowiednio wcześnie do potwierdzonego schronienia, o ile podróż jest bezpieczna; przy bezpośrednim zagrożeniu opuść budynek natychmiast."
+        }
+      ],
+      "sources": [
+        {
+          "id": "fema-winter",
+          "title": "Be Prepared for Any Disaster: Full Suite of Hazard Information Sheets",
+          "publisher": "Federal Emergency Management Agency",
+          "url": "https://www.ready.gov/sites/default/files/2025-02/fema_full-suite-hazard-info-sheets.pdf",
+          "accessedAt": "2026-12-04"
+        },
+        {
+          "id": "cdc-winter",
+          "title": "Preparing for a Winter Storm",
+          "publisher": "Centers for Disease Control and Prevention",
+          "url": "https://www.cdc.gov/winter-weather/safety/index.html",
+          "publishedAt": "2026-11-19",
+          "accessedAt": "2026-12-04"
+        },
+        {
+          "id": "nws-winter",
+          "title": "Winter",
+          "publisher": "National Weather Service",
+          "url": "https://www.weather.gov/safety/winter",
+          "accessedAt": "2026-12-04"
+        },
+        {
+          "id": "nws-before",
+          "title": "Prepare! Don't Let a Winter Storm Take You by Surprise",
+          "publisher": "National Weather Service",
+          "url": "https://www.weather.gov/safety/winter-before",
+          "accessedAt": "2026-12-04"
+        },
+        {
+          "id": "nws-local",
+          "title": "Winter Weather Awareness Week",
+          "publisher": "National Weather Service",
+          "url": "https://www.weather.gov/buf/winterawareness2026",
+          "accessedAt": "2026-12-04"
+        },
+        {
+          "id": "cdc-co",
+          "title": "Avoiding Carbon Monoxide Poisoning",
+          "publisher": "Centers for Disease Control and Prevention",
+          "url": "https://www.cdc.gov/natural-disasters/psa-toolkit/avoiding-carbon-monoxide-poisoning.html",
+          "publishedAt": "2026-08-26",
+          "accessedAt": "2026-12-04"
+        },
+        {
+          "id": "cdc-outage",
+          "title": "What to Do to Protect Yourself During a Power Outage",
+          "publisher": "Centers for Disease Control and Prevention",
+          "url": "https://www.cdc.gov/natural-disasters/response/what-to-do-protect-yourself-during-a-power-outage.html",
+          "accessedAt": "2026-12-04"
+        },
+        {
+          "id": "cdc-food",
+          "title": "Discarding Food After a Power Outage",
+          "publisher": "Centers for Disease Control and Prevention",
+          "url": "https://www.cdc.gov/natural-disasters/psa-toolkit/discarding-food-after-a-power-outage.html",
+          "publishedAt": "2026-08-26",
+          "accessedAt": "2026-12-04"
+        },
+        {
+          "id": "cdc-power",
+          "title": "Power Sources",
+          "publisher": "Centers for Disease Control and Prevention",
+          "url": "https://www.cdc.gov/prepare-your-health/take-action/power-sources.html",
+          "publishedAt": "2024-04-18",
+          "accessedAt": "2026-12-04"
+        },
+        {
+          "id": "poland-blackout",
+          "title": "Długotrwały brak prądu (blackout)",
+          "publisher": "Poradnik bezpieczeństwa, Gov.pl",
+          "url": "https://www.gov.pl/web/poradnikbezpieczenstwa/dlugotrwaly-brak-pradu-blackout",
+          "accessedAt": "2026-12-04"
+        },
+        {
+          "id": "poland-co",
+          "title": "Nie dla czadu",
+          "publisher": "Rządowe Centrum Bezpieczeństwa",
+          "url": "https://www.gov.pl/web/rcb/nie-dla-czadu2",
+          "accessedAt": "2026-12-04"
+        },
+        {
+          "id": "poland-power",
+          "title": "Ważne informacje",
+          "publisher": "Ministerstwo Spraw Wewnętrznych i Administracji",
+          "url": "https://www.gov.pl/web/mswia/wazne-informacje",
+          "accessedAt": "2026-12-04"
+        }
+      ]
+    }
+  }
+}
