@@ -1,0 +1,498 @@
+{
+  "version": 1,
+  "topicKey": "emergency-planning-accessibility",
+  "slug": "emergency-planning-accessibility",
+  "status": "published",
+  "categoryId": "emergency-prep",
+  "publishedAt": "2026-11-27",
+  "updatedAt": "2026-11-27",
+  "heroImage": "/images/blog/portable_power_station_guide.png",
+  "author": {
+    "name": "Security Mood Research Desk",
+    "role": {
+      "en": "Security and resilience editorial team",
+      "pl": "Redakcja bezpieczeństwa i odporności"
+    },
+    "credentials": {
+      "en": "Guidance reviewed against public-agency sources.",
+      "pl": "Zalecenia opracowane na podstawie i zweryfikowane względem źródeł instytucji publicznych."
+    }
+  },
+  "internalLinks": [
+    {
+      "href": "/blog",
+      "label": {
+        "en": "More emergency preparedness guides",
+        "pl": "Więcej poradników o przygotowaniu na sytuacje awaryjne"
+      }
+    },
+    {
+      "href": "/favorites",
+      "label": {
+        "en": "Browse preparedness products",
+        "pl": "Przeglądaj produkty do przygotowania awaryjnego"
+      }
+    },
+    {
+      "href": "/landing",
+      "label": {
+        "en": "Explore Security Mood guides",
+        "pl": "Poznaj poradniki Security Mood"
+      }
+    }
+  ],
+  "productIds": [
+    "portable-power-station",
+    "first-aid-kit"
+  ],
+  "locales": {
+    "en": {
+      "title": "An emergency plan that works for older adults and people with disabilities",
+      "excerpt": "Build an accessible plan for medication, mobility, communication, support and power-dependent equipment, with practical steps for evacuation and recovery.",
+      "heroAlt": "Portable power station shown in an emergency preparedness setting.",
+      "quickAnswer": "Make the plan with the person who will use it. Record daily support, medicines, equipment and communication needs; name backup helpers; and agree on accessible evacuation and shelter options. For power-dependent medical equipment, confirm a safe backup and an early relocation trigger with the care team. Practice, share and regularly update the plan.",
+      "keyTakeaways": [
+        "Start with the individual’s daily routine, preferences and decisions, then plan alternatives for each essential need.",
+        "Keep an accessible medication list and discuss emergency supplies, refrigeration and treatment continuity with a clinician or pharmacist.",
+        "Agree on primary and backup helpers, accessible alerts, transport and a meeting place before an emergency.",
+        "Confirm medical-device power compatibility and a relocation threshold with the care team; a portable battery is not automatically suitable.",
+        "Practice the plan, replace expired supplies and restore medications, equipment and support after an incident."
+      ],
+      "methodology": "Security Mood reviewed publicly accessible CDC, FDA and Polish government guidance on disability-inclusive kits, medicines, medical devices, carbon monoxide and evacuation. Sources were accessed on 2026-12-04; the requested publication and update date is 2026-11-27. Recommendations adapt that guidance into a practical checklist rather than reporting product tests. US guidance may reference services and rules that differ elsewhere; confirm local arrangements and individual medical instructions.",
+      "sections": [
+        {
+          "id": "personal-plan",
+          "heading": "Start with the person and their daily needs",
+          "answer": "An accessible emergency plan begins with the person’s own priorities and the activities they need to maintain. Write down essential care, communication, mobility, medication and equipment needs, then identify a practical alternative for each if a helper, building, service or utility is unavailable.",
+          "paragraphs": [
+            "Make the plan together, including a trusted supporter if the person wants one. Ask how they prefer to receive information, make decisions and be assisted. Avoid assuming that age or a diagnosis tells you what help is needed. A person may communicate through speech, text, sign language, a communication device or another method; record the method that works and what to do if it is unavailable.",
+            "Walk through an ordinary day from waking to bedtime. Note help with transfers, dressing, toileting, eating, medication, charging equipment and accessing the home. For each task, record the usual arrangement, what could interrupt it and who or what can provide a backup. Include home-care providers and regular treatments, and ask those providers how continuity would work at another address.",
+            "Keep a short plan in a format the person can use, such as large print, an accessible digital file or a communication card. Put a copy in the emergency kit and share only relevant information with trusted helpers by agreement. Include an address, contacts, allergies, essential instructions and the location of supplies. Protect sensitive health information while making it available to those who need it."
+          ],
+          "bullets": [
+            "Record the person’s preferred name, communication method and any assistance they want responders to provide.",
+            "List essential daily tasks, usual providers and an agreed alternative for each.",
+            "Write down where the plan and supplies are kept, and make sure the person can reach them.",
+            "Review the plan when health, equipment, helpers or living arrangements change."
+          ],
+          "table": {
+            "headers": [
+              "Need",
+              "Usual arrangement",
+              "Backup to agree in advance"
+            ],
+            "rows": [
+              [
+                "Personal care",
+                "Named caregiver or home-care service",
+                "Second helper or provider and accessible location"
+              ],
+              [
+                "Communication",
+                "Preferred device or format",
+                "Charged spare, paper card or agreed interpreter support"
+              ],
+              [
+                "Movement",
+                "Usual mobility aid and route",
+                "Suitable alternative aid, assistance and transport"
+              ],
+              [
+                "Electricity",
+                "Mains-powered equipment",
+                "Approved backup and a destination if power cannot be maintained"
+              ]
+            ]
+          },
+          "sourceIds": [
+            "cdc-kit",
+            "cdc-access",
+            "gov-evac"
+          ]
+        },
+        {
+          "id": "medications",
+          "heading": "Protect medicines and continuity of care",
+          "answer": "Keep an up-to-date medication and treatment record, copies of prescriptions and an emergency supply agreed with a clinician or pharmacist. Plan separately for medicines requiring refrigeration and for scheduled treatments, because a general emergency kit cannot establish whether a particular medicine remains safe.",
+          "paragraphs": [
+            "List each medicine’s name, strength, dose and schedule, along with allergies, medical supply needs, prescriber and pharmacy contacts. Include copies of prescriptions and store them in a waterproof container. CDC suggests at least one week of prescription medicines in an individual emergency kit; availability and prescribing rules vary, so ask the prescriber or pharmacist what can be obtained and how to rotate it before expiry.",
+            "For a refrigerated medicine, ask the pharmacist for its permitted temperature range, how to transport it and what to do after a temperature excursion. Prepare an appropriate cooler and a way to monitor temperature if advised. Do not assume ice can touch the medicine or that a medicine exposed to heat, freezing or floodwater is safe. If storage conditions have been compromised, seek product-specific advice promptly; do not independently change or stop an essential treatment.",
+            "If dialysis, infusions, oxygen or another ongoing treatment is essential, ask the treatment provider for an emergency contact and an alternative treatment location. Record how appointments, transport and records would transfer. Keep needed consumables with the kit and identify who will replenish them. In an immediate medical emergency, contact local emergency services rather than waiting for a routine appointment."
+          ],
+          "bullets": [
+            "Check quantities and expiry dates, and ask about an emergency refill before supplies run low.",
+            "Record the storage instructions for each temperature-sensitive medicine.",
+            "Keep a list of essential supplies, allergies and treatment contacts in an accessible, waterproof format.",
+            "After an incident, ask a pharmacist or clinician about damaged or temperature-exposed medicines and arrange replacements."
+          ],
+          "image": {
+            "src": "/images/blog/survival_kit_checklist.svg",
+            "alt": "Illustration of an emergency supplies checklist.",
+            "caption": "Add the person’s medication list, supplies and care contacts to an individual emergency kit."
+          },
+          "sourceIds": [
+            "cdc-kit",
+            "fda-drugs",
+            "cdc-access"
+          ],
+          "productId": "first-aid-kit"
+        },
+        {
+          "id": "power-equipment",
+          "heading": "Plan for power-dependent equipment",
+          "answer": "For each essential powered device, confirm its backup power requirements with the manufacturer and care team, establish how long the approved backup will last, and agree when and where to relocate. A portable power station is useful only if its output, connections and operating conditions are suitable for that specific device.",
+          "paragraphs": [
+            "Make an inventory of medical and assistive equipment, chargers, communication devices and any refrigeration needed for treatment. Record model numbers, contacts, essential settings and the manufacturer’s instructions. Ask whether the device may run from a particular battery or generator, which connections are approved and how to switch safely. Check the supplier’s guidance on charging and maintenance; an estimated battery capacity alone does not establish a safe runtime.",
+            "With the clinician or equipment supplier, determine the earliest point at which the person must move to a place with reliable power, allowing time for transport and assistance. Identify a destination and backup destination that can actually accommodate the person, their equipment and care. Ask the electricity provider and local emergency management office about available support or registration, but do not assume registration guarantees uninterrupted power or rescue.",
+            "If a fuel-powered generator is used, operate it outside and at least 20 feet, approximately 6 metres, from doors, windows and vents; never run it in a home, garage or carport. Use a battery-powered or battery-backup carbon monoxide alarm. Never plug in a wet device or cord. After power returns, check device settings with the user instructions or care team, because an interruption can change settings."
+          ],
+          "bullets": [
+            "Write down the approved power source, connections, charging routine and expected runtime for each essential device.",
+            "Keep a clear relocation trigger and transport contact beside the device.",
+            "Practice the changeover only as the manufacturer and care team advise.",
+            "If power or a life-sustaining device fails and the person is in immediate danger, call local emergency services."
+          ],
+          "sourceIds": [
+            "fda-device",
+            "cdc-co"
+          ],
+          "productId": "portable-power-station"
+        },
+        {
+          "id": "support-evacuation",
+          "heading": "Build a support network and an accessible evacuation route",
+          "answer": "Agree on a primary helper and backups, how they will check in, and how the person will leave or shelter safely with their equipment and service animal. Verify transport, routes and destinations in advance, and follow instructions from local authorities when evacuation is ordered.",
+          "paragraphs": [
+            "Ask trusted family, friends, neighbours, caregivers or colleagues to take specific roles: check in, bring a spare key if agreed, help with equipment, arrange transport or contact a provider. Name an alternative for each critical role and exchange contact details. Explain where supplies are kept and, with the person’s consent, teach helpers the assistance they may need. Agree on a second contact method if calls or internet service fail.",
+            "Check routes from the bedroom and the building, including what happens if a lift cannot be used. Do not assume a helper can safely carry a person or their equipment down stairs; arrange a suitable evacuation method with the building manager and local responders. If using a wheelchair or other mobility aid, record its dimensions, weight and transport requirements. Consider a spare aid only if it meets the person’s needs and they know how to use it.",
+            "Confirm that a destination has accessible entry, toilets, a suitable sleeping arrangement, power and the care support required. Ask how service animals will be accommodated and pack their food, water, medication and supplies. A shelter may not provide every personal care service, so check the arrangements beforehand. In Poland, follow official evacuation instructions and tell trusted contacts where and how you are travelling."
+          ],
+          "bullets": [
+            "Set a check-in time, an out-of-area contact and a backup way to communicate.",
+            "Identify accessible primary and alternative transport and confirm who can arrange each.",
+            "Pack mobility, hearing, vision and communication aids, spare batteries and written instructions as needed.",
+            "If an evacuation route becomes unsafe or assistance is urgently needed, contact local emergency services and explain the location and access needs."
+          ],
+          "image": {
+            "src": "/images/blog/bug_out_bag.svg",
+            "alt": "Illustration of an emergency evacuation bag.",
+            "caption": "Keep a manageable evacuation bag ready alongside equipment and supplies that cannot fit inside it."
+          },
+          "sourceIds": [
+            "cdc-kit",
+            "cdc-access",
+            "gov-evac"
+          ]
+        },
+        {
+          "id": "practice-recovery",
+          "heading": "Practice, update and recover",
+          "answer": "Test the plan through a short, accessible walkthrough, fix the gaps it reveals and repeat the review when circumstances change. After an emergency, confirm the person’s safety, restore care and supplies, inspect equipment and revise the plan using what actually happened.",
+          "paragraphs": [
+            "Run through two scenarios: remaining at home without power and leaving with limited notice. Check whether alerts are understandable, helpers respond, the bag can be reached and transport can accommodate the person and equipment. A discussion or partial walkthrough is valuable when a physical drill would be tiring or unsafe. Do not interrupt medical treatment or disconnect essential equipment merely to test the plan.",
+            "Assign an owner and date to each unresolved task. CDC recommends checking an emergency kit every six months for completeness and function; also review the plan after a medication change, new device, move or change of caregiver. Recharge batteries according to their instructions, rotate food and medicines appropriately and update contact details. Ask the person whether the plan still reflects their choices.",
+            "After an incident, contact the support network and care providers, arrange replacement medication and consumables, and assess whether the home and equipment are safe to use. Do not use wet electrical equipment; ask the manufacturer or a qualified professional about inspection. Re-establish treatment appointments and accessible transport, document missing items and agree on a temporary care arrangement until normal services return."
+          ],
+          "bullets": [
+            "Record the date of the last review and the next check.",
+            "Replace used, damaged or expired items and recharge approved backup batteries.",
+            "Reconfirm the person’s preferred support and correct any plan that did not work."
+          ],
+          "sourceIds": [
+            "cdc-kit",
+            "fda-device",
+            "fda-drugs"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "How much medication should be in an emergency kit?",
+          "answer": "CDC suggests at least one week of prescription medication in an individual kit. Ask the prescriber or pharmacist what supply is appropriate and available locally, how to store it and how to rotate it before expiry."
+        },
+        {
+          "question": "Can any portable power station run medical equipment?",
+          "answer": "No. Compatibility depends on the device, output, connections and operating conditions. Confirm the specific backup with the device manufacturer and care team, establish a safe runtime and plan relocation if it is insufficient."
+        },
+        {
+          "question": "What if the usual caregiver cannot reach me?",
+          "answer": "Agree on at least one backup helper or service before an emergency. Give them the information and access they need with your consent, and record how to contact them and where care can continue."
+        },
+        {
+          "question": "How often should the plan be reviewed?",
+          "answer": "CDC recommends checking kit contents every six months. Review the wider plan whenever medication, health, equipment, address or support arrangements change, and after practicing or experiencing an emergency."
+        }
+      ],
+      "sources": [
+        {
+          "id": "cdc-kit",
+          "title": "Building an Emergency Kit",
+          "publisher": "Centers for Disease Control and Prevention",
+          "url": "https://www.cdc.gov/disability-emergency-preparedness/people-with-disabilities/build-a-kit.html",
+          "publishedAt": "2024-09-11",
+          "accessedAt": "2026-12-04"
+        },
+        {
+          "id": "cdc-access",
+          "title": "Improve Access",
+          "publisher": "Centers for Disease Control and Prevention",
+          "url": "https://www.cdc.gov/prepare-your-health/create-community/improve-access.html",
+          "accessedAt": "2026-12-04"
+        },
+        {
+          "id": "fda-drugs",
+          "title": "Safe Drug Use After a Natural Disaster",
+          "publisher": "U.S. Food and Drug Administration",
+          "url": "https://www.fda.gov/drugs/emergency-preparedness-drugs/safe-drug-use-after-natural-disaster",
+          "accessedAt": "2026-12-04"
+        },
+        {
+          "id": "fda-device",
+          "title": "FDA Offers Tips about Medical Devices and Natural Disasters",
+          "publisher": "U.S. Food and Drug Administration",
+          "url": "https://www.fda.gov/medical-devices/emergency-situations-medical-devices/fda-offers-tips-about-medical-devices-and-natural-disasters",
+          "accessedAt": "2026-12-04"
+        },
+        {
+          "id": "cdc-co",
+          "title": "Avoiding Carbon Monoxide Poisoning",
+          "publisher": "Centers for Disease Control and Prevention",
+          "url": "https://www.cdc.gov/natural-disasters/psa-toolkit/avoiding-carbon-monoxide-poisoning.html",
+          "publishedAt": "2024-05-15",
+          "accessedAt": "2026-12-04"
+        },
+        {
+          "id": "gov-evac",
+          "title": "Ewakuacja",
+          "publisher": "Ministerstwo Spraw Wewnętrznych i Administracji",
+          "url": "https://www.gov.pl/web/poradnikbezpieczenstwa/ewakuacja",
+          "accessedAt": "2026-12-04"
+        }
+      ]
+    },
+    "pl": {
+      "title": "Plan awaryjny dla seniorów i osób z niepełnosprawnościami",
+      "excerpt": "Przygotuj dostępny plan obejmujący leki, poruszanie się, komunikację, wsparcie i urządzenia zależne od prądu. Sprawdź też, jak zaplanować ewakuację i powrót do codzienności.",
+      "heroAlt": "Przenośna stacja zasilania w otoczeniu związanym z przygotowaniem awaryjnym.",
+      "quickAnswer": "Przygotuj plan razem z osobą, która będzie z niego korzystać. Zapisz potrzeby dotyczące leków, sprzętu, komunikacji i codziennej pomocy; wyznacz osoby zastępcze oraz dostępny transport i miejsce schronienia. W przypadku sprzętu medycznego zależnego od prądu ustal z zespołem medycznym odpowiednie zasilanie i moment wyjazdu. Przećwicz i aktualizuj plan.",
+      "keyTakeaways": [
+        "Punktem wyjścia są codzienne potrzeby, decyzje i preferencje danej osoby oraz rozwiązanie zastępcze dla każdej ważnej czynności.",
+        "Przygotuj dostępną listę leków, a zapas, chłodzenie i ciągłość leczenia omów z lekarzem lub farmaceutą.",
+        "Ustal wcześniej osoby wspierające i ich zastępców, dostępne ostrzeżenia, transport oraz miejsce spotkania.",
+        "Potwierdź zgodność zasilania awaryjnego ze sprzętem medycznym i ustal moment wyjazdu; sama stacja zasilania nie musi być odpowiednia.",
+        "Przećwicz plan, uzupełniaj zapasy i po zdarzeniu odtwórz dostęp do leczenia, sprzętu oraz pomocy."
+      ],
+      "methodology": "Redakcja Security Mood przeanalizowała publicznie dostępne wytyczne CDC, FDA i polskiego rządu dotyczące indywidualnych zestawów awaryjnych, leków, urządzeń medycznych, tlenku węgla i ewakuacji. Źródła sprawdzono 2026-12-04; wskazana data publikacji i aktualizacji to 2026-11-27. Artykuł przekłada wytyczne na praktyczne działania i nie przedstawia wyników testów produktów. Amerykańskie zasady dostępu do usług mogą różnić się od polskich; lokalne ustalenia i potrzeby medyczne należy potwierdzić indywidualnie.",
+      "sections": [
+        {
+          "id": "personal-plan",
+          "heading": "Zacznij od potrzeb i decyzji danej osoby",
+          "answer": "Dostępny plan awaryjny powinien uwzględniać priorytety osoby, która będzie z niego korzystać, oraz czynności niezbędne na co dzień. Zapisz potrzeby związane z opieką, komunikacją, poruszaniem się, lekami i sprzętem, a następnie ustal rozwiązanie zastępcze na wypadek niedostępności usług lub opiekuna.",
+          "paragraphs": [
+            "Przygotuj plan wspólnie z zainteresowaną osobą, a jeśli sobie tego życzy, także z zaufanym członkiem rodziny lub opiekunem. Zapytaj, w jaki sposób chce otrzymywać informacje, podejmować decyzje i korzystać z pomocy. Wiek ani rozpoznanie nie określają automatycznie rodzaju potrzebnego wsparcia. Zapisz preferowaną formę komunikacji, na przykład mowę, tekst, język migowy lub urządzenie wspomagające, oraz sposób działania, gdy nie będzie dostępna.",
+            "Przejdźcie przez zwykły dzień od rana do wieczora. Zwróćcie uwagę na przemieszczanie się, ubieranie, toaletę, jedzenie, przyjmowanie leków, ładowanie sprzętu i dostęp do mieszkania. Przy każdej czynności zapiszcie obecne rozwiązanie, możliwą przeszkodę oraz osobę lub usługę zastępczą. Zapytaj dostawcę opieki domowej i placówkę prowadzącą regularne leczenie, jak zapewnić ciągłość pomocy pod innym adresem.",
+            "Przygotuj krótką wersję planu w formacie, z którego dana osoba może korzystać: dużym drukiem, jako dostępny plik lub karta komunikacyjna. Kopię włóż do zestawu awaryjnego. Za zgodą zainteresowanej osoby przekaż zaufanym osobom potrzebne informacje: adres, kontakty, alergie, ważne instrukcje i miejsce przechowywania zapasów. Dane medyczne udostępniaj w zakresie niezbędnym do udzielenia pomocy."
+          ],
+          "bullets": [
+            "Zapisz preferowane imię, sposób komunikacji i rodzaj pomocy, na który dana osoba się zgadza.",
+            "Wypisz najważniejsze codzienne czynności, osoby świadczące pomoc i uzgodnione zastępstwa.",
+            "Ustal miejsce przechowywania planu i zapasów oraz sprawdź, czy można do nich dotrzeć.",
+            "Aktualizuj ustalenia po zmianie zdrowia, sprzętu, opiekuna lub miejsca zamieszkania."
+          ],
+          "table": {
+            "headers": [
+              "Potrzeba",
+              "Codzienne rozwiązanie",
+              "Zastępstwo do wcześniejszego ustalenia"
+            ],
+            "rows": [
+              [
+                "Opieka osobista",
+                "Wskazany opiekun lub usługa domowa",
+                "Druga osoba albo inny dostawca i dostępne miejsce"
+              ],
+              [
+                "Komunikacja",
+                "Preferowane urządzenie lub format",
+                "Naładowany zapas, karta papierowa lub uzgodnione wsparcie tłumacza"
+              ],
+              [
+                "Poruszanie się",
+                "Używany sprzęt i zwykła trasa",
+                "Odpowiedni sprzęt zastępczy, pomoc i transport"
+              ],
+              [
+                "Zasilanie",
+                "Sprzęt podłączony do sieci",
+                "Zatwierdzone zasilanie i miejsce pobytu na wypadek jego braku"
+              ]
+            ]
+          },
+          "sourceIds": [
+            "cdc-kit",
+            "cdc-access",
+            "gov-evac"
+          ]
+        },
+        {
+          "id": "medications",
+          "heading": "Zabezpiecz leki i ciągłość leczenia",
+          "answer": "Przygotuj aktualną listę leków i zabiegów, kopie recept oraz zapas uzgodniony z lekarzem lub farmaceutą. Osobno zaplanuj chłodzenie leków i dostęp do regularnego leczenia, ponieważ ogólna lista wyposażenia nie pozwala ocenić bezpieczeństwa konkretnego preparatu.",
+          "paragraphs": [
+            "Zapisz nazwę każdego leku, jego moc, dawkę i godziny przyjmowania, a także alergie, potrzebne materiały medyczne oraz kontakty do lekarza i apteki. Kopie recept i listę umieść w wodoodpornym opakowaniu. CDC zaleca uwzględnienie co najmniej tygodniowego zapasu leków na receptę; dostępność i zasady ich wydawania zależą od miejsca. Zapytaj lekarza lub farmaceutę, jaki zapas możesz uzyskać i jak zużywać go przed upływem terminu ważności.",
+            "Jeśli lek wymaga chłodzenia, ustal z farmaceutą właściwy zakres temperatury, sposób transportu i postępowanie po przekroczeniu dopuszczalnych warunków. Przygotuj odpowiednią torbę chłodzącą oraz, jeśli zalecono, sposób kontroli temperatury. Nie zakładaj, że lek może dotykać lodu ani że preparat po przegrzaniu, zamrożeniu lub kontakcie z wodą powodziową nadal nadaje się do użycia. Szybko uzyskaj poradę dotyczącą konkretnego produktu; nie zmieniaj samodzielnie ani nie przerywaj niezbędnego leczenia.",
+            "Jeśli konieczne są dializy, wlewy, tlenoterapia lub inne regularne świadczenia, poproś placówkę o kontakt awaryjny i wskazanie możliwego miejsca zastępczego. Zapisz, jak przenieść informacje o leczeniu i zorganizować transport. Do zestawu dołącz potrzebne materiały zużywalne oraz ustal, kto je uzupełni. W nagłym zagrożeniu zdrowia skontaktuj się ze służbami ratunkowymi, zamiast czekać na zwykłą wizytę."
+          ],
+          "bullets": [
+            "Sprawdzaj ilość i terminy ważności leków; o receptę lub dodatkowy zapas zapytaj, zanim obecny się skończy.",
+            "Zapisz zasady przechowywania każdego leku wrażliwego na temperaturę.",
+            "Przechowuj listę materiałów medycznych, alergii i kontaktów w dostępnej, wodoodpornej formie.",
+            "Po zdarzeniu zapytaj farmaceutę lub lekarza o leki uszkodzone albo przechowywane w niewłaściwej temperaturze i zorganizuj ich wymianę."
+          ],
+          "image": {
+            "src": "/images/blog/survival_kit_checklist.svg",
+            "alt": "Ilustracja listy wyposażenia zestawu awaryjnego.",
+            "caption": "Do indywidualnego zestawu dodaj listę leków, potrzebne materiały i kontakty do osób prowadzących leczenie."
+          },
+          "sourceIds": [
+            "cdc-kit",
+            "fda-drugs",
+            "cdc-access"
+          ],
+          "productId": "first-aid-kit"
+        },
+        {
+          "id": "power-equipment",
+          "heading": "Zaplanuj zasilanie niezbędnego sprzętu",
+          "answer": "Dla każdego niezbędnego urządzenia elektrycznego potwierdź u producenta i zespołu medycznego wymagania dotyczące zasilania awaryjnego, czas pracy oraz moment i miejsce ewakuacji. Przenośna stacja zasilania przyda się tylko wtedy, gdy jej parametry, połączenia i warunki pracy są odpowiednie dla konkretnego sprzętu.",
+          "paragraphs": [
+            "Sporządź listę urządzeń medycznych i wspomagających, ładowarek, sprzętu do komunikacji oraz urządzeń chłodzących potrzebnych w leczeniu. Zapisz modele, kontakty serwisowe, istotne ustawienia i instrukcje producenta. Zapytaj, czy dany sprzęt może pracować z określonym akumulatorem lub generatorem, jakie połączenia są dopuszczone i jak bezpiecznie przełączyć zasilanie. Sprawdź zalecenia dotyczące ładowania i konserwacji; sama deklarowana pojemność baterii nie potwierdza bezpiecznego czasu pracy.",
+            "Wspólnie z lekarzem lub dostawcą sprzętu ustal najpóźniejszy bezpieczny moment wyjazdu do miejsca z pewnym zasilaniem, uwzględniając czas na pomoc i transport. Wskaż miejsce podstawowe i zapasowe, które rzeczywiście mogą przyjąć daną osobę wraz ze sprzętem i zapewnić potrzebną opiekę. Zapytaj dostawcę energii i lokalne centrum zarządzania kryzysowego o dostępne formy wsparcia lub rejestracji. Nie zakładaj jednak, że wpis do rejestru gwarantuje ciągłość dostaw albo przyjazd ratowników.",
+            "Agregat spalinowy ustawiaj na zewnątrz, co najmniej 20 stóp, czyli około 6 metrów, od drzwi, okien i otworów wentylacyjnych. Nigdy nie uruchamiaj go w domu, garażu ani pod wiatą garażową. Używaj czujnika tlenku węgla z zasilaniem bateryjnym lub podtrzymaniem bateryjnym. Nie podłączaj mokrego urządzenia ani przewodu. Po powrocie prądu sprawdź ustawienia zgodnie z instrukcją lub z pomocą zespołu medycznego, ponieważ przerwa w zasilaniu może je zmienić."
+          ],
+          "bullets": [
+            "Zapisz zatwierdzone źródło energii, sposób podłączenia, zasady ładowania i przewidywany czas pracy każdego ważnego urządzenia.",
+            "Przy sprzęcie umieść kryterium wyjazdu oraz kontakt do osoby organizującej transport.",
+            "Przećwicz przełączenie tylko w sposób zalecany przez producenta i zespół medyczny.",
+            "Jeśli awaria zasilania lub sprzętu podtrzymującego życie powoduje bezpośrednie zagrożenie, wezwij służby ratunkowe."
+          ],
+          "sourceIds": [
+            "fda-device",
+            "cdc-co"
+          ],
+          "productId": "portable-power-station"
+        },
+        {
+          "id": "support-evacuation",
+          "heading": "Ustal sieć wsparcia i dostępną ewakuację",
+          "answer": "Wyznacz główną osobę wspierającą i zastępców, uzgodnij sposób sprawdzenia sytuacji oraz bezpiecznego pozostania w domu lub wyjazdu ze sprzętem i psem asystującym. Wcześniej potwierdź dostępność tras, transportu i miejsca docelowego, a po ogłoszeniu ewakuacji wykonuj polecenia służb.",
+          "paragraphs": [
+            "Poproś zaufanych bliskich, sąsiadów, opiekunów lub współpracowników o konkretne zadania: sprawdzenie sytuacji, użycie zapasowego klucza za zgodą mieszkańca, pomoc ze sprzętem, organizację transportu albo kontakt z placówką. Dla każdej kluczowej roli wyznacz zastępstwo i wymieńcie się numerami. Pokaż, gdzie znajdują się zapasy, a za zgodą zainteresowanej osoby przekaż instrukcje dotyczące potrzebnej pomocy. Ustalcie drugą metodę kontaktu na wypadek niedostępności rozmów lub internetu.",
+            "Sprawdź drogi z sypialni i budynku, także na wypadek unieruchomienia windy. Nie zakładaj, że pomocnik może bezpiecznie przenieść osobę lub jej sprzęt po schodach; odpowiedni sposób ewakuacji uzgodnij z zarządcą budynku i lokalnymi służbami. Jeśli używany jest wózek lub inny sprzęt wspomagający, zapisz jego wymiary, masę i wymagania transportowe. Sprzęt zapasowy ma sens wtedy, gdy odpowiada potrzebom użytkownika i potrafi on z niego korzystać.",
+            "Potwierdź, czy miejsce docelowe ma dostępne wejście, toaletę, odpowiednie miejsce do spania, zasilanie oraz potrzebną pomoc opiekuńczą. Zapytaj o warunki pobytu psa asystującego i przygotuj dla niego jedzenie, wodę, leki oraz inne niezbędne rzeczy. Nie każdy punkt schronienia zapewni pełną opiekę osobistą, dlatego sprawdź ustalenia przed wyjazdem. W Polsce stosuj się do oficjalnych komunikatów ewakuacyjnych i powiadom bliskich, dokąd oraz jak podróżujesz."
+          ],
+          "bullets": [
+            "Ustal godzinę kontaktu, osobę kontaktową poza najbliższą okolicą i zapasowy sposób porozumiewania się.",
+            "Wskaż dostępny transport podstawowy i zastępczy oraz osoby odpowiedzialne za jego organizację.",
+            "Spakuj potrzebne pomoce ruchowe, słuchowe, wzrokowe i komunikacyjne, baterie oraz instrukcje.",
+            "Jeśli droga ewakuacji jest niebezpieczna albo pilnie potrzebna jest pomoc, wezwij służby i podaj lokalizację oraz potrzeby związane z dostępnością."
+          ],
+          "image": {
+            "src": "/images/blog/bug_out_bag.svg",
+            "alt": "Ilustracja plecaka ewakuacyjnego.",
+            "caption": "Przygotuj poręczną torbę ewakuacyjną oraz osobno sprzęt i zapasy, które się do niej nie mieszczą."
+          },
+          "sourceIds": [
+            "cdc-kit",
+            "cdc-access",
+            "gov-evac"
+          ]
+        },
+        {
+          "id": "practice-recovery",
+          "heading": "Przećwicz plan, aktualizuj go i odtwórz wsparcie",
+          "answer": "Sprawdź plan podczas krótkiego, dostępnego dla danej osoby ćwiczenia, popraw ujawnione braki i wracaj do niego po zmianie sytuacji. Po zdarzeniu potwierdź bezpieczeństwo, odtwórz opiekę i zapasy, sprawdź sprzęt oraz zaktualizuj ustalenia na podstawie rzeczywistego przebiegu zdarzenia.",
+          "paragraphs": [
+            "Omówcie dwa scenariusze: pozostanie w domu bez prądu oraz wyjazd z krótkim wyprzedzeniem. Sprawdźcie, czy ostrzeżenia są zrozumiałe, osoby wspierające odpowiadają, torba jest dostępna, a transport pomieści osobę i jej sprzęt. Jeśli fizyczne ćwiczenie byłoby męczące lub niebezpieczne, wartościowy będzie także spokojny przegląd krok po kroku. Nie przerywaj leczenia ani nie odłączaj niezbędnego urządzenia wyłącznie na potrzeby testu.",
+            "Każdemu nierozwiązanemu zadaniu przypisz odpowiedzialną osobę i termin. CDC zaleca kontrolę kompletności i sprawności zestawu co sześć miesięcy; cały plan warto też przejrzeć po zmianie leków, sprzętu, adresu lub opiekuna. Ładuj akumulatory zgodnie z instrukcją, wymieniaj żywność i leki przed utratą przydatności oraz aktualizuj kontakty. Zapytaj osobę korzystającą z planu, czy nadal odpowiada jej wyborom.",
+            "Po zdarzeniu skontaktuj się z siecią wsparcia i placówkami medycznymi, zorganizuj brakujące leki i materiały oraz oceń, czy dom i sprzęt są bezpieczne. Nie używaj mokrych urządzeń elektrycznych; sposób ich sprawdzenia uzgodnij z producentem lub wykwalifikowaną osobą. Przywróć terminy leczenia i dostępny transport, zapisz brakujące rzeczy oraz ustal tymczasową opiekę do czasu powrotu zwykłych usług."
+          ],
+          "bullets": [
+            "Zapisz datę ostatniego przeglądu i termin następnego.",
+            "Uzupełnij zużyte, uszkodzone lub przeterminowane rzeczy i naładuj zatwierdzone akumulatory.",
+            "Ponownie potwierdź preferencje osoby korzystającej ze wsparcia i popraw elementy, które nie zadziałały."
+          ],
+          "sourceIds": [
+            "cdc-kit",
+            "fda-device",
+            "fda-drugs"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Jaki zapas leków przygotować na sytuację awaryjną?",
+          "answer": "CDC sugeruje co najmniej tygodniowy zapas leków na receptę w indywidualnym zestawie. Zapytaj lekarza lub farmaceutę, jaki zapas jest odpowiedni i dostępny, jak go przechowywać oraz zużywać przed końcem terminu ważności."
+        },
+        {
+          "question": "Czy każda stacja zasilania uruchomi sprzęt medyczny?",
+          "answer": "Nie. Zgodność zależy od urządzenia, parametrów wyjściowych, połączeń i warunków pracy. Potwierdź konkretne rozwiązanie u producenta i zespołu medycznego, ustal bezpieczny czas pracy i zaplanuj wyjazd, gdy zasilanie nie wystarczy."
+        },
+        {
+          "question": "Co zrobić, jeśli stały opiekun nie może dotrzeć?",
+          "answer": "Przed wystąpieniem zagrożenia uzgodnij co najmniej jedną osobę lub usługę zastępczą. Za zgodą osoby korzystającej z pomocy przekaż niezbędne informacje i ustal dostęp, sposób kontaktu oraz miejsce kontynuowania opieki."
+        },
+        {
+          "question": "Jak często sprawdzać plan?",
+          "answer": "CDC zaleca kontrolę zawartości zestawu co sześć miesięcy. Cały plan przejrzyj także po zmianie leków, stanu zdrowia, sprzętu, adresu lub osób wspierających oraz po ćwiczeniu albo rzeczywistej sytuacji awaryjnej."
+        }
+      ],
+      "sources": [
+        {
+          "id": "cdc-kit",
+          "title": "Building an Emergency Kit",
+          "publisher": "Centers for Disease Control and Prevention",
+          "url": "https://www.cdc.gov/disability-emergency-preparedness/people-with-disabilities/build-a-kit.html",
+          "publishedAt": "2024-09-11",
+          "accessedAt": "2026-12-04"
+        },
+        {
+          "id": "cdc-access",
+          "title": "Improve Access",
+          "publisher": "Centers for Disease Control and Prevention",
+          "url": "https://www.cdc.gov/prepare-your-health/create-community/improve-access.html",
+          "accessedAt": "2026-12-04"
+        },
+        {
+          "id": "fda-drugs",
+          "title": "Safe Drug Use After a Natural Disaster",
+          "publisher": "U.S. Food and Drug Administration",
+          "url": "https://www.fda.gov/drugs/emergency-preparedness-drugs/safe-drug-use-after-natural-disaster",
+          "accessedAt": "2026-12-04"
+        },
+        {
+          "id": "fda-device",
+          "title": "FDA Offers Tips about Medical Devices and Natural Disasters",
+          "publisher": "U.S. Food and Drug Administration",
+          "url": "https://www.fda.gov/medical-devices/emergency-situations-medical-devices/fda-offers-tips-about-medical-devices-and-natural-disasters",
+          "accessedAt": "2026-12-04"
+        },
+        {
+          "id": "cdc-co",
+          "title": "Avoiding Carbon Monoxide Poisoning",
+          "publisher": "Centers for Disease Control and Prevention",
+          "url": "https://www.cdc.gov/natural-disasters/psa-toolkit/avoiding-carbon-monoxide-poisoning.html",
+          "publishedAt": "2024-05-15",
+          "accessedAt": "2026-12-04"
+        },
+        {
+          "id": "gov-evac",
+          "title": "Ewakuacja",
+          "publisher": "Ministerstwo Spraw Wewnętrznych i Administracji",
+          "url": "https://www.gov.pl/web/poradnikbezpieczenstwa/ewakuacja",
+          "accessedAt": "2026-12-04"
+        }
+      ]
+    }
+  }
+}
