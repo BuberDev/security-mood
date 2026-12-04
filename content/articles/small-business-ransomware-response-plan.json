@@ -1,0 +1,497 @@
+{
+  "version": 1,
+  "topicKey": "small-business-ransomware-response-plan",
+  "slug": "small-business-ransomware-response-plan",
+  "status": "published",
+  "categoryId": "cyber-shield",
+  "publishedAt": "2026-11-10",
+  "updatedAt": "2026-11-10",
+  "heroImage": "/images/blog/editorial/passkeys-hardware-keys-hero.webp",
+  "author": {
+    "name": "Security Mood Research Desk",
+    "role": {
+      "en": "Security and resilience editorial team",
+      "pl": "Redakcja bezpieczeństwa i odporności"
+    },
+    "credentials": {
+      "en": "Guidance reviewed against public primary sources; no certification or product testing is claimed.",
+      "pl": "Porady zweryfikowane na podstawie publicznych źródeł pierwotnych; redakcja nie deklaruje certyfikacji ani testów produktów."
+    }
+  },
+  "internalLinks": [
+    {
+      "href": "/blog",
+      "label": {
+        "en": "Explore the Security Mood blog",
+        "pl": "Przeglądaj blog Security Mood"
+      }
+    },
+    {
+      "href": "/favorites",
+      "label": {
+        "en": "View saved resources",
+        "pl": "Zobacz zapisane materiały"
+      }
+    },
+    {
+      "href": "/landing",
+      "label": {
+        "en": "Explore Security Mood",
+        "pl": "Poznaj Security Mood"
+      }
+    }
+  ],
+  "productIds": [
+    "hardware-security-key"
+  ],
+  "locales": {
+    "en": {
+      "title": "Small Business Ransomware Response Plan: Contain, Report and Recover",
+      "excerpt": "A practical, source-reviewed plan for isolating suspected ransomware, preserving evidence, assessing reporting duties and restoring business systems from trustworthy backups.",
+      "heroAlt": "Hardware security keys, an option for strengthening account authentication",
+      "quickAnswer": "Disconnect affected devices from networks immediately, use a separate trusted channel to coordinate, and contact your IT provider and incident responders. Preserve evidence and protect backups before rebuilding. Assess reporting and personal-data obligations promptly, then restore prioritized services from verified backups into a clean environment and monitor for renewed activity.",
+      "keyTakeaways": [
+        "Isolate affected systems first; power them down only when network isolation is not possible.",
+        "Protect backups and preserve incident evidence before cleaning or rebuilding devices.",
+        "Assess law-enforcement, contractual and personal-data reporting duties separately; deadlines depend on jurisdiction and circumstances.",
+        "Restore critical services in stages only after checking the recovery environment, access and backup integrity.",
+        "Paying a ransom does not guarantee recovery or prevent disclosure of stolen data."
+      ],
+      "methodology": "Security Mood reviewed publicly available guidance from CISA, NIST, the FBI, CERT Polska and the European Data Protection Board. The article translates their recommendations into a small-business decision sequence; it is not an incident-specific investigation or legal opinion. Sources were accessed on 2026-12-04, after the requested publication and update date of 2026-11-10; readers should check applicable guidance and deadlines at the time of an incident. No products were tested for this article.",
+      "sections": [
+        {
+          "id": "contain",
+          "heading": "1. Contain the incident and establish control",
+          "answer": "Immediately isolate affected devices from wired and wireless networks, including shared drives and remote connections. Coordinate through a trusted channel outside the affected environment, call your IT provider or incident-response specialist, and record what you know. If network isolation is impossible, powering down may limit spread but can destroy volatile evidence.",
+          "paragraphs": [
+            "Treat unexpected encryption, inaccessible files, unusual file extensions or a ransom note as a reason to start the response, even before the exact cause is confirmed. Give one person authority to coordinate and another responsibility for keeping a time-stamped log. Use a phone or another trusted channel rather than assuming business email or chat is safe. Avoid discussing sensitive response details in systems the attacker may control.",
+            "Unplug Ethernet and disable Wi-Fi and other network connections on affected devices. If many systems are involved, an administrator may need to isolate a network segment at the switch. Disconnect access to shared storage and review remote connections with your provider. Do not reconnect a device simply because its screen looks normal; other systems may also have been exposed.",
+            "CISA recommends powering devices off only when they cannot otherwise be disconnected from the network, because doing so can destroy evidence held in memory. Ask a qualified responder before taking forensic steps. Do not delete the ransom note, reinstall systems or run cleanup tools indiscriminately. Photograph the note if safe, record the detection time and affected systems, and preserve relevant logs and copies under your responder's direction.",
+            "Tell staff whom to contact and which services to stop using. Keep a separate list of affected devices, accounts, services and business processes, noting what is confirmed and what remains uncertain. If a managed provider administers the environment, ask it to assess its connections and help coordinate containment."
+          ],
+          "bullets": [
+            "Record who discovered the problem, when, and the actions taken.",
+            "Identify dependencies such as identity services, shared storage, payment systems and cloud administration.",
+            "Protect people and maintain essential operations using agreed manual workarounds where safe."
+          ],
+          "image": {
+            "src": "/images/blog/cyber_shield_guide.svg",
+            "alt": "Cybersecurity guide illustration",
+            "caption": "Keep the first response focused on isolation, coordination and a written incident log."
+          },
+          "sourceIds": [
+            "cisa-guide",
+            "fbi-contacts"
+          ]
+        },
+        {
+          "id": "report",
+          "heading": "2. Report early and assess data exposure",
+          "answer": "Report suspected ransomware promptly to the appropriate incident-response and law-enforcement contacts, and assess separate privacy, regulatory, insurance and contractual duties. In Poland, organizations outside the relevant mandatory reporting categories can report voluntarily to CERT Polska. Under the GDPR, a qualifying personal-data breach may require notification within 72 hours of awareness.",
+          "paragraphs": [
+            "A technical report and a legal notification serve different purposes. In Poland, use CERT Polska's incident form if the voluntary route applies; organizations subject to mandatory cybersecurity reporting should establish their status and applicable channel with the appropriate CSIRT. CERT Polska's guidance distinguishes these routes. In the United States, the FBI directs victims to a local field office or its Internet Crime Complaint Center. Contact law enforcement in your own jurisdiction as well.",
+            "Do not wait for a complete investigation before seeking help. Provide the detection time, affected services, known indicators, steps already taken and a secure contact. Update the report as facts change. Ask your insurer about notification conditions and approved responders before commissioning work where practical, but do not delay urgent isolation while checking a policy.",
+            "Ransomware can make personal data unavailable, and attackers may also copy it. Ask your privacy lead or legal adviser whether personal data was affected, who controls it, and what the likely risk is to individuals. The European Data Protection Board explains that a controller generally notifies the relevant authority within 72 hours after becoming aware of a personal-data breach unless risk to individuals is unlikely; affected people may also need to be informed when the risk is high. A processor should notify its controller without undue delay.",
+            "Keep a decision record even if notification is not required: evidence considered, uncertainty, risk assessment, decision-maker and review time. Contracts, sector rules and national laws may impose additional obligations. Avoid promising customers that no data was taken until the investigation supports that statement."
+          ],
+          "table": {
+            "headers": [
+              "Decision",
+              "Action",
+              "Key limitation"
+            ],
+            "rows": [
+              [
+                "Incident assistance",
+                "Contact the relevant CSIRT and response provider.",
+                "Voluntary reporting does not replace a mandatory notification."
+              ],
+              [
+                "Possible crime",
+                "Contact the appropriate law-enforcement agency.",
+                "The reporting route depends on jurisdiction."
+              ],
+              [
+                "Personal data",
+                "Assess risk and applicable regulator and individual notification duties.",
+                "The GDPR 72-hour rule is conditional and runs from awareness, not necessarily detection."
+              ],
+              [
+                "Insurance and contracts",
+                "Check notification conditions and record contacts.",
+                "Policy and contract wording varies."
+              ]
+            ]
+          },
+          "sourceIds": [
+            "cert-report",
+            "fbi-ransomware",
+            "edpb-breach"
+          ]
+        },
+        {
+          "id": "backups",
+          "heading": "3. Decide whether backups are safe to restore",
+          "answer": "Protect existing backups from further changes, then identify a recovery point that predates the compromise where possible. Verify backup integrity and test restoration in an isolated environment before using the data. A recent backup is useful only if it is accessible, sufficiently complete and does not reintroduce the attack.",
+          "paragraphs": [
+            "Ask the backup administrator to secure offline copies, backup accounts, encryption keys and recovery instructions. Preserve multiple recovery points where available; do not overwrite the only potentially clean copy during a hurried restore. Document who can access the backup system and whether the attacker could have reached or deleted its contents.",
+            "Work backward from the best-supported compromise timeline, recognizing that the initial intrusion may predate visible encryption. Select candidate backups of business data, system configurations and dependencies. Check their integrity and scan where appropriate, but treat a clean scan as evidence rather than proof that a backup is safe. Test representative files and applications in an isolated recovery environment and compare results with known business records.",
+            "For each service, agree on an acceptable recovery time and the amount of data loss the business can tolerate. Compare those goals with the age and completeness of each usable backup. For example, an older clean accounting backup may require invoices to be reconstructed from bank records and customer correspondence. Keep a record of manual changes made during the outage so they can be reconciled later.",
+            "If no trustworthy backup exists, ask a specialist and law enforcement about available recovery options, including whether a legitimate decryptor exists for the identified ransomware. Do not download a purported decryptor from an unverified source. Preserve encrypted files and the ransom note while the options are assessed."
+          ],
+          "bullets": [
+            "Confirm that backup credentials and recovery instructions remain available to authorized staff.",
+            "Test restoration of files, applications and required configurations—not just access to the backup console.",
+            "Record the chosen recovery point, tests performed, missing data and approval to proceed."
+          ],
+          "image": {
+            "src": "/images/blog/editorial/passkeys-hardware-keys-recovery.webp",
+            "alt": "Security key recovery-themed editorial image",
+            "caption": "Recovery depends on access to both trusted data and the accounts needed to restore it."
+          },
+          "sourceIds": [
+            "nist-backup",
+            "nist-ransomware-profile",
+            "cisa-guide"
+          ]
+        },
+        {
+          "id": "restore",
+          "heading": "4. Rebuild and return to service in stages",
+          "answer": "Restore the most important services first on clean, secured infrastructure after the entry route and compromised access have been addressed. Validate each service with its business owner, monitor for suspicious activity and reconnect systems gradually. Reconcile transactions created during the outage before declaring recovery complete.",
+          "paragraphs": [
+            "Prioritize services by their impact on safety, customers, revenue and legal obligations, including the identity, network and storage services they depend on. Agree who can authorize each return to service. A payroll system, for example, may depend on identity and file storage even if its own application is ready.",
+            "With your responder, remove the attacker's persistence and close the identified entry route before reconnecting. Rebuild affected systems from trusted sources, apply necessary updates, and reset or revoke compromised credentials, sessions and remote-access mechanisms from a trusted environment. If the entry route remains unknown, document the residual risk and apply additional monitoring and access restrictions before a carefully controlled return.",
+            "Restore selected data into the clean environment and check application function, permissions and representative records with the people who use them. Compare totals, recent transactions and critical documents with independent records. Reintroduce network connections in stages, watching logs and alerts for renewed encryption or unauthorized access. Keep isolated evidence and original backup copies according to your responder's instructions.",
+            "Strengthen administrator authentication and recovery access after containment. A hardware security key can be one option for supported accounts, provided the business also establishes a tested alternative recovery method and keeps spare credentials secure. Its suitability depends on the account and deployment; it cannot clean an infected system or replace backups."
+          ],
+          "bullets": [
+            "Name a business owner and an IT owner for each service.",
+            "Set a measurable acceptance check, such as a successful test transaction and reconciled balance.",
+            "Document unresolved issues, monitoring responsibilities and the decision to reopen access."
+          ],
+          "image": {
+            "src": "/images/blog/editorial/passkeys-hardware-keys-setup.webp",
+            "alt": "Hardware security key setup-themed editorial image",
+            "caption": "Review privileged account access and recovery methods as systems return to service."
+          },
+          "sourceIds": [
+            "cisa-guide",
+            "nist-ransomware-profile"
+          ],
+          "productId": "hardware-security-key"
+        },
+        {
+          "id": "decisions",
+          "heading": "5. Make the ransom decision and improve the plan",
+          "answer": "Treat a ransom demand as a management decision requiring legal, incident-response and law-enforcement input, not as a guaranteed recovery method. The FBI does not support payment: attackers may not provide usable data after payment. Once operations stabilize, review the timeline, test backups and assign owners to corrective actions.",
+          "paragraphs": [
+            "Assess the actual alternatives: available backups, reconstruction from other records, specialist assistance, downtime and the risk that data was copied. A decryption key, even if supplied, would not by itself establish that the attacker has left the environment or that stolen information will not be disclosed. Involve counsel about applicable legal and sanctions considerations before any payment decision, and document who authorized it and why.",
+            "After the immediate response, hold a short review with management, IT, the provider and relevant business owners. Identify what worked, when containment began, which dependencies delayed recovery, and whether notifications were timely. Assign each improvement an owner, deadline and practical test. Do not wait for a perfect report before fixing an exposed remote-access path or securing backup administration.",
+            "Turn this article into a one-page contact and decision sheet: incident lead and alternate, responder and insurer numbers, reporting routes, offline backup location, critical-service order and recovery authority. Keep a protected copy accessible when the main network is unavailable. Practice a tabletop exercise and a representative restore, then update the sheet when suppliers, systems or contacts change.",
+            "The plan is a starting point, not a substitute for skilled incident handling. The right sequence can vary with safety needs, the systems involved and the evidence available. Record deviations and their reasons so decisions can be reviewed and improved."
+          ],
+          "sourceIds": [
+            "fbi-ransomware",
+            "cisa-guide",
+            "nist-backup"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Should we shut down every computer immediately?",
+          "answer": "First isolate affected systems from networks. CISA recommends powering down when devices cannot otherwise be disconnected, because shutdown can erase volatile evidence. A responder can help determine whether wider isolation is needed."
+        },
+        {
+          "question": "Can we restore a backup as soon as encryption stops?",
+          "answer": "Not safely on that fact alone. Protect the backup, assess when compromise began, verify the recovery point and test it in an isolated environment. Address compromised access and the entry route before reconnecting restored systems."
+        },
+        {
+          "question": "Does every ransomware incident require a GDPR notification?",
+          "answer": "No. Assess whether there is a personal-data breach and whether it is unlikely to create a risk to individuals. If notification is required, the controller generally has 72 hours from awareness; high risk can also require communication to affected people."
+        },
+        {
+          "question": "Will paying guarantee that we get our files back?",
+          "answer": "No. The FBI does not support paying and says payment does not guarantee recovery. Obtain qualified legal and incident-response advice, evaluate available alternatives and report the incident to the appropriate authorities."
+        }
+      ],
+      "sources": [
+        {
+          "id": "cisa-guide",
+          "title": "Ransomware Guide",
+          "publisher": "CISA and MS-ISAC",
+          "url": "https://www.cisa.gov/sites/default/files/publications/CISA_MS-ISAC_Ransomware%20Guide_S508C_.pdf",
+          "accessedAt": "2026-12-04"
+        },
+        {
+          "id": "nist-backup",
+          "title": "Protecting Data from Ransomware and Other Data Loss Events",
+          "publisher": "National Institute of Standards and Technology",
+          "url": "https://csrc.nist.gov/pubs/other/2020/04/24/protecting-data-from-ransomware-and-other-data-los/final",
+          "publishedAt": "2020-04-24",
+          "accessedAt": "2026-12-04"
+        },
+        {
+          "id": "nist-ransomware-profile",
+          "title": "Cybersecurity Framework Profile for Ransomware Risk Management",
+          "publisher": "National Institute of Standards and Technology",
+          "url": "https://nvlpubs.nist.gov/nistpubs/ir/2022/NIST.IR.8374.pdf",
+          "accessedAt": "2026-12-04"
+        },
+        {
+          "id": "fbi-ransomware",
+          "title": "Ransomware",
+          "publisher": "Federal Bureau of Investigation",
+          "url": "https://www.fbi.gov/how-we-can-help-you/common-frauds-and-scams/ransomware",
+          "accessedAt": "2026-12-04"
+        },
+        {
+          "id": "fbi-contacts",
+          "title": "Cyber Incident Response Contacts",
+          "publisher": "Federal Bureau of Investigation",
+          "url": "https://www.fbi.gov/file-repository/cyber-incident-response-contact-sheet.pdf",
+          "accessedAt": "2026-12-04"
+        },
+        {
+          "id": "cert-report",
+          "title": "Zgłaszanie incydentów przez formularz na stronie incydent.cert.pl",
+          "publisher": "CERT Polska",
+          "url": "https://wiedza.cert.pl/obsluga-incydentow/zgloszenie/incydent-cert-pl/",
+          "accessedAt": "2026-12-04"
+        },
+        {
+          "id": "edpb-breach",
+          "title": "Data breaches: Data protection guide for small business",
+          "publisher": "European Data Protection Board",
+          "url": "https://www.edpb.europa.eu/sme/assess-the-risks/data-breaches_en",
+          "accessedAt": "2026-12-04"
+        }
+      ]
+    },
+    "pl": {
+      "title": "Plan działania małej firmy po ataku ransomware: izolacja, zgłoszenie i odzyskiwanie",
+      "excerpt": "Praktyczny plan izolowania podejrzanych urządzeń, zabezpieczania dowodów, oceny obowiązków zgłoszeniowych i odtwarzania usług z wiarygodnych kopii zapasowych.",
+      "heroAlt": "Sprzętowe klucze bezpieczeństwa, które mogą wzmacniać uwierzytelnianie do kont",
+      "quickAnswer": "Natychmiast odłącz podejrzane urządzenia od sieci, koordynuj działania osobnym, zaufanym kanałem i skontaktuj się z dostawcą IT oraz specjalistą od reagowania. Zabezpiecz dowody i kopie zapasowe. Pilnie oceń obowiązki zgłoszeniowe, a następnie odtwarzaj najważniejsze usługi ze sprawdzonych kopii w czystym środowisku i monitoruj je pod kątem ponownego ataku.",
+      "keyTakeaways": [
+        "Najpierw odizoluj urządzenia; wyłącz je, jeśli nie można odłączyć ich od sieci w inny sposób.",
+        "Przed czyszczeniem i przebudową systemów zabezpiecz kopie zapasowe oraz materiał dowodowy.",
+        "Osobno oceń zgłoszenie przestępstwa, obowiązki regulacyjne, ochronę danych i warunki umów.",
+        "Przywracaj usługi etapami, po sprawdzeniu środowiska, dostępu i integralności kopii.",
+        "Zapłata okupu nie gwarantuje odzyskania danych ani powstrzymania ich ujawnienia."
+      ],
+      "methodology": "Redakcja Security Mood przeanalizowała publiczne zalecenia CISA, NIST, FBI, CERT Polska i Europejskiej Rady Ochrony Danych. Na ich podstawie ułożyła kolejność decyzji dla małej firmy; tekst nie zastępuje analizy konkretnego incydentu ani porady prawnej. Dostęp do źródeł uzyskano 2026-12-04, po wskazanej dacie publikacji i aktualizacji 2026-11-10. W czasie incydentu należy sprawdzić aktualne zasady i terminy. Na potrzeby artykułu nie testowano produktów.",
+      "sections": [
+        {
+          "id": "contain",
+          "heading": "1. Ogranicz incydent i przejmij kontrolę nad działaniami",
+          "answer": "Natychmiast odizoluj podejrzane urządzenia od sieci przewodowej i bezprzewodowej, dysków współdzielonych oraz połączeń zdalnych. Ustal bezpieczny kanał kontaktu poza potencjalnie przejętym środowiskiem, wezwij dostawcę IT lub specjalistę i zapisuj fakty. Jeśli odłączenie od sieci jest niemożliwe, wyłączenie urządzenia może ograniczyć rozprzestrzenianie, lecz usunąć ulotne dowody.",
+          "paragraphs": [
+            "Niespodziewane szyfrowanie, niedostępne pliki, nietypowe rozszerzenia lub żądanie okupu wystarczą, by rozpocząć reakcję, nawet jeśli przyczyna nie została jeszcze potwierdzona. Wyznacz osobę kierującą działaniami i osobę prowadzącą dziennik z godzinami zdarzeń. Korzystaj z telefonu lub innego zaufanego kanału: firmowa poczta i komunikator mogą być widoczne dla sprawcy.",
+            "Odłącz kabel sieciowy oraz wyłącz Wi-Fi i inne połączenia sieciowe na dotkniętych urządzeniach. Gdy problem obejmuje wiele systemów, administrator może odizolować segment sieci na przełączniku. Ogranicz dostęp do zasobów współdzielonych i wspólnie z dostawcą sprawdź połączenia zdalne. Nie podłączaj urządzenia ponownie tylko dlatego, że jego ekran wygląda normalnie.",
+            "CISA zaleca wyłączenie urządzenia wtedy, gdy nie można odłączyć go od sieci inną metodą: wyłączenie może zniszczyć informacje znajdujące się w pamięci operacyjnej. Przed czynnościami śledczymi skonsultuj się ze specjalistą. Nie usuwaj notatki z żądaniem okupu, nie przeinstalowuj systemów i nie uruchamiaj przypadkowych narzędzi czyszczących. Jeśli to bezpieczne, sfotografuj komunikat, zapisz czas wykrycia i zabezpiecz logi zgodnie ze wskazówkami osoby prowadzącej analizę.",
+            "Powiedz pracownikom, z kim mają się kontaktować i z których usług nie korzystać. Prowadź osobną listę urządzeń, kont, usług i procesów objętych incydentem, rozróżniając ustalenia od hipotez. Poproś dostawcę zarządzającego infrastrukturą o sprawdzenie własnych połączeń i pomoc w koordynacji izolacji."
+          ],
+          "bullets": [
+            "Zapisz, kto wykrył problem, kiedy to nastąpiło i jakie działania podjęto.",
+            "Ustal zależności, takie jak usługa tożsamości, pamięć współdzielona, płatności i administracja chmurą.",
+            "Zapewnij bezpieczeństwo ludzi oraz, jeśli to możliwe, uzgodnij bezpieczne ręczne obejścia dla kluczowych procesów."
+          ],
+          "image": {
+            "src": "/images/blog/cyber_shield_guide.svg",
+            "alt": "Ilustracja poradnika cyberbezpieczeństwa",
+            "caption": "Pierwsze działania skoncentruj na izolacji, koordynacji i dzienniku incydentu."
+          },
+          "sourceIds": [
+            "cisa-guide",
+            "fbi-contacts"
+          ]
+        },
+        {
+          "id": "report",
+          "heading": "2. Zgłoś incydent i oceń naruszenie danych",
+          "answer": "Niezwłocznie skontaktuj się z właściwym zespołem reagowania i organami ścigania, a osobno oceń obowiązki dotyczące danych osobowych, regulacji, ubezpieczenia i umów. W Polsce podmioty poza odpowiednimi kategoriami obowiązkowego zgłaszania mogą dobrowolnie zgłosić incydent do CERT Polska. Naruszenie danych osobowych może wymagać zgłoszenia w ciągu 72 godzin od stwierdzenia.",
+          "paragraphs": [
+            "Zgłoszenie techniczne i zgłoszenie wymagane przez prawo pełnią różne funkcje. W Polsce skorzystaj z formularza CERT Polska, jeśli właściwa jest ścieżka dobrowolna. Podmioty objęte obowiązkami cyberbezpieczeństwa powinny ustalić swój status i właściwy sposób zgłoszenia z odpowiednim CSIRT. W USA FBI kieruje poszkodowanych do lokalnego biura lub Internet Crime Complaint Center. Przestępstwo zgłoś właściwym organom w swojej jurysdykcji.",
+            "Nie czekaj na zakończenie dochodzenia, aby poprosić o pomoc. Przekaż czas wykrycia, dotknięte usługi, znane oznaki naruszenia, podjęte kroki i bezpieczny kontakt. Uzupełniaj informacje wraz z postępem analizy. Jeśli firma ma polisę cyber, sprawdź warunki zawiadomienia i zasady wyboru specjalistów, ale nie opóźniaj pilnej izolacji urządzeń.",
+            "Ransomware może pozbawić dostępu do danych osobowych; sprawca może też je skopiować. Wspólnie z osobą odpowiedzialną za ochronę danych lub prawnikiem ustal, jakie dane mogły zostać objęte incydentem, kto jest ich administratorem i jakie ryzyko grozi osobom fizycznym. Według Europejskiej Rady Ochrony Danych administrator co do zasady zgłasza naruszenie organowi nadzorczemu w ciągu 72 godzin od jego stwierdzenia, chyba że jest mało prawdopodobne, aby powodowało ryzyko dla osób. Przy wysokim ryzyku może być konieczne także zawiadomienie tych osób. Procesor zgłasza naruszenie administratorowi bez zbędnej zwłoki.",
+            "Zapisz ocenę również wtedy, gdy zgłoszenie nie jest wymagane: uwzględnij dowody, niewiadome, ocenę ryzyka, osobę podejmującą decyzję i termin ponownego przeglądu. Dodatkowe obowiązki mogą wynikać z umów, przepisów sektorowych lub prawa krajowego. Nie zapewniaj klientów, że dane nie zostały skradzione, zanim potwierdzi to analiza."
+          ],
+          "table": {
+            "headers": [
+              "Decyzja",
+              "Działanie",
+              "Ważne ograniczenie"
+            ],
+            "rows": [
+              [
+                "Pomoc przy incydencie",
+                "Skontaktuj się z właściwym CSIRT i specjalistą od reagowania.",
+                "Zgłoszenie dobrowolne nie zastępuje obowiązkowego."
+              ],
+              [
+                "Podejrzenie przestępstwa",
+                "Powiadom właściwe organy ścigania.",
+                "Droga zgłoszenia zależy od jurysdykcji."
+              ],
+              [
+                "Dane osobowe",
+                "Oceń ryzyko oraz obowiązek zawiadomienia organu i osób.",
+                "Termin RODO zależy od okoliczności i biegnie od stwierdzenia naruszenia."
+              ],
+              [
+                "Ubezpieczenie i umowy",
+                "Sprawdź warunki zawiadomienia i zapisz kontakty.",
+                "Treść polis i umów może się różnić."
+              ]
+            ]
+          },
+          "sourceIds": [
+            "cert-report",
+            "fbi-ransomware",
+            "edpb-breach"
+          ]
+        },
+        {
+          "id": "backups",
+          "heading": "3. Sprawdź, czy można bezpiecznie odtworzyć kopie",
+          "answer": "Chroń istniejące kopie przed dalszymi zmianami, a następnie wybierz punkt odtwarzania sprzed włamania, jeśli da się go ustalić. Sprawdź integralność kopii i przetestuj odtworzenie w odizolowanym środowisku. Niedawna kopia przyda się tylko wtedy, gdy jest dostępna, dostatecznie kompletna i nie przywróci przyczyny incydentu.",
+          "paragraphs": [
+            "Poproś administratora kopii o zabezpieczenie kopii offline, kont administracyjnych, kluczy szyfrujących i instrukcji odzyskiwania. Zachowaj kilka punktów odtwarzania, jeśli są dostępne; w pośpiechu nie nadpisuj jedynej potencjalnie czystej kopii. Ustal, kto ma dostęp do systemu kopii oraz czy sprawca mógł je zmienić albo usunąć.",
+            "Przeanalizuj oś czasu włamania, pamiętając, że pierwsze nieuprawnione wejście mogło nastąpić przed widocznym szyfrowaniem. Wybierz kandydatów do odtworzenia: dane, konfiguracje systemów i niezbędne zależności. Sprawdź integralność i w razie potrzeby przeskanuj kopie, ale potraktuj brak wykryć jako jedną przesłankę, a nie dowód bezpieczeństwa. Odtwórz przykładowe pliki i aplikacje w izolacji oraz porównaj je z wiarygodnymi zapisami firmy.",
+            "Dla każdej usługi ustal akceptowalny czas przywrócenia oraz ilość danych, którą firma może utracić. Porównaj te cele z wiekiem i kompletnością dostępnych kopii. Starsza, czysta kopia księgowości może na przykład wymagać odtworzenia faktur na podstawie wyciągów bankowych i korespondencji z klientami. Zapisuj operacje wykonywane ręcznie podczas przestoju, aby później uzgodnić je z systemem.",
+            "Jeśli nie ma wiarygodnej kopii, zapytaj specjalistę i organy ścigania o inne możliwości, w tym dostępność legalnego narzędzia odszyfrowującego dla rozpoznanej odmiany ransomware. Nie pobieraj rzekomych deszyfratorów z niezweryfikowanych źródeł. Zachowaj zaszyfrowane pliki i notatkę z żądaniem okupu na czas oceny możliwości."
+          ],
+          "bullets": [
+            "Potwierdź dostęp uprawnionych osób do kont kopii i instrukcji odzyskiwania.",
+            "Przetestuj odtworzenie plików, aplikacji i konfiguracji, a nie tylko dostęp do panelu kopii.",
+            "Zapisz wybrany punkt odtwarzania, wyniki prób, brakujące dane i zgodę na dalsze działania."
+          ],
+          "image": {
+            "src": "/images/blog/editorial/passkeys-hardware-keys-recovery.webp",
+            "alt": "Ilustracja redakcyjna dotycząca odzyskiwania dostępu z użyciem klucza bezpieczeństwa",
+            "caption": "Odtwarzanie wymaga dostępu zarówno do wiarygodnych danych, jak i do kont administracyjnych."
+          },
+          "sourceIds": [
+            "nist-backup",
+            "nist-ransomware-profile",
+            "cisa-guide"
+          ]
+        },
+        {
+          "id": "restore",
+          "heading": "4. Odbuduj środowisko i przywracaj usługi etapami",
+          "answer": "Po usunięciu przyczyny włamania i przejętego dostępu przywracaj najważniejsze usługi na czystej, zabezpieczonej infrastrukturze. Każdą usługę sprawdź z jej właścicielem biznesowym, monitoruj podejrzane zdarzenia i stopniowo przywracaj połączenia. Przed uznaniem prac za zakończone uzgodnij transakcje wykonane podczas przestoju.",
+          "paragraphs": [
+            "Ustal kolejność według wpływu na bezpieczeństwo ludzi, klientów, przychody i obowiązki prawne. Uwzględnij zależności: usługę tożsamości, sieć i pamięć masową. Wskaż osobę upoważnioną do dopuszczenia każdej usługi do pracy. Przykładowo system płacowy może potrzebować zarówno uwierzytelniania, jak i dostępu do plików, nawet gdy sama aplikacja jest gotowa.",
+            "Wspólnie ze specjalistą usuń mechanizmy utrzymujące dostęp sprawcy i zamknij rozpoznaną drogę wejścia przed ponownym podłączeniem. Odbuduj systemy z zaufanych źródeł, zastosuj potrzebne aktualizacje oraz z bezpiecznego środowiska zmień lub unieważnij przejęte dane logowania, sesje i mechanizmy dostępu zdalnego. Jeżeli nie ustalono drogi wejścia, udokumentuj pozostałe ryzyko i przed kontrolowanym powrotem zastosuj dodatkowe ograniczenia dostępu oraz monitoring.",
+            "Odtwórz wybrane dane w czystym środowisku. Sprawdź działanie aplikacji, uprawnienia i przykładowe rekordy z osobami, które na co dzień korzystają z usługi. Porównaj sumy, ostatnie transakcje i kluczowe dokumenty z niezależnymi źródłami. Przywracaj połączenia etapami i obserwuj logi oraz alerty pod kątem ponownego szyfrowania i nieuprawnionego dostępu. Zachowaj zabezpieczone dowody i oryginalne kopie zgodnie z zaleceniami specjalisty.",
+            "Po opanowaniu incydentu wzmocnij uwierzytelnianie administratorów i zabezpiecz odzyskiwanie dostępu. Sprzętowy klucz bezpieczeństwa może być jedną z opcji dla obsługujących go kont, jeśli firma ma też przetestowaną alternatywną metodę odzyskiwania oraz bezpiecznie przechowuje zapasowe środki dostępu. Przydatność zależy od konta i wdrożenia; klucz nie usuwa infekcji ani nie zastępuje kopii."
+          ],
+          "bullets": [
+            "Dla każdej usługi wskaż właściciela biznesowego i osobę odpowiedzialną technicznie.",
+            "Ustal mierzalny warunek odbioru, na przykład udaną transakcję próbną i uzgodnione saldo.",
+            "Zapisz nierozwiązane problemy, odpowiedzialność za monitoring i decyzję o przywróceniu dostępu."
+          ],
+          "image": {
+            "src": "/images/blog/editorial/passkeys-hardware-keys-setup.webp",
+            "alt": "Ilustracja redakcyjna dotycząca konfiguracji sprzętowego klucza bezpieczeństwa",
+            "caption": "Przy powrocie systemów do pracy sprawdź dostęp uprzywilejowany i metody odzyskiwania kont."
+          },
+          "sourceIds": [
+            "cisa-guide",
+            "nist-ransomware-profile"
+          ],
+          "productId": "hardware-security-key"
+        },
+        {
+          "id": "decisions",
+          "heading": "5. Podejmij decyzję o okupie i popraw plan",
+          "answer": "Żądanie okupu wymaga decyzji kierownictwa z udziałem prawnika, specjalisty od incydentów i organów ścigania; zapłata nie jest gwarantowaną metodą odzyskania danych. FBI nie popiera płacenia, ponieważ sprawcy mogą nie przywrócić dostępu. Po ustabilizowaniu pracy przeanalizuj przebieg zdarzenia, przetestuj kopie i wyznacz odpowiedzialnych za poprawki.",
+          "paragraphs": [
+            "Porównaj rzeczywiste możliwości: dostępne kopie, odtworzenie danych z innych źródeł, pomoc specjalistów, czas przestoju oraz ryzyko skopiowania informacji. Nawet otrzymanie klucza deszyfrującego nie dowodzi, że sprawca utracił dostęp do środowiska albo nie ujawni danych. Przed ewentualną decyzją o płatności skonsultuj z prawnikiem właściwe przepisy i kwestie sankcyjne. Zapisz, kto podjął decyzję i na jakiej podstawie.",
+            "Po opanowaniu sytuacji przeprowadź krótkie omówienie z kierownictwem, działem IT, dostawcą i właścicielami procesów. Ustal, co zadziałało, kiedy rozpoczęto izolację, które zależności opóźniły powrót do pracy i czy zgłoszenia były terminowe. Każdej poprawce przypisz właściciela, termin oraz sposób praktycznego sprawdzenia. Nie odkładaj zamknięcia niebezpiecznego dostępu zdalnego ani zabezpieczenia administracji kopii do czasu powstania idealnego raportu.",
+            "Przygotuj jednostronicową kartę kontaktów i decyzji: kierownik incydentu i zastępca, numery specjalisty oraz ubezpieczyciela, sposoby zgłaszania, lokalizacja kopii offline, kolejność usług i osoby zatwierdzające odtworzenie. Przechowuj chronioną kopię dostępną również podczas awarii sieci. Przećwicz scenariusz przy stole i wykonaj próbne odtworzenie, a po zmianie systemów, dostawców lub kontaktów zaktualizuj dokument.",
+            "Ten plan jest punktem wyjścia, a nie zamiennikiem profesjonalnej obsługi incydentu. Właściwa kolejność może zależeć od bezpieczeństwa ludzi, charakteru systemów i dostępnych dowodów. Zapisuj odstępstwa oraz ich powody, aby można było ocenić i ulepszyć decyzje."
+          ],
+          "sourceIds": [
+            "fbi-ransomware",
+            "cisa-guide",
+            "nist-backup"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Czy trzeba od razu wyłączyć wszystkie komputery?",
+          "answer": "Najpierw odizoluj urządzenia objęte incydentem od sieci. CISA zaleca wyłączenie, gdy nie można odłączyć ich inaczej, ponieważ wyłączenie może usunąć ulotne dowody. Specjalista pomoże ocenić, czy potrzebna jest szersza izolacja."
+        },
+        {
+          "question": "Czy można przywrócić kopię, gdy szyfrowanie już ustało?",
+          "answer": "Samo ustanie szyfrowania nie wystarcza. Zabezpiecz kopię, ustal możliwy czas włamania, sprawdź punkt odtwarzania i przetestuj go w izolacji. Przed ponownym podłączeniem usuń przejęty dostęp i rozpoznaną drogę wejścia."
+        },
+        {
+          "question": "Czy każdy atak ransomware trzeba zgłosić zgodnie z RODO?",
+          "answer": "Nie. Należy ocenić, czy doszło do naruszenia danych osobowych oraz czy jest mało prawdopodobne, aby powodowało ono ryzyko dla osób. Jeśli zgłoszenie jest wymagane, administrator co do zasady ma 72 godziny od stwierdzenia naruszenia; wysokie ryzyko może wymagać także powiadomienia osób."
+        },
+        {
+          "question": "Czy zapłata okupu gwarantuje odzyskanie plików?",
+          "answer": "Nie. FBI nie popiera płacenia i wskazuje, że nie gwarantuje ono odzyskania danych. Skorzystaj z porady prawnej i pomocy specjalisty, oceń alternatywy oraz zgłoś incydent właściwym organom."
+        }
+      ],
+      "sources": [
+        {
+          "id": "cisa-guide",
+          "title": "Ransomware Guide",
+          "publisher": "CISA i MS-ISAC",
+          "url": "https://www.cisa.gov/sites/default/files/publications/CISA_MS-ISAC_Ransomware%20Guide_S508C_.pdf",
+          "accessedAt": "2026-12-04"
+        },
+        {
+          "id": "nist-backup",
+          "title": "Protecting Data from Ransomware and Other Data Loss Events",
+          "publisher": "National Institute of Standards and Technology",
+          "url": "https://csrc.nist.gov/pubs/other/2020/04/24/protecting-data-from-ransomware-and-other-data-los/final",
+          "publishedAt": "2020-04-24",
+          "accessedAt": "2026-12-04"
+        },
+        {
+          "id": "nist-ransomware-profile",
+          "title": "Cybersecurity Framework Profile for Ransomware Risk Management",
+          "publisher": "National Institute of Standards and Technology",
+          "url": "https://nvlpubs.nist.gov/nistpubs/ir/2022/NIST.IR.8374.pdf",
+          "accessedAt": "2026-12-04"
+        },
+        {
+          "id": "fbi-ransomware",
+          "title": "Ransomware",
+          "publisher": "Federalne Biuro Śledcze USA",
+          "url": "https://www.fbi.gov/how-we-can-help-you/common-frauds-and-scams/ransomware",
+          "accessedAt": "2026-12-04"
+        },
+        {
+          "id": "fbi-contacts",
+          "title": "Cyber Incident Response Contacts",
+          "publisher": "Federalne Biuro Śledcze USA",
+          "url": "https://www.fbi.gov/file-repository/cyber-incident-response-contact-sheet.pdf",
+          "accessedAt": "2026-12-04"
+        },
+        {
+          "id": "cert-report",
+          "title": "Zgłaszanie incydentów przez formularz na stronie incydent.cert.pl",
+          "publisher": "CERT Polska",
+          "url": "https://wiedza.cert.pl/obsluga-incydentow/zgloszenie/incydent-cert-pl/",
+          "accessedAt": "2026-12-04"
+        },
+        {
+          "id": "edpb-breach",
+          "title": "Data breaches: Data protection guide for small business",
+          "publisher": "Europejska Rada Ochrony Danych",
+          "url": "https://www.edpb.europa.eu/sme/assess-the-risks/data-breaches_en",
+          "accessedAt": "2026-12-04"
+        }
+      ]
+    }
+  }
+}
