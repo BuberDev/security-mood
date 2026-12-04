@@ -1,0 +1,499 @@
+{
+  "version": 1,
+  "topicKey": "home-fire-escape-plan",
+  "slug": "home-fire-escape-plan",
+  "status": "published",
+  "categoryId": "home-security",
+  "publishedAt": "2026-12-01",
+  "updatedAt": "2026-12-01",
+  "heroImage": "/images/blog/editorial/home-security-audit-hero.webp",
+  "author": {
+    "name": "Security Mood Research Desk",
+    "role": {
+      "en": "Security and resilience editorial team",
+      "pl": "Redakcja bezpieczeństwa i odporności"
+    },
+    "credentials": {
+      "en": "Guidance reviewed against public-agency and fire-safety sources.",
+      "pl": "Porady zweryfikowane na podstawie źródeł instytucji publicznych i organizacji zajmujących się bezpieczeństwem pożarowym."
+    }
+  },
+  "internalLinks": [
+    {
+      "href": "/blog",
+      "label": {
+        "en": "Explore the Security Mood blog",
+        "pl": "Przeglądaj blog Security Mood"
+      }
+    },
+    {
+      "href": "/favorites",
+      "label": {
+        "en": "View your saved items",
+        "pl": "Zobacz zapisane materiały"
+      }
+    },
+    {
+      "href": "/landing",
+      "label": {
+        "en": "Explore Security Mood",
+        "pl": "Poznaj Security Mood"
+      }
+    }
+  ],
+  "productIds": [
+    "window-alarm-kit"
+  ],
+  "locales": {
+    "en": {
+      "title": "How to make and practice a home fire escape plan",
+      "excerpt": "Map usable exits room by room, choose a meeting place, adapt the plan to everyone’s needs and practice it with the sound of a smoke alarm.",
+      "heroAlt": "Home security editorial image",
+      "quickAnswer": "Draw each level of your home and identify two usable ways out of every room where possible. Choose an outdoor meeting place, make sure everyone can hear or otherwise receive the smoke alarm, and practice together twice a year. If fire blocks your exit, close the door, call emergency services and report your location.",
+      "keyTakeaways": [
+        "Map a primary route and, where possible, a second usable route from every room; keep doors, windows and shared exits clear.",
+        "Test smoke alarms monthly and practice the complete escape plan with everyone at least twice a year.",
+        "Agree on an outdoor meeting place, count people there and tell firefighters if anyone may still be inside.",
+        "Plan around each person’s abilities, including how they will receive the warning and who will assist them.",
+        "If smoke or fire blocks escape, close doors between you and the fire, call for help and give your exact location."
+      ],
+      "methodology": "Security Mood Research Desk reviewed the linked U.S. Fire Administration, FEMA/Ready.gov, Polish State Fire Service and Polish Ministry of the Interior guidance, with NFPA guidance on escape planning. Sources were accessed on 2026-12-04, after the supplied publication and update date; those dates are editorial metadata, not a claim that the review occurred on 2026-12-01. The article translates and applies general guidance without testing a home, product or individual evacuation method. Local building instructions and emergency-service directions take precedence.",
+      "sections": [
+        {
+          "id": "map-exits",
+          "heading": "Map the exits from every room",
+          "answer": "Draw every floor of your home and mark doors, windows, stairs and smoke alarms. Identify a primary exit and, where possible, a second usable way out of each room. Walk both routes, remove obstructions and check that each person can open the relevant doors and windows.",
+          "paragraphs": [
+            "Start in each sleeping room, then cover living spaces, kitchens and any room where someone may spend time with the door closed. Trace the route all the way outdoors, not just to the apartment door. In a block of flats, identify the exit stairs and learn the building’s own emergency arrangements. Keep corridors and stairs clear, and do not use a lift during a fire unless firefighters direct you to do so.",
+            "A window counts as an alternative only if it can actually be opened and provides a safe, usable way to escape for the person concerned. Check screens, security bars, locks, height and what lies outside. Do not assume an upper-floor window is safe to jump from. If a security device makes an exit difficult to open, resolve that problem with the landlord or building manager; a window alarm kit is for intrusion alerts and is not a smoke alarm or an escape route.",
+            "If a room has no practical second exit, mark that limitation honestly and discuss the layout with your local fire service or building manager. Consider whether a safer sleeping location or another building-specific arrangement is possible. Keep the plan accessible and update it after changes to furniture, locks, occupants or the building."
+          ],
+          "bullets": [
+            "Draw the main and alternative routes in different marks and label the outdoor meeting place.",
+            "Check that doors, windows and any release mechanisms work without searching for a key.",
+            "Walk the route from the room through the final exit, including shared areas where applicable.",
+            "Record unresolved obstacles and give each one an owner and a date for follow-up."
+          ],
+          "table": {
+            "headers": [
+              "Place",
+              "Check",
+              "If the check fails"
+            ],
+            "rows": [
+              [
+                "Bedroom",
+                "Can the occupant open the door and the alternative exit?",
+                "Move obstructions and seek advice if no safe second route exists."
+              ],
+              [
+                "Shared corridor or stairs",
+                "Is the route clear and understood?",
+                "Report obstructions to the building manager and review the building plan."
+              ],
+              [
+                "Window",
+                "Can it open, and is the route beyond it safe and usable?",
+                "Do not count it as an exit until the limitation is resolved."
+              ]
+            ]
+          },
+          "image": {
+            "src": "/images/blog/editorial/home-security-audit-door-inspection.webp",
+            "alt": "Editorial image associated with inspecting a home door",
+            "caption": "Check that doors on the planned route can be opened promptly and that the route beyond them is clear."
+          },
+          "sourceIds": [
+            "usfa-plan",
+            "psp-escape",
+            "nfpa-plan"
+          ],
+          "productId": "window-alarm-kit"
+        },
+        {
+          "id": "alarms-drills",
+          "heading": "Use smoke alarms to start realistic drills",
+          "answer": "Install and maintain smoke alarms according to their instructions and local requirements, test them monthly, and practice the household escape plan at least twice a year. Start a drill with the alarm’s test button, move to the meeting place and discuss any difficulty immediately afterward.",
+          "paragraphs": [
+            "The U.S. Fire Administration recommends alarms on every level, inside bedrooms and outside sleeping areas, with interconnected alarms so that one sounding activates the others. Follow the device instructions for installation, maintenance and replacement, and check the requirements that apply where you live. A carbon monoxide alarm serves a different purpose and does not replace a smoke alarm.",
+            "Tell everyone in advance that the first exercise is a drill. Press the test button, have each person begin where they normally spend time, and follow the planned route outside. Practice closing doors behind you as you leave when possible. At the meeting point, count people and rehearse telling the emergency operator the address and whether anyone may still be inside. Do not create smoke, use real fire or obstruct a real emergency exit for an exercise.",
+            "Practice at least twice a year and vary the starting situation: for example, use the alternative route in one drill or practice at a different time of day. Explain that a simulated blocked route is a decision exercise; do not make someone climb from a height to prove the plan works. Afterward, note who did not hear the alarm, which latch was difficult and how long assistance took. Fix the obstacle and repeat the affected part."
+          ],
+          "bullets": [
+            "Test each alarm monthly using its test button; respond to faults according to the manufacturer’s instructions.",
+            "Make sure the alarm or an appropriate alert can wake and warn each person.",
+            "During a drill, rehearse getting low and moving toward a safe exit if smoke were present.",
+            "Review the plan again after a household member moves in or mobility needs change."
+          ],
+          "sourceIds": [
+            "usfa-plan",
+            "usfa-disability",
+            "ready-drill",
+            "usfa-pictographs"
+          ]
+        },
+        {
+          "id": "accessibility",
+          "heading": "Make the plan work for every person",
+          "answer": "Plan the warning, route and assistance around the people who will use them. Test whether children, older adults and people with disabilities can perceive the alarm, operate exits and reach safety. Agree on a primary helper and a backup, and practice what happens when the helper is absent.",
+          "paragraphs": [
+            "Ask each person what assistance or equipment they need rather than assuming. A person who is deaf or hard of hearing may need a compatible flashing or vibrating alert; check that it is activated by the smoke alarm and works where the person sleeps. A person with limited mobility may need a route without steps, an accessible sleeping location or a building-specific evacuation arrangement. The local fire service can help discuss a plan suited to individual abilities.",
+            "Assign named adults to help young children or anyone who cannot evacuate independently, and identify a backup for nights or absences. Teach children who are capable of doing so how to recognize the alarm, open their exits and go directly to the meeting place. Practice calmly, without making the drill a race. Visitors and overnight guests should also know the alarm sound, exits and meeting point.",
+            "Keep mobility aids and other essential assistance items where they can be reached quickly, but do not delay escape to collect possessions. If stairs cannot be used, do not assume the lift is a safe alternative. Ask building management and the fire service about the building’s arrangements and what to do if escape is blocked. A written plan is useful only when the people involved can actually carry it out."
+          ],
+          "bullets": [
+            "Check the warning from each sleeping position, including with doors closed.",
+            "Rehearse the transfer, door opening or assistance that the person actually needs, within safe limits.",
+            "Document the primary helper, backup helper and what to communicate to emergency responders.",
+            "Revisit the plan when abilities, equipment, caregivers or the building layout change."
+          ],
+          "sourceIds": [
+            "usfa-disability",
+            "usfa-pictographs",
+            "psp-escape"
+          ]
+        },
+        {
+          "id": "meeting-and-fire",
+          "heading": "Choose a meeting place and know what to do in a fire",
+          "answer": "Choose a fixed outdoor meeting place where everyone can gather without obstructing firefighters, and make sure everyone knows it. In a fire, use the safest available route, close doors behind you if possible, get out, stay out and call emergency services from safety.",
+          "paragraphs": [
+            "Choose a recognizable place, such as a designated spot near the front of the building, at a safe distance from the fire and clear of responding vehicles. Include it on the drawing. The first person there should call emergency services if this has not already been done. In Poland call 112 or 998; elsewhere use the local emergency number. Give the address, describe the fire and report anyone who may be trapped and their likely location.",
+            "Before opening a closed door, feel it with the back of your hand. If it is hot, leave it closed and use a safe alternative. A cool door does not guarantee safety: open cautiously and be ready to close it if smoke or heat blocks the route. If smoke is present along a usable escape route, get low and move toward the exit. Close doors behind you when you can do so without delaying escape.",
+            "If fire or smoke cuts off every safe route, move to a room with a window or balcony as far from the fire as practicable and close the doors between you and the fire. Seal gaps around the door with cloth if possible, call emergency services, give your exact location and signal at the window. Follow the operator’s instructions. In a multi-unit building, the appropriate response can depend on where the fire and smoke are; follow the building plan and firefighters’ directions rather than entering a smoke-filled stairwell."
+          ],
+          "bullets": [
+            "Count people at the meeting place and tell responders about anyone missing; do not go back inside.",
+            "If the meeting place becomes unsafe, move farther away and tell responders where the group has relocated.",
+            "Do not stop to gather belongings or attempt a rescue that puts you back in danger.",
+            "Tell responders about pets that may still be inside."
+          ],
+          "image": {
+            "src": "/images/blog/editorial/home-security-audit-window-camera.webp",
+            "alt": "Editorial image associated with a home window",
+            "caption": "Consider each window’s actual opening and what lies beyond it when assessing an alternative route or a place to signal for help."
+          },
+          "sourceIds": [
+            "usfa-plan",
+            "usfa-pictographs",
+            "mswia-fire",
+            "psp-escape"
+          ]
+        },
+        {
+          "id": "after-fire",
+          "heading": "After a fire or an unsuccessful drill",
+          "answer": "After a real fire, remain outside until firefighters or the responsible authorities say it is safe to return. Report missing people and follow official instructions about the building and utilities. After a drill, correct the specific problems discovered and practice the changed steps again.",
+          "paragraphs": [
+            "An unsuccessful drill is useful information. Write down the obstacle and the person responsible for correcting it: a jammed window may need repair, an inaudible alarm may require an appropriate alert, and a blocked shared corridor may need building management’s attention. Until the issue is resolved, do not describe the affected route as a reliable alternative.",
+            "After a real incident, the Polish Ministry of the Interior advises against re-entering a fire-damaged building until the relevant services declare it safe. It also advises having electrical installations checked before using electrical equipment and contacting the building administrator or gas emergency service before a shut-off main gas supply is restored. Follow local professional advice about smoke- or heat-exposed food and medicines.",
+            "When the home is safe and usable again, replace or restore affected safety equipment as directed by qualified professionals and the manufacturer. Redraw the plan if the layout has changed, verify alarms and exits, and arrange a new household practice. Ask the local fire service for help with any unresolved escape or accessibility problem."
+          ],
+          "sourceIds": [
+            "mswia-fire",
+            "usfa-plan",
+            "usfa-disability"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "How often should we practice a home fire escape plan?",
+          "answer": "Practice with everyone in the household at least twice a year. Test smoke alarms monthly, and repeat affected parts of the drill after a route, household member or assistance arrangement changes."
+        },
+        {
+          "question": "What if there is only one practical exit from a room?",
+          "answer": "Do not count an unsafe window as a second exit. Record the limitation and consult the local fire service or building manager about a safer arrangement, including whether the sleeping location can be changed."
+        },
+        {
+          "question": "Should we use a lift during a fire?",
+          "answer": "Use exit stairs when they are safe and usable; do not use a lift unless firefighters direct you to do so. If you cannot use the stairs, establish a building-specific plan in advance."
+        },
+        {
+          "question": "What if smoke blocks the exit?",
+          "answer": "Do not enter a smoke-filled route. Close doors between you and the fire, move to a room with a window or balcony if possible, call emergency services, give your exact location and signal for help."
+        },
+        {
+          "question": "Can a window alarm replace a smoke alarm?",
+          "answer": "No. A window alarm is intended for intrusion alerts; it does not replace a working smoke alarm or a usable escape route."
+        }
+      ],
+      "sources": [
+        {
+          "id": "usfa-plan",
+          "title": "Home Fire Escape Plans",
+          "publisher": "U.S. Fire Administration",
+          "url": "https://www.usfa.fema.gov/prevention/home-fires/prepare-for-fire/home-fire-escape-plans/",
+          "accessedAt": "2026-12-04"
+        },
+        {
+          "id": "usfa-disability",
+          "title": "Fire Safety for People with Disabilities",
+          "publisher": "U.S. Fire Administration",
+          "url": "https://www.usfa.fema.gov/prevention/home-fires/at-risk-audiences/people-with-disabilities/",
+          "accessedAt": "2026-12-04"
+        },
+        {
+          "id": "usfa-pictographs",
+          "title": "Fire Escape Plan Pictographs",
+          "publisher": "U.S. Fire Administration",
+          "url": "https://www.usfa.fema.gov/gallery/pictographs/escape-planning.html",
+          "accessedAt": "2026-12-04"
+        },
+        {
+          "id": "ready-drill",
+          "title": "Student Tools for Emergency Planning: Instructor Guide",
+          "publisher": "FEMA and Ready.gov",
+          "url": "https://www.ready.gov/sites/default/files/2019-06/step_instructor_guide_508.pdf",
+          "accessedAt": "2026-12-04"
+        },
+        {
+          "id": "psp-escape",
+          "title": "Bezpieczna ewakuacja",
+          "publisher": "Komenda Główna Państwowej Straży Pożarnej",
+          "url": "https://www.gov.pl/web/kgpsp/bezpieczna-ewakuacja",
+          "accessedAt": "2026-12-04"
+        },
+        {
+          "id": "mswia-fire",
+          "title": "Pożar",
+          "publisher": "Ministerstwo Spraw Wewnętrznych i Administracji",
+          "url": "https://www.gov.pl/web/mswia/pozar",
+          "accessedAt": "2026-12-04"
+        },
+        {
+          "id": "nfpa-plan",
+          "title": "How to make a home fire escape plan",
+          "publisher": "National Fire Protection Association",
+          "url": "https://www.nfpa.org/education-and-research/home-fire-safety/escape-planning",
+          "accessedAt": "2026-12-04"
+        }
+      ]
+    },
+    "pl": {
+      "title": "Jak przygotować i przećwiczyć plan ewakuacji z domu podczas pożaru",
+      "excerpt": "Zaplanuj wyjścia z każdego pomieszczenia, wybierz miejsce zbiórki, uwzględnij potrzeby domowników i przećwicz reakcję na sygnał czujki dymu.",
+      "heroAlt": "Ilustracja redakcyjna dotycząca bezpieczeństwa domu",
+      "quickAnswer": "Narysuj każdą kondygnację domu i wyznacz, jeśli to możliwe, dwa dostępne wyjścia z każdego pomieszczenia. Ustal miejsce zbiórki na zewnątrz, zadbaj, by każdy otrzymał ostrzeżenie z czujki dymu, i ćwiczcie wspólnie dwa razy w roku. Gdy pożar odetnie wyjście, zamknij drzwi, zadzwoń po pomoc i podaj swoją lokalizację.",
+      "keyTakeaways": [
+        "Zaplanuj główną i, jeśli to możliwe, alternatywną drogę z każdego pomieszczenia; nie zastawiaj drzwi, okien ani wspólnych dróg ewakuacyjnych.",
+        "Sprawdzaj czujki dymu co miesiąc i ćwicz cały plan ze wszystkimi domownikami co najmniej dwa razy w roku.",
+        "Ustal miejsce zbiórki na zewnątrz, policz tam domowników i poinformuj strażaków, jeśli ktoś może być w środku.",
+        "Dostosuj ostrzeganie, trasę i pomoc do możliwości każdej osoby.",
+        "Jeśli dym lub ogień odetną drogę, zamknij drzwi oddzielające Cię od pożaru, wezwij pomoc i podaj dokładne miejsce pobytu."
+      ],
+      "methodology": "Security Mood Research Desk przeanalizował wskazane źródła U.S. Fire Administration, FEMA/Ready.gov, Państwowej Straży Pożarnej i Ministerstwa Spraw Wewnętrznych i Administracji oraz zalecenia NFPA. Dostęp do źródeł nastąpił 2026-12-04, po podanej dacie publikacji i aktualizacji; daty te są metadanymi redakcyjnymi i nie oznaczają, że przegląd wykonano 2026-12-01. Artykuł przekłada ogólne zalecenia na praktyczne działania; nie przeprowadzono oględzin domu ani testów produktów lub indywidualnych metod ewakuacji. Pierwszeństwo mają lokalne instrukcje budynku i polecenia służb.",
+      "sections": [
+        {
+          "id": "map-exits",
+          "heading": "Wyznacz wyjścia z każdego pomieszczenia",
+          "answer": "Narysuj każdą kondygnację i zaznacz drzwi, okna, schody oraz czujki dymu. Dla każdego pomieszczenia wyznacz główną drogę i, jeśli to możliwe, drugie możliwe do użycia wyjście. Przejdź obie trasy, usuń przeszkody i sprawdź, czy domownicy potrafią otworzyć potrzebne drzwi i okna.",
+          "paragraphs": [
+            "Zacznij od sypialni, a następnie uwzględnij salon, kuchnię i inne miejsca, w których ktoś może przebywać przy zamkniętych drzwiach. Poprowadź trasę aż na zewnątrz, a nie tylko do drzwi mieszkania. W budynku wielorodzinnym poznaj klatki schodowe i obowiązujące w nim zasady postępowania. Korytarze i schody pozostaw wolne od przedmiotów. Podczas pożaru nie korzystaj z windy, chyba że polecą to strażacy.",
+            "Okno jest alternatywą tylko wtedy, gdy dana osoba rzeczywiście może je otworzyć i bezpiecznie przez nie wyjść. Sprawdź moskitierę, kraty, zamknięcia, wysokość oraz przestrzeń za oknem. Nie zakładaj, że skok z wyższej kondygnacji jest bezpieczny. Jeśli zabezpieczenie utrudnia otwarcie wyjścia, uzgodnij rozwiązanie z właścicielem lub administratorem. Alarm okienny ostrzega przed naruszeniem okna; nie jest czujką dymu ani drogą ewakuacyjną.",
+            "Jeśli z pokoju nie ma praktycznego drugiego wyjścia, zaznacz to uczciwie i omów sytuację z lokalną jednostką straży pożarnej lub administratorem. Rozważcie bezpieczniejsze miejsce do spania albo inne rozwiązanie dostosowane do budynku. Przechowuj plan w dostępnym miejscu i aktualizuj go po zmianie ustawienia mebli, zamków, składu domowników lub układu budynku."
+          ],
+          "bullets": [
+            "Oznacz główną i alternatywną trasę różnymi symbolami oraz zaznacz miejsce zbiórki.",
+            "Sprawdź, czy drzwi, okna i mechanizmy zwalniające można otworzyć bez szukania klucza.",
+            "Przejdź drogę od pokoju do wyjścia z budynku, także przez części wspólne.",
+            "Zapisz nierozwiązane przeszkody, osobę odpowiedzialną i termin sprawdzenia postępów."
+          ],
+          "table": {
+            "headers": [
+              "Miejsce",
+              "Co sprawdzić",
+              "Co zrobić, jeśli występuje problem"
+            ],
+            "rows": [
+              [
+                "Sypialnia",
+                "Czy osoba potrafi otworzyć drzwi i wyjście alternatywne?",
+                "Usuń przeszkody; jeśli brak bezpiecznej drugiej drogi, zasięgnij porady."
+              ],
+              [
+                "Wspólny korytarz lub schody",
+                "Czy droga jest drożna i znana domownikom?",
+                "Zgłoś przeszkody administratorowi i sprawdź instrukcję budynku."
+              ],
+              [
+                "Okno",
+                "Czy można je otworzyć i bezpiecznie wykorzystać drogę za nim?",
+                "Nie uznawaj go za wyjście, dopóki problem nie zostanie rozwiązany."
+              ]
+            ]
+          },
+          "image": {
+            "src": "/images/blog/editorial/home-security-audit-door-inspection.webp",
+            "alt": "Ilustracja redakcyjna związana ze sprawdzaniem drzwi domu",
+            "caption": "Sprawdź, czy drzwi na zaplanowanej trasie można szybko otworzyć i czy dalsza droga jest wolna."
+          },
+          "sourceIds": [
+            "usfa-plan",
+            "psp-escape",
+            "nfpa-plan"
+          ],
+          "productId": "window-alarm-kit"
+        },
+        {
+          "id": "alarms-drills",
+          "heading": "Rozpoczynaj ćwiczenia sygnałem czujki dymu",
+          "answer": "Zamontuj i utrzymuj czujki dymu zgodnie z instrukcją producenta i lokalnymi wymaganiami, sprawdzaj je co miesiąc, a domowy plan ćwicz co najmniej dwa razy w roku. Rozpocznij próbę przyciskiem testowym, przejdźcie do miejsca zbiórki i od razu omówcie napotkane trudności.",
+          "paragraphs": [
+            "U.S. Fire Administration zaleca czujki na każdej kondygnacji, w sypialniach i poza strefami sypialnymi oraz połączenie ich tak, by uruchomienie jednej wywoływało alarm pozostałych. Przy montażu, konserwacji i wymianie stosuj instrukcję urządzenia oraz wymagania obowiązujące w miejscu zamieszkania. Czujka tlenku węgla wykrywa inne zagrożenie i nie zastępuje czujki dymu.",
+            "Przed pierwszą próbą powiedz wszystkim, że to ćwiczenie. Naciśnij przycisk testowy i poproś domowników, by rozpoczęli w miejscach, w których zwykle przebywają, a następnie przeszli zaplanowaną trasą na zewnątrz. Przećwiczcie zamykanie za sobą drzwi, o ile jest to możliwe. W miejscu zbiórki policzcie osoby i przećwiczcie podanie operatorowi adresu oraz informacji, czy ktoś może pozostawać w środku. Nie używajcie prawdziwego ognia ani dymu i nie zastawiajcie rzeczywistych wyjść.",
+            "Ćwiczcie co najmniej dwa razy w roku, zmieniając sytuację początkową: podczas jednej próby wybierzcie drogę alternatywną albo inną porę dnia. Pozorowane zablokowanie trasy powinno służyć przećwiczeniu decyzji; nie wymagaj od nikogo wychodzenia przez okno na wysokości. Po próbie zapisz, kto nie usłyszał alarmu, który zamek sprawił trudność i ile pomocy potrzebował domownik. Usuń przeszkodę i powtórz odpowiedni fragment."
+          ],
+          "bullets": [
+            "Raz w miesiącu sprawdź każdą czujkę przyciskiem testowym; usterki usuwaj zgodnie z instrukcją.",
+            "Upewnij się, że alarm lub odpowiedni sygnał dodatkowy obudzi i ostrzeże każdą osobę.",
+            "Podczas próby przećwiczcie niskie poruszanie się w kierunku bezpiecznego wyjścia na wypadek zadymienia.",
+            "Wróć do planu po wprowadzeniu się nowej osoby lub zmianie potrzeb dotyczących poruszania się."
+          ],
+          "sourceIds": [
+            "usfa-plan",
+            "usfa-disability",
+            "ready-drill",
+            "usfa-pictographs"
+          ]
+        },
+        {
+          "id": "accessibility",
+          "heading": "Dostosuj plan do możliwości wszystkich domowników",
+          "answer": "Dostosuj sposób ostrzegania, trasę i pomoc do osób, które będą z nich korzystać. Sprawdź, czy dzieci, seniorzy i osoby z niepełnosprawnościami odbierają alarm, potrafią otworzyć wyjścia i dotrzeć w bezpieczne miejsce. Wyznacz osobę pomagającą oraz zastępstwo i przećwicz sytuację, gdy pierwszej osoby nie ma.",
+          "paragraphs": [
+            "Zapytaj każdą osobę o potrzebną pomoc i sprzęt, zamiast przyjmować założenia. Osoba niesłysząca lub słabosłysząca może potrzebować zgodnego sygnału świetlnego albo wibracyjnego; sprawdź, czy uruchamia go czujka dymu i czy działa w miejscu snu. Osoba o ograniczonej mobilności może potrzebować trasy bez schodów, dostępnego miejsca do spania albo rozwiązania przewidzianego dla konkretnego budynku. Lokalna straż pożarna może pomóc omówić plan dostosowany do możliwości danej osoby.",
+            "Przypisz konkretnych dorosłych do pomocy małym dzieciom i osobom, które nie mogą ewakuować się samodzielnie. Ustal zastępstwo na noc i czas nieobecności. Dzieciom, które są do tego zdolne, pokaż dźwięk alarmu, sposób otwierania wyjść i drogę bezpośrednio do miejsca zbiórki. Ćwiczcie spokojnie, bez wyścigu. Goście, zwłaszcza nocujący, również powinni poznać sygnał, wyjścia i miejsce spotkania.",
+            "Pomoce do poruszania się i inne niezbędne przedmioty wspierające ewakuację trzymaj w łatwo dostępnym miejscu, ale nie opóźniaj wyjścia, by zabierać rzeczy. Jeśli nie można skorzystać ze schodów, nie zakładaj, że winda jest bezpiecznym zamiennikiem. Zapytaj administratora i straż pożarną o rozwiązania w budynku oraz postępowanie, gdy droga zostanie odcięta. Zapisany plan ma wartość wtedy, gdy uczestnicy rzeczywiście mogą go wykonać."
+          ],
+          "bullets": [
+            "Sprawdź odbiór ostrzeżenia z każdego miejsca do spania, także przy zamkniętych drzwiach.",
+            "W bezpiecznych warunkach przećwicz potrzebne przesiadanie się, otwieranie drzwi lub udzielanie pomocy.",
+            "Zapisz osobę pomagającą, zastępstwo i informacje dla służb ratowniczych.",
+            "Aktualizuj ustalenia po zmianie sprawności, sprzętu, opiekunów lub układu budynku."
+          ],
+          "sourceIds": [
+            "usfa-disability",
+            "usfa-pictographs",
+            "psp-escape"
+          ]
+        },
+        {
+          "id": "meeting-and-fire",
+          "heading": "Ustal miejsce zbiórki i zasady postępowania podczas pożaru",
+          "answer": "Wybierz stałe miejsce zbiórki na zewnątrz, w którym domownicy nie będą utrudniać pracy strażakom, i upewnij się, że wszyscy je znają. Podczas pożaru wybierz najbezpieczniejszą dostępną drogę, w miarę możliwości zamykaj za sobą drzwi, wyjdź, pozostań na zewnątrz i wezwij pomoc.",
+          "paragraphs": [
+            "Wybierz łatwo rozpoznawalny punkt, na przykład ustalone miejsce przed budynkiem, w bezpiecznej odległości od pożaru i poza drogą pojazdów ratowniczych. Zaznacz go na rysunku. Pierwsza osoba na miejscu powinna wezwać służby, jeśli nikt jeszcze tego nie zrobił. W Polsce dzwoń pod numer 112 lub 998; w innym kraju użyj lokalnego numeru alarmowego. Podaj adres, opisz zagrożenie i poinformuj, kto może być uwięziony oraz gdzie prawdopodobnie przebywa.",
+            "Zanim otworzysz zamknięte drzwi, sprawdź ich temperaturę grzbietem dłoni. Jeśli są gorące, pozostaw je zamknięte i wybierz bezpieczną alternatywę. Chłodne drzwi nie gwarantują bezpieczeństwa: otwieraj je ostrożnie i zamknij, jeśli drogę blokuje dym lub gorąco. Jeśli na możliwej do wykorzystania drodze jest dym, poruszaj się nisko w kierunku wyjścia. Zamykaj za sobą drzwi, o ile nie opóźni to ucieczki.",
+            "Jeśli ogień lub dym odetnie wszystkie bezpieczne trasy, przejdź, o ile to możliwe, do pokoju z oknem lub balkonem, jak najdalej od pożaru, i zamknij drzwi oddzielające Cię od ognia. W miarę możliwości uszczelnij szczeliny materiałem, zadzwoń po pomoc, podaj dokładną lokalizację i sygnalizuj swoją obecność przy oknie. Wykonuj polecenia operatora. W budynku wielorodzinnym właściwe postępowanie zależy między innymi od miejsca pożaru i zadymienia; stosuj instrukcję budynku i polecenia strażaków, nie wchodząc na zadymioną klatkę schodową."
+          ],
+          "bullets": [
+            "W miejscu zbiórki policz osoby i zgłoś służbom brakujących; nie wracaj do środka.",
+            "Jeśli miejsce zbiórki stanie się niebezpieczne, oddalcie się i przekażcie służbom nowe położenie grupy.",
+            "Nie zatrzymuj się po rzeczy ani nie podejmuj próby ratowania, która ponownie narazi Cię na niebezpieczeństwo.",
+            "Poinformuj służby o zwierzętach, które mogły pozostać w środku."
+          ],
+          "image": {
+            "src": "/images/blog/editorial/home-security-audit-window-camera.webp",
+            "alt": "Ilustracja redakcyjna związana z oknem domu",
+            "caption": "Oceniając alternatywną trasę lub miejsce sygnalizowania pomocy, sprawdź sposób otwierania okna i przestrzeń za nim."
+          },
+          "sourceIds": [
+            "usfa-plan",
+            "usfa-pictographs",
+            "mswia-fire",
+            "psp-escape"
+          ]
+        },
+        {
+          "id": "after-fire",
+          "heading": "Co zrobić po pożarze lub nieudanej próbie",
+          "answer": "Po rzeczywistym pożarze pozostań na zewnątrz, dopóki strażacy lub właściwe służby nie pozwolą na powrót. Zgłoś osoby, których brakuje, i stosuj się do zaleceń dotyczących budynku oraz instalacji. Po ćwiczeniu usuń wykryte problemy i ponownie przećwicz zmienione czynności.",
+          "paragraphs": [
+            "Nieudana próba dostarcza użytecznych informacji. Zapisz przeszkodę i osobę odpowiedzialną za jej usunięcie: zacięte okno może wymagać naprawy, niesłyszalny alarm odpowiedniego sygnału dodatkowego, a zastawiony korytarz interwencji administratora. Dopóki problem nie zostanie rozwiązany, nie przedstawiaj danej trasy jako pewnej alternatywy.",
+            "Po prawdziwym zdarzeniu MSWiA zaleca niewchodzenie do budynku zniszczonego przez pożar, dopóki właściwe służby nie uznają go za bezpieczny. Zaleca również sprawdzenie instalacji elektrycznej przed korzystaniem z urządzeń oraz kontakt z administratorem lub pogotowiem gazowym przed ponownym włączeniem odciętego głównego zaworu gazu. W sprawie żywności i leków narażonych na dym lub wysoką temperaturę kieruj się lokalnymi zaleceniami specjalistów.",
+            "Gdy dom ponownie nadaje się do użytkowania, przywróć lub wymień uszkodzone wyposażenie bezpieczeństwa zgodnie z zaleceniami odpowiednich fachowców i producenta. Jeśli zmienił się układ pomieszczeń, narysuj plan na nowo, sprawdź czujki i wyjścia oraz ustal termin kolejnej próby. Nierozwiązane problemy ewakuacyjne i dostępności omów z lokalną strażą pożarną."
+          ],
+          "sourceIds": [
+            "mswia-fire",
+            "usfa-plan",
+            "usfa-disability"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Jak często ćwiczyć domowy plan ewakuacji?",
+          "answer": "Ćwicz ze wszystkimi domownikami co najmniej dwa razy w roku. Czujki dymu sprawdzaj co miesiąc. Po zmianie trasy, składu domowników lub sposobu udzielania pomocy powtórz odpowiednie fragmenty próby."
+        },
+        {
+          "question": "Co zrobić, jeśli z pokoju jest tylko jedno praktyczne wyjście?",
+          "answer": "Nie uznawaj niebezpiecznego okna za drugie wyjście. Zapisz ograniczenie i zapytaj lokalną straż pożarną lub administratora o bezpieczniejsze rozwiązanie, w tym możliwość zmiany miejsca do spania."
+        },
+        {
+          "question": "Czy podczas pożaru można korzystać z windy?",
+          "answer": "Jeśli to bezpieczne i możliwe, korzystaj ze schodów ewakuacyjnych. Nie używaj windy, chyba że polecą to strażacy. Jeśli nie możesz korzystać ze schodów, zawczasu ustal plan dostosowany do budynku."
+        },
+        {
+          "question": "Co zrobić, gdy dym odetnie wyjście?",
+          "answer": "Nie wchodź na zadymioną drogę. Zamknij drzwi oddzielające Cię od pożaru, w miarę możliwości przejdź do pokoju z oknem lub balkonem, wezwij służby, podaj dokładne miejsce i sygnalizuj potrzebę pomocy."
+        },
+        {
+          "question": "Czy alarm okienny zastąpi czujkę dymu?",
+          "answer": "Nie. Alarm okienny służy do ostrzegania o naruszeniu okna; nie zastępuje sprawnej czujki dymu ani możliwej do wykorzystania drogi ewakuacyjnej."
+        }
+      ],
+      "sources": [
+        {
+          "id": "usfa-plan",
+          "title": "Home Fire Escape Plans",
+          "publisher": "U.S. Fire Administration",
+          "url": "https://www.usfa.fema.gov/prevention/home-fires/prepare-for-fire/home-fire-escape-plans/",
+          "accessedAt": "2026-12-04"
+        },
+        {
+          "id": "usfa-disability",
+          "title": "Fire Safety for People with Disabilities",
+          "publisher": "U.S. Fire Administration",
+          "url": "https://www.usfa.fema.gov/prevention/home-fires/at-risk-audiences/people-with-disabilities/",
+          "accessedAt": "2026-12-04"
+        },
+        {
+          "id": "usfa-pictographs",
+          "title": "Fire Escape Plan Pictographs",
+          "publisher": "U.S. Fire Administration",
+          "url": "https://www.usfa.fema.gov/gallery/pictographs/escape-planning.html",
+          "accessedAt": "2026-12-04"
+        },
+        {
+          "id": "ready-drill",
+          "title": "Student Tools for Emergency Planning: Instructor Guide",
+          "publisher": "FEMA i Ready.gov",
+          "url": "https://www.ready.gov/sites/default/files/2019-06/step_instructor_guide_508.pdf",
+          "accessedAt": "2026-12-04"
+        },
+        {
+          "id": "psp-escape",
+          "title": "Bezpieczna ewakuacja",
+          "publisher": "Komenda Główna Państwowej Straży Pożarnej",
+          "url": "https://www.gov.pl/web/kgpsp/bezpieczna-ewakuacja",
+          "accessedAt": "2026-12-04"
+        },
+        {
+          "id": "mswia-fire",
+          "title": "Pożar",
+          "publisher": "Ministerstwo Spraw Wewnętrznych i Administracji",
+          "url": "https://www.gov.pl/web/mswia/pozar",
+          "accessedAt": "2026-12-04"
+        },
+        {
+          "id": "nfpa-plan",
+          "title": "How to make a home fire escape plan",
+          "publisher": "National Fire Protection Association",
+          "url": "https://www.nfpa.org/education-and-research/home-fire-safety/escape-planning",
+          "accessedAt": "2026-12-04"
+        }
+      ]
+    }
+  }
+}
