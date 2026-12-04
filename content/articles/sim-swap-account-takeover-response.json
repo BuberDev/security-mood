@@ -1,0 +1,487 @@
+{
+  "version": 1,
+  "topicKey": "sim-swap-account-takeover-response",
+  "slug": "sim-swap-account-takeover-response",
+  "status": "published",
+  "categoryId": "cyber-shield",
+  "publishedAt": "2026-11-03",
+  "updatedAt": "2026-11-03",
+  "heroImage": "/images/blog/editorial/passkeys-hardware-keys-hero.webp",
+  "author": {
+    "name": "Security Mood Research Desk",
+    "role": {
+      "en": "Security and resilience editorial team",
+      "pl": "Redakcja bezpieczeństwa i odporności"
+    },
+    "credentials": {
+      "en": "Guidance reviewed against public agency and standards-based sources.",
+      "pl": "Porady zweryfikowane na podstawie źródeł instytucji publicznych i materiałów opartych na standardach."
+    }
+  },
+  "internalLinks": [
+    {
+      "href": "/blog",
+      "label": {
+        "en": "Security Mood research articles",
+        "pl": "Artykuły badawcze Security Mood"
+      }
+    },
+    {
+      "href": "/favorites",
+      "label": {
+        "en": "Saved security resources",
+        "pl": "Zapisane materiały o bezpieczeństwie"
+      }
+    },
+    {
+      "href": "/shop/hardware-security-key",
+      "label": {
+        "en": "Hardware security key",
+        "pl": "Sprzętowy klucz bezpieczeństwa"
+      }
+    }
+  ],
+  "productIds": [
+    "hardware-security-key"
+  ],
+  "locales": {
+    "en": {
+      "title": "SIM swap response plan: secure your phone number and online accounts",
+      "excerpt": "A practical, source-reviewed response to a suspected SIM swap: contact your carrier, protect email and financial accounts, remove unauthorized access, and rebuild safer recovery options.",
+      "heroAlt": "Phone displaying a fingerprint symbol beside a hardware security key and laptop.",
+      "quickAnswer": "If mobile service suddenly stops or you receive an unfamiliar SIM activation alert, contact your carrier immediately through a verified channel and report suspected fraud. From a trusted device, secure your primary email and financial accounts, review recovery methods and sessions, and report unauthorized transactions. Restore the number, then replace SMS-based authentication where possible.",
+      "keyTakeaways": [
+        "A service outage alone does not prove a SIM swap, but an unexpected activation or porting alert warrants immediate carrier contact.",
+        "Treat your primary email and its recovery options as priorities because they can unlock other accounts.",
+        "Ask the carrier to restore control of the number and protect the account against further SIM changes or transfers.",
+        "Remove unfamiliar sessions, recovery details and connected apps; a password change alone may leave other access in place.",
+        "Prefer phishing-resistant passkeys or security keys where supported, and maintain a separate recovery method."
+      ],
+      "methodology": "Security Mood reviewed publicly accessible guidance from the FTC, CISA, FCC and CERT Polska, including sources available by the stated publication date. The response order is an editorial synthesis for individuals, not a tested incident procedure or a guarantee of recovery. Carrier processes, account features and reporting routes vary by provider and country; verify current instructions with the relevant organization.",
+      "sections": [
+        {
+          "id": "recognize-and-triage",
+          "heading": "Recognize the signs and start the response",
+          "answer": "A sudden loss of calls, texts and mobile data, or an unexpected SIM activation or number-transfer alert, can indicate a SIM swap or fraudulent port. An outage, device fault or billing problem can also cause lost service. Contact your carrier promptly through a known official channel rather than assuming either explanation.",
+          "paragraphs": [
+            "In a SIM swap, someone persuades or otherwise causes the carrier to move your number to another SIM or eSIM. A fraudulent port moves the number to an account with another provider. Control of the number can let an attacker receive calls and texted codes intended for you, but it does not by itself prove that every online account or the contents of your phone have been accessed.",
+            "Use another phone, a trusted computer or a carrier shop to reach the provider. Find contact details on a bill, the official app or a website you enter yourself. Do not follow a link in the suspicious alert or disclose a verification code to an unexpected caller. If you have an active emergency, use an available phone to contact local emergency services.",
+            "Write down when service stopped, when alerts arrived and what you observed. Save screenshots and messages without forwarding passwords, verification codes or identity documents unnecessarily. This timeline helps the carrier and affected institutions investigate; it is useful even if the cause turns out to be an ordinary outage."
+          ],
+          "bullets": [
+            "Ask whether a SIM replacement, eSIM activation or number transfer was requested or completed, and when.",
+            "Tell the carrier you suspect fraud and ask it to secure the account immediately while it investigates.",
+            "Use a trusted device and connection for account recovery; if you suspect malware on a device, use a different one.",
+            "If the number is used for work, notify your employer’s IT or security team through its established channel."
+          ],
+          "sourceIds": [
+            "ftc-sim",
+            "fcc-order",
+            "cert-accounts"
+          ]
+        },
+        {
+          "id": "recover-number",
+          "heading": "Regain control of the number and carrier account",
+          "answer": "Ask your carrier’s fraud team to restore your number to a SIM or eSIM you control, cancel or reverse unauthorized changes where possible, and explain how to prevent another transfer. Obtain an incident reference and written confirmation when available. Procedures and identity checks differ between carriers and countries.",
+          "paragraphs": [
+            "Explain that you did not authorize the change. Ask whether the number remains with the same carrier or was ported out, what recovery steps apply, and whether a pending transfer or replacement can be stopped. If the first support representative cannot resolve it, request the fraud team or the provider’s escalation process. Keep a record of each conversation, including the time, case number and next action.",
+            "Once the carrier has restored service, test outgoing and incoming calls and texts with a trusted contact. Confirm with the provider that any unauthorized SIM or eSIM has been deactivated and ask whether other account changes were made. Successful calls alone do not establish that all online accounts are secure or that the carrier investigation is complete.",
+            "Change the carrier account password from a trusted device and add an account PIN or passcode and stronger sign-in protection if offered. Ask specifically about protection for SIM replacement and number transfers: a phone screen lock or the PIN used to unlock a physical SIM is not necessarily the carrier account PIN. Store the new carrier PIN securely and separately from the affected number."
+          ],
+          "bullets": [
+            "Request a fraud case number and documentation describing the incident and relevant times.",
+            "Ask what identity documents are required and provide them only through the carrier’s verified process.",
+            "Confirm how the carrier will contact you while your number is unavailable.",
+            "If you cannot regain control promptly, ask for a specific escalation and expected next update; continue securing accounts in parallel."
+          ],
+          "sourceIds": [
+            "ftc-sim",
+            "fcc-order",
+            "cisa-mobile"
+          ]
+        },
+        {
+          "id": "secure-accounts",
+          "heading": "Protect email, financial accounts and existing sessions",
+          "answer": "From a trusted device, secure your primary email first, then your password manager, banking and payment services, mobile platform account and other accounts that use the number for sign-in or recovery. Change compromised or reused passwords, remove unknown recovery methods and devices, and sign out other sessions where the service permits.",
+          "paragraphs": [
+            "Primary email deserves early attention because password-reset links for other services often arrive there. If you are still signed in, preserve access while you review security settings. Set a new, unique password, check the recovery email and phone number, and remove unfamiliar forwarding rules, filters, delegated access and connected applications. Review recent security activity and report changes you did not make.",
+            "Do not wait for the phone number to be restored before taking actions that can be completed using an existing session, a passkey, an authenticator or a verified alternative recovery method. If you are locked out, start the provider’s official account-recovery process from its website. Record case references and avoid creating duplicate accounts unless the provider instructs you to do so.",
+            "Contact banks and payment providers immediately about unauthorized transactions or account changes using a verified number or app. Ask them to protect the account and explain their dispute process. Review recent transfers, cards, payees and contact details. If the compromised number was used for a work account or a messaging service, notify the relevant administrator or provider and review linked devices.",
+            "A password change may not automatically end every session or remove an attacker’s added recovery method. Use the service’s sign-out and device-management controls, revoke access you do not recognize, and check again after recovery. Warn contacts through another trusted channel if an attacker could impersonate you; ask them to verify unexpected requests for money or codes."
+          ],
+          "bullets": [
+            "Prioritize email and the account that protects your password manager or device backups.",
+            "Review login history, recovery contacts, MFA methods, connected apps and unfamiliar devices.",
+            "Use a different unique password for each affected account; change reused passwords elsewhere too.",
+            "Keep evidence of suspicious transactions and report them promptly to the institution."
+          ],
+          "image": {
+            "src": "/images/blog/editorial/passkeys-hardware-keys-setup.webp",
+            "alt": "A person holds a phone displaying a fingerprint symbol and a hardware security key beside a laptop.",
+            "caption": "After securing existing sessions, review the sign-in and recovery methods on your most important accounts."
+          },
+          "sourceIds": [
+            "ftc-sim",
+            "cert-accounts",
+            "cert-recovery"
+          ]
+        },
+        {
+          "id": "authentication-recovery",
+          "heading": "Replace vulnerable recovery paths and keep a backup",
+          "answer": "Where supported, use a phishing-resistant passkey or FIDO security key for important accounts, and review whether SMS remains available as a fallback. An authenticator app is an alternative when a passkey or security key is unavailable, but its codes can still be phished. Keep a separate, protected recovery option.",
+          "paragraphs": [
+            "Changing the login method does not necessarily remove SMS from account recovery. Inspect both sign-in and recovery settings after enrollment. Remove SMS or voice recovery where the service allows and where you have verified another way back in. Some services require a phone number or retain SMS recovery; document that limitation and protect the carrier account accordingly.",
+            "A hardware security key can be useful for services that support it, but compatibility, required connectors and recovery options vary. Register a second key or another independent method if the service permits, then test access before removing an old method. If you use passkeys synchronized through a provider account, protecting and recovering that provider account is also important.",
+            "Keep recovery codes in a secure place you can reach without the affected number. Follow each service’s instructions for generating and replacing codes, and treat them like credentials. Do not store your only recovery method on the same device or account you may be unable to access."
+          ],
+          "bullets": [
+            "Add and test a new method before removing an old one.",
+            "Protect the email or cloud account that holds synchronized credentials.",
+            "Periodically review recovery details and update them after a change of number or device."
+          ],
+          "table": {
+            "headers": [
+              "Method",
+              "SIM-swap exposure",
+              "Practical limitation"
+            ],
+            "rows": [
+              [
+                "FIDO passkey or security key",
+                "Authentication does not rely on an SMS code.",
+                "Service support and recovery settings vary; protect backups."
+              ],
+              [
+                "Authenticator app code",
+                "The code is not delivered through the phone number.",
+                "A phishing site can still capture the code."
+              ],
+              [
+                "SMS or voice code",
+                "A person controlling the number may receive the code.",
+                "Some services retain it as a required recovery option."
+              ]
+            ]
+          },
+          "image": {
+            "src": "/images/blog/editorial/passkeys-hardware-keys-recovery.webp",
+            "alt": "Two hardware security keys and an envelope in an open drawer beside a phone.",
+            "caption": "A separately stored backup key or recovery information can help when your usual sign-in method is unavailable."
+          },
+          "sourceIds": [
+            "cisa-mobile",
+            "cisa-mfa",
+            "cert-accounts"
+          ],
+          "productId": "hardware-security-key"
+        },
+        {
+          "id": "report-and-monitor",
+          "heading": "Report the incident and monitor for follow-on misuse",
+          "answer": "Report unauthorized account activity to each affected provider and financial institution, and consider a police or national cybercrime report where appropriate. Preserve the carrier case number, timeline and transaction records. Continue reviewing account activity and recovery settings after the number returns, because restoring service does not undo changes made during the incident.",
+          "paragraphs": [
+            "Create a short incident record: the first signs, the carrier’s confirmed changes and times, affected accounts, disputed transactions, case numbers and outstanding actions. Save copies of notices and relevant screenshots securely. Do not place passwords, one-time codes or full payment-card details in a shared incident log.",
+            "Ask each institution how to dispute activity and what evidence it needs. In the United States, the FTC directs people concerned about identity theft to IdentityTheft.gov. In Poland, CERT Polska provides guidance on compromised accounts; contact your bank and consider reporting suspected crime to police. Reporting channels and applicable deadlines depend on your location and circumstances, so obtain local instructions promptly.",
+            "Over the following days and weeks, review financial transactions, carrier changes, email rules, account sessions and recovery details. Follow up on open cases and investigate unexpected security alerts through official channels. If alerts continue or unauthorized access reappears, contact the affected provider again and reassess whether a device, email account or recovery method remains compromised."
+          ],
+          "bullets": [
+            "Keep copies of carrier and financial-institution correspondence and note follow-up dates.",
+            "Review important accounts again after recovery, not only on the day service returns.",
+            "Tell trusted contacts how to verify messages that appear to come from you.",
+            "Close the incident only after outstanding disputes and unexplained access have been addressed."
+          ],
+          "sourceIds": [
+            "ftc-sim",
+            "fcc-order",
+            "cert-recovery"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Does losing mobile service always mean my number was stolen?",
+          "answer": "No. Coverage problems, an outage, a device issue or an account problem can also interrupt service. An unfamiliar SIM activation or transfer alert makes urgent verification especially important. Ask your carrier through an independently verified channel."
+        },
+        {
+          "question": "Should I wait until my number is restored before changing passwords?",
+          "answer": "No. From a trusted device, secure accounts you can still access immediately, especially primary email and financial services. Use existing sessions or alternative verification where available, and continue the carrier recovery process in parallel."
+        },
+        {
+          "question": "Can an attacker read everything stored on my phone after a SIM swap?",
+          "answer": "Control of your number can redirect calls and text messages; it does not automatically give someone access to everything stored on your device. However, intercepted recovery messages may help an attacker access accounts that contain personal data."
+        },
+        {
+          "question": "Is an authenticator app completely phishing-proof?",
+          "answer": "No. Codes from an authenticator app do not depend on SMS delivery, but a convincing phishing site can capture them. A properly implemented FIDO passkey or security key offers phishing-resistant authentication; account recovery still needs careful review."
+        }
+      ],
+      "sources": [
+        {
+          "id": "ftc-sim",
+          "title": "SIM Swap Scams: How to Protect Yourself",
+          "publisher": "Federal Trade Commission",
+          "url": "https://consumer.ftc.gov/consumer-alerts/2019/10/sim-swap-scams-how-protect-yourself",
+          "accessedAt": "2026-12-04"
+        },
+        {
+          "id": "cisa-mobile",
+          "title": "Mobile Communications Best Practice Guidance",
+          "publisher": "Cybersecurity and Infrastructure Security Agency",
+          "url": "https://www.cisa.gov/sites/default/files/2024-12/guidance-mobile-communications-best-practices.pdf",
+          "publishedAt": "2024-12-18",
+          "accessedAt": "2026-12-04"
+        },
+        {
+          "id": "cisa-mfa",
+          "title": "Implementing Phishing-Resistant MFA",
+          "publisher": "Cybersecurity and Infrastructure Security Agency",
+          "url": "https://www.cisa.gov/sites/default/files/2023-01/fact-sheet-implementing-phishing-resistant-mfa-508c.pdf",
+          "accessedAt": "2026-12-04"
+        },
+        {
+          "id": "fcc-order",
+          "title": "SIM Swapping and Port-Out Fraud: Report and Order and Further Notice of Proposed Rulemaking",
+          "publisher": "Federal Communications Commission",
+          "url": "https://docs.fcc.gov/public/attachments/FCC-23-95A1.pdf",
+          "accessedAt": "2026-12-04"
+        },
+        {
+          "id": "cert-accounts",
+          "title": "Bezpieczeństwo kont na social mediach",
+          "publisher": "CERT Polska",
+          "url": "https://wiedza.cert.pl/bezpieczenstwo-osobiste/profilaktyka-sm/",
+          "accessedAt": "2026-12-04"
+        },
+        {
+          "id": "cert-recovery",
+          "title": "Przejęte konto w mediach społecznościowych",
+          "publisher": "CERT Polska",
+          "url": "https://wiedza.cert.pl/sciezki-postepowania/przejete-konto-sm/",
+          "accessedAt": "2026-12-04"
+        }
+      ]
+    },
+    "pl": {
+      "title": "Plan działania po przejęciu karty SIM: odzyskaj numer i zabezpiecz konta",
+      "excerpt": "Praktyczny plan reakcji na podejrzenie SIM swapu: kontakt z operatorem, ochrona poczty i finansów, usunięcie nieuprawnionego dostępu oraz przygotowanie bezpieczniejszych metod odzyskiwania kont.",
+      "heroAlt": "Telefon z symbolem odcisku palca obok sprzętowego klucza bezpieczeństwa i laptopa.",
+      "quickAnswer": "Jeśli telefon nagle traci zasięg albo otrzymujesz obce powiadomienie o aktywacji SIM, niezwłocznie skontaktuj się z operatorem przez sprawdzony kanał i zgłoś podejrzenie oszustwa. Z zaufanego urządzenia zabezpiecz główną pocztę i konta finansowe, sprawdź sesje oraz metody odzyskiwania, a nieautoryzowane transakcje zgłoś instytucjom. Po odzyskaniu numeru ogranicz uwierzytelnianie SMS-em.",
+      "keyTakeaways": [
+        "Sama utrata zasięgu nie dowodzi SIM swapu, ale nieoczekiwany komunikat o aktywacji lub przeniesieniu numeru wymaga pilnego kontaktu z operatorem.",
+        "W pierwszej kolejności chroń główną pocztę i sposoby jej odzyskiwania, ponieważ mogą otwierać dostęp do innych kont.",
+        "Poproś operatora o odzyskanie kontroli nad numerem i ochronę konta przed kolejną wymianą SIM lub przeniesieniem numeru.",
+        "Usuń nieznane sesje, dane odzyskiwania i połączone aplikacje; sama zmiana hasła może nie zamknąć wszystkich dróg dostępu.",
+        "Tam, gdzie to możliwe, wybierz odporny na phishing klucz dostępu lub klucz sprzętowy i zachowaj oddzielną metodę odzyskiwania."
+      ],
+      "methodology": "Redakcja Security Mood przeanalizowała publicznie dostępne materiały FTC, CISA, FCC i CERT Polska, w tym źródła dostępne przed podaną datą publikacji. Kolejność działań jest redakcyjną syntezą dla osób prywatnych, a nie przetestowaną procedurą ani gwarancją odzyskania dostępu. Procedury operatorów, funkcje kont i sposoby zgłaszania różnią się zależnie od dostawcy i kraju; aktualne instrukcje należy potwierdzić u właściwej instytucji.",
+      "sections": [
+        {
+          "id": "recognize-and-triage",
+          "heading": "Rozpoznaj sygnały i rozpocznij działanie",
+          "answer": "Nagła utrata możliwości wykonywania połączeń, wysyłania SMS-ów i korzystania z internetu mobilnego albo nieoczekiwane powiadomienie o aktywacji SIM lub przeniesieniu numeru mogą wskazywać na SIM swap lub oszukańcze przeniesienie numeru. Podobne objawy może wywołać awaria, usterka telefonu lub problem z płatnością. Pilnie sprawdź sytuację u operatora przez znany, oficjalny kanał.",
+          "paragraphs": [
+            "SIM swap polega na tym, że ktoś doprowadza do przeniesienia Twojego numeru na inną kartę SIM lub eSIM. Oszukańcze przeniesienie numeru oznacza z kolei przeniesienie go na konto u innego operatora. Osoba kontrolująca numer może otrzymywać przeznaczone dla Ciebie połączenia i kody SMS, ale samo przejęcie numeru nie dowodzi jeszcze, że uzyskała dostęp do wszystkich kont lub zawartości telefonu.",
+            "Skontaktuj się z operatorem z innego telefonu, zaufanego komputera albo w salonie. Dane kontaktowe znajdź na rachunku, w oficjalnej aplikacji lub na stronie, której adres wpiszesz samodzielnie. Nie otwieraj odsyłaczy z podejrzanego powiadomienia i nie podawaj kodów weryfikacyjnych osobie, która niespodziewanie zadzwoniła. W nagłym zagrożeniu skorzystaj z dostępnego telefonu, aby wezwać lokalne służby ratunkowe.",
+            "Zanotuj godzinę utraty usług, otrzymania powiadomień i zaobserwowane zmiany. Zachowaj zrzuty ekranu oraz wiadomości, ale nie przesyłaj bez potrzeby haseł, kodów ani dokumentów tożsamości. Taka chronologia pomoże operatorowi i innym instytucjom wyjaśnić sprawę, nawet jeśli ostatecznie okaże się, że przyczyną była zwykła awaria."
+          ],
+          "bullets": [
+            "Zapytaj, czy zamówiono lub wykonano wymianę SIM, aktywację eSIM albo przeniesienie numeru, i kiedy to nastąpiło.",
+            "Powiedz operatorowi, że podejrzewasz oszustwo, i poproś o natychmiastowe zabezpieczenie konta na czas wyjaśniania sprawy.",
+            "Do odzyskiwania kont używaj zaufanego urządzenia i połączenia; jeśli podejrzewasz złośliwe oprogramowanie, wybierz inne urządzenie.",
+            "Jeśli numer służy do pracy, zgłoś zdarzenie działowi IT lub bezpieczeństwa zgodnie z procedurą pracodawcy."
+          ],
+          "sourceIds": [
+            "ftc-sim",
+            "fcc-order",
+            "cert-accounts"
+          ]
+        },
+        {
+          "id": "recover-number",
+          "heading": "Odzyskaj numer i zabezpiecz konto u operatora",
+          "answer": "Poproś dział zajmujący się oszustwami u operatora o przywrócenie numeru na kontrolowaną przez Ciebie kartę SIM lub eSIM, anulowanie nieautoryzowanych zmian, jeśli to możliwe, oraz wskazanie ochrony przed kolejnym przeniesieniem. Poproś o numer zgłoszenia i pisemne potwierdzenie. Procedury oraz sposób weryfikacji tożsamości zależą od operatora i kraju.",
+          "paragraphs": [
+            "Wyjaśnij, że nie zlecano zmiany. Zapytaj, czy numer pozostał u dotychczasowego operatora, czy został przeniesiony, jakie kroki są potrzebne do jego odzyskania oraz czy można zatrzymać oczekującą wymianę lub przeniesienie. Jeśli konsultant nie może rozwiązać sprawy, poproś o kontakt z działem zajmującym się oszustwami albo o eskalację. Zapisuj daty rozmów, numery spraw i ustalone kolejne kroki.",
+            "Po przywróceniu usług sprawdź z zaufaną osobą połączenia i SMS-y przychodzące oraz wychodzące. Potwierdź u operatora, że nieautoryzowana karta SIM lub eSIM została dezaktywowana, i zapytaj o inne zmiany na koncie. Samo działanie połączeń nie potwierdza jeszcze bezpieczeństwa kont internetowych ani zakończenia postępowania operatora.",
+            "Z zaufanego urządzenia zmień hasło do konta u operatora. Jeśli dostawca to umożliwia, dodaj kod PIN lub hasło do obsługi konta oraz silniejsze zabezpieczenie logowania. Zapytaj osobno o ochronę wymiany SIM i przeniesienia numeru: blokada ekranu telefonu ani PIN odblokowujący fizyczną kartę SIM nie muszą być tym samym co PIN konta u operatora. Przechowuj nowy kod bezpiecznie i niezależnie od przejętego numeru."
+          ],
+          "bullets": [
+            "Poproś o numer sprawy oraz dokument opisujący zdarzenie i istotne godziny.",
+            "Zapytaj, jakie dokumenty są potrzebne do potwierdzenia tożsamości, i przekazuj je wyłącznie w zweryfikowanym procesie operatora.",
+            "Ustal, w jaki sposób operator skontaktuje się z Tobą, gdy numer jest niedostępny.",
+            "Jeśli odzyskanie numeru się przedłuża, poproś o eskalację i termin kolejnej informacji; równolegle zabezpieczaj konta."
+          ],
+          "sourceIds": [
+            "ftc-sim",
+            "fcc-order",
+            "cisa-mobile"
+          ]
+        },
+        {
+          "id": "secure-accounts",
+          "heading": "Zabezpiecz pocztę, finanse i aktywne sesje",
+          "answer": "Z zaufanego urządzenia zabezpiecz najpierw główną pocztę, a następnie menedżer haseł, bankowość i płatności, konto platformy telefonu oraz inne usługi używające numeru do logowania lub odzyskiwania dostępu. Zmień zagrożone lub powtórzone hasła, usuń nieznane metody odzyskiwania i urządzenia oraz wyloguj inne sesje, jeśli usługa na to pozwala.",
+          "paragraphs": [
+            "Główna skrzynka pocztowa ma szczególne znaczenie, ponieważ często trafiają na nią linki do resetowania haseł innych usług. Jeśli nadal masz aktywną sesję, zachowaj dostęp podczas sprawdzania ustawień. Ustaw nowe, unikalne hasło, zweryfikuj zapasowy adres i numer telefonu oraz usuń nieznane reguły przekazywania wiadomości, filtry, upoważnienia i połączone aplikacje. Sprawdź ostatnią aktywność bezpieczeństwa i zgłoś zmiany, których nie wykonano.",
+            "Nie czekaj na odzyskanie numeru z działaniami, które możesz wykonać przez istniejącą sesję, klucz dostępu, aplikację uwierzytelniającą lub inną potwierdzoną metodę. Jeśli konto jest zablokowane, rozpocznij oficjalną procedurę odzyskiwania na stronie dostawcy. Zapisuj numery spraw i nie zakładaj kont zastępczych, chyba że dostawca wyraźnie tak zaleci.",
+            "Niezwłocznie skontaktuj się z bankiem i dostawcami płatności w sprawie nieautoryzowanych transakcji lub zmian, korzystając ze sprawdzonego numeru albo aplikacji. Poproś o zabezpieczenie rachunku i wyjaśnienie procedury reklamacyjnej. Przejrzyj ostatnie przelewy, karty, odbiorców i dane kontaktowe. Jeżeli numer służy do konta służbowego lub komunikatora, powiadom administratora albo dostawcę i sprawdź powiązane urządzenia.",
+            "Zmiana hasła nie zawsze kończy wszystkie sesje ani nie usuwa dodanej przez napastnika metody odzyskiwania. Użyj funkcji wylogowania i zarządzania urządzeniami, cofnij nieznane uprawnienia i ponownie sprawdź ustawienia po odzyskaniu konta. Jeśli ktoś mógł się pod Ciebie podszywać, ostrzeż kontakty innym zaufanym kanałem i poproś o weryfikowanie próśb o pieniądze lub kody."
+          ],
+          "bullets": [
+            "Nadaj priorytet poczcie oraz kontu chroniącemu menedżer haseł lub kopie urządzeń.",
+            "Sprawdź historię logowania, dane odzyskiwania, metody MFA, połączone aplikacje i nieznane urządzenia.",
+            "Ustaw inne unikalne hasło dla każdego zagrożonego konta; zmień też hasła powtórzone w innych usługach.",
+            "Zachowaj dowody podejrzanych transakcji i niezwłocznie zgłoś je właściwej instytucji."
+          ],
+          "image": {
+            "src": "/images/blog/editorial/passkeys-hardware-keys-setup.webp",
+            "alt": "Osoba trzyma telefon z symbolem odcisku palca i sprzętowy klucz bezpieczeństwa obok laptopa.",
+            "caption": "Po zabezpieczeniu aktywnych sesji sprawdź sposoby logowania i odzyskiwania dostępu do najważniejszych kont."
+          },
+          "sourceIds": [
+            "ftc-sim",
+            "cert-accounts",
+            "cert-recovery"
+          ]
+        },
+        {
+          "id": "authentication-recovery",
+          "heading": "Zmień słabe metody odzyskiwania i przygotuj zapas",
+          "answer": "Tam, gdzie usługa to obsługuje, użyj odpornego na phishing klucza dostępu lub sprzętowego klucza FIDO i sprawdź, czy SMS pozostał metodą zapasową. Aplikacja uwierzytelniająca jest alternatywą, gdy klucz dostępu lub sprzętowy nie jest dostępny, ale jej kody nadal można wyłudzić phishingiem. Zachowaj oddzielną, bezpieczną metodę odzyskiwania.",
+          "paragraphs": [
+            "Zmiana sposobu logowania nie musi automatycznie usunąć SMS-a z procedury odzyskiwania konta. Po dodaniu nowej metody sprawdź zarówno ustawienia logowania, jak i odzyskiwania. Wyłącz odzyskiwanie przez SMS lub połączenie głosowe tam, gdzie jest to możliwe i gdzie potwierdzono działanie innej metody. Niektóre usługi wymagają numeru telefonu albo zachowują SMS jako opcję odzyskiwania; zanotuj to ograniczenie i odpowiednio zabezpiecz konto u operatora.",
+            "Sprzętowy klucz bezpieczeństwa może przydać się w usługach, które go obsługują, jednak zgodność, wymagane złącza i możliwości odzyskiwania są różne. Jeśli usługa pozwala, zarejestruj drugi klucz lub inną niezależną metodę, a przed usunięciem starej sprawdź, czy można z niej skorzystać. Jeśli używasz kluczy dostępu synchronizowanych przez konto dostawcy, ważne jest również zabezpieczenie tego konta i możliwości jego odzyskania.",
+            "Kody odzyskiwania przechowuj w bezpiecznym miejscu dostępnym bez przejętego numeru. Generuj je i wymieniaj zgodnie z instrukcją danej usługi, traktując je jak dane uwierzytelniające. Nie przechowuj jedynej metody odzyskiwania na tym samym urządzeniu lub koncie, do którego możesz stracić dostęp."
+          ],
+          "bullets": [
+            "Dodaj i sprawdź nową metodę przed usunięciem starej.",
+            "Chroń pocztę lub konto w chmurze przechowujące synchronizowane dane uwierzytelniające.",
+            "Okresowo sprawdzaj dane odzyskiwania i aktualizuj je po zmianie numeru lub urządzenia."
+          ],
+          "table": {
+            "headers": [
+              "Metoda",
+              "Narażenie na SIM swap",
+              "Praktyczne ograniczenie"
+            ],
+            "rows": [
+              [
+                "Klucz dostępu lub sprzętowy klucz FIDO",
+                "Uwierzytelnianie nie polega na kodzie SMS.",
+                "Obsługa i ustawienia odzyskiwania zależą od usługi; zabezpiecz metodę zapasową."
+              ],
+              [
+                "Kod z aplikacji uwierzytelniającej",
+                "Kod nie jest dostarczany przez numer telefonu.",
+                "Strona phishingowa nadal może wyłudzić kod."
+              ],
+              [
+                "Kod SMS lub głosowy",
+                "Osoba kontrolująca numer może otrzymać kod.",
+                "Niektóre usługi wymagają tej metody do odzyskiwania konta."
+              ]
+            ]
+          },
+          "image": {
+            "src": "/images/blog/editorial/passkeys-hardware-keys-recovery.webp",
+            "alt": "Dwa sprzętowe klucze bezpieczeństwa i koperta w otwartej szufladzie obok telefonu.",
+            "caption": "Oddzielnie przechowywany klucz zapasowy lub dane odzyskiwania mogą pomóc, gdy zwykła metoda logowania jest niedostępna."
+          },
+          "sourceIds": [
+            "cisa-mobile",
+            "cisa-mfa",
+            "cert-accounts"
+          ],
+          "productId": "hardware-security-key"
+        },
+        {
+          "id": "report-and-monitor",
+          "heading": "Zgłoś incydent i obserwuj dalsze próby nadużyć",
+          "answer": "Nieuprawnione działania zgłoś każdemu dostawcy i każdej instytucji finansowej, których dotyczą, a w razie potrzeby rozważ zawiadomienie policji lub właściwego krajowego zespołu reagowania. Zachowaj numer sprawy u operatora, chronologię i dokumentację transakcji. Po odzyskaniu numeru nadal sprawdzaj aktywność kont i ustawienia odzyskiwania, ponieważ przywrócenie usług nie cofa wcześniejszych zmian.",
+          "paragraphs": [
+            "Przygotuj krótki zapis incydentu: pierwsze objawy, potwierdzone przez operatora zmiany i ich godziny, zagrożone konta, kwestionowane transakcje, numery spraw oraz działania oczekujące na wykonanie. Bezpiecznie przechowuj kopie powiadomień i potrzebne zrzuty ekranu. Nie umieszczaj haseł, kodów jednorazowych ani pełnych danych kart płatniczych we współdzielonym dzienniku.",
+            "Zapytaj każdą instytucję o sposób zakwestionowania operacji i wymagane dowody. W Stanach Zjednoczonych FTC kieruje osoby obawiające się kradzieży tożsamości do IdentityTheft.gov. W Polsce CERT Polska publikuje wskazówki dotyczące przejętych kont; skontaktuj się z bankiem i rozważ zgłoszenie podejrzenia przestępstwa policji. Kanały zgłoszeń i obowiązujące terminy zależą od kraju oraz okoliczności, dlatego szybko uzyskaj właściwe lokalne informacje.",
+            "W kolejnych dniach i tygodniach sprawdzaj transakcje finansowe, zmiany u operatora, reguły poczty, sesje oraz dane odzyskiwania. Monitoruj otwarte sprawy i wyjaśniaj nieoczekiwane alerty bezpieczeństwa przez oficjalne kanały. Jeśli ostrzeżenia nie ustają albo nieuprawniony dostęp powraca, ponownie skontaktuj się z dostawcą i sprawdź, czy urządzenie, poczta lub metoda odzyskiwania nie pozostają zagrożone."
+          ],
+          "bullets": [
+            "Zachowaj korespondencję z operatorem i instytucjami finansowymi oraz zapisz terminy dalszego kontaktu.",
+            "Sprawdź najważniejsze konta ponownie po odzyskaniu dostępu, nie tylko w dniu przywrócenia numeru.",
+            "Powiedz zaufanym osobom, jak mają weryfikować wiadomości, które wyglądają na wysłane przez Ciebie.",
+            "Zamknij sprawę dopiero po wyjaśnieniu otwartych reklamacji i niewyjaśnionych dostępów."
+          ],
+          "sourceIds": [
+            "ftc-sim",
+            "fcc-order",
+            "cert-recovery"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Czy utrata zasięgu zawsze oznacza przejęcie numeru?",
+          "answer": "Nie. Przyczyną może być także brak zasięgu, awaria sieci, usterka urządzenia lub problem z kontem. Nieznane powiadomienie o aktywacji SIM albo przeniesieniu numeru szczególnie uzasadnia pilną weryfikację. Skontaktuj się z operatorem przez niezależnie sprawdzony kanał."
+        },
+        {
+          "question": "Czy ze zmianą haseł trzeba czekać na odzyskanie numeru?",
+          "answer": "Nie. Z zaufanego urządzenia od razu zabezpiecz konta, do których nadal masz dostęp, szczególnie główną pocztę i usługi finansowe. Jeśli to możliwe, użyj aktywnej sesji lub innej metody weryfikacji, a równolegle odzyskuj numer u operatora."
+        },
+        {
+          "question": "Czy po SIM swapie napastnik widzi całą zawartość mojego telefonu?",
+          "answer": "Kontrola nad numerem może umożliwić odbieranie połączeń i SMS-ów, ale nie daje automatycznie dostępu do całej zawartości urządzenia. Przechwycone wiadomości odzyskiwania mogą jednak pomóc w przejęciu kont zawierających dane osobiste."
+        },
+        {
+          "question": "Czy aplikacja uwierzytelniająca całkowicie chroni przed phishingiem?",
+          "answer": "Nie. Jej kody nie są dostarczane SMS-em, ale wiarygodnie wyglądająca fałszywa strona może je wyłudzić. Prawidłowo wdrożony klucz dostępu FIDO lub klucz sprzętowy zapewnia uwierzytelnianie odporne na phishing; nadal trzeba zadbać o odzyskiwanie konta."
+        }
+      ],
+      "sources": [
+        {
+          "id": "ftc-sim",
+          "title": "SIM Swap Scams: How to Protect Yourself",
+          "publisher": "Federal Trade Commission",
+          "url": "https://consumer.ftc.gov/consumer-alerts/2019/10/sim-swap-scams-how-protect-yourself",
+          "accessedAt": "2026-12-04"
+        },
+        {
+          "id": "cisa-mobile",
+          "title": "Mobile Communications Best Practice Guidance",
+          "publisher": "Cybersecurity and Infrastructure Security Agency",
+          "url": "https://www.cisa.gov/sites/default/files/2024-12/guidance-mobile-communications-best-practices.pdf",
+          "publishedAt": "2024-12-18",
+          "accessedAt": "2026-12-04"
+        },
+        {
+          "id": "cisa-mfa",
+          "title": "Implementing Phishing-Resistant MFA",
+          "publisher": "Cybersecurity and Infrastructure Security Agency",
+          "url": "https://www.cisa.gov/sites/default/files/2023-01/fact-sheet-implementing-phishing-resistant-mfa-508c.pdf",
+          "accessedAt": "2026-12-04"
+        },
+        {
+          "id": "fcc-order",
+          "title": "SIM Swapping and Port-Out Fraud: Report and Order and Further Notice of Proposed Rulemaking",
+          "publisher": "Federal Communications Commission",
+          "url": "https://docs.fcc.gov/public/attachments/FCC-23-95A1.pdf",
+          "accessedAt": "2026-12-04"
+        },
+        {
+          "id": "cert-accounts",
+          "title": "Bezpieczeństwo kont na social mediach",
+          "publisher": "CERT Polska",
+          "url": "https://wiedza.cert.pl/bezpieczenstwo-osobiste/profilaktyka-sm/",
+          "accessedAt": "2026-12-04"
+        },
+        {
+          "id": "cert-recovery",
+          "title": "Przejęte konto w mediach społecznościowych",
+          "publisher": "CERT Polska",
+          "url": "https://wiedza.cert.pl/sciezki-postepowania/przejete-konto-sm/",
+          "accessedAt": "2026-12-04"
+        }
+      ]
+    }
+  }
+}
