@@ -1,0 +1,532 @@
+{
+  "version": 1,
+  "topicKey": "generator-carbon-monoxide-safety",
+  "slug": "generator-carbon-monoxide-safety",
+  "status": "published",
+  "categoryId": "emergency-prep",
+  "publishedAt": "2026-11-20",
+  "updatedAt": "2026-11-20",
+  "heroImage": "/images/blog/portable_power_station_guide.png",
+  "author": {
+    "name": "Security Mood Research Desk",
+    "role": {
+      "en": "Security and resilience editorial team",
+      "pl": "Redakcja bezpieczeństwa i odporności"
+    },
+    "credentials": {
+      "en": "Guidance reviewed against public-agency sources; no certification or product testing is claimed.",
+      "pl": "Zalecenia sprawdzone ze źródłami instytucji publicznych; nie deklarujemy certyfikacji ani testów produktów."
+    }
+  },
+  "internalLinks": [
+    {
+      "href": "/blog",
+      "label": {
+        "en": "Explore emergency preparedness articles",
+        "pl": "Przeglądaj artykuły o przygotowaniu na sytuacje awaryjne"
+      }
+    },
+    {
+      "href": "/blog/portable-power-station-outage-guide",
+      "label": {
+        "en": "Portable power stations during an outage",
+        "pl": "Przenośne stacje zasilania podczas awarii prądu"
+      }
+    },
+    {
+      "href": "/favorites",
+      "label": {
+        "en": "Saved preparedness essentials",
+        "pl": "Zapisane wyposażenie awaryjne"
+      }
+    }
+  ],
+  "productIds": [
+    "portable-power-station",
+    "first-aid-kit"
+  ],
+  "locales": {
+    "en": {
+      "title": "Generator Safety During a Power Outage: How to Prevent Carbon Monoxide Poisoning",
+      "excerpt": "Learn where to place a portable generator, how to prepare carbon monoxide alarms, and what to do if an alarm sounds or someone develops symptoms.",
+      "heroAlt": "Portable power station beside a laptop and light, shown in an English-language power-outage guide graphic.",
+      "quickAnswer": "Run a fuel-burning generator outdoors only, more than 20 feet (about 6 metres) from doors, windows and vents, with exhaust directed away from buildings. Use working carbon monoxide alarms with battery backup. If an alarm sounds or poisoning is suspected, get everyone into fresh air immediately and call emergency services.",
+      "keyTakeaways": [
+        "Never run a portable generator in a home, garage, shed, basement, carport or other enclosed or partly enclosed space.",
+        "More than 20 feet is a starting distance, not a guarantee: keep exhaust away from openings and neighbouring buildings.",
+        "Install and test battery-powered or battery-backup carbon monoxide alarms on every level and outside sleeping areas.",
+        "Headache, dizziness, nausea, weakness, chest pain and confusion can indicate poisoning; a sleeping person may not notice symptoms.",
+        "For an alarm or suspected exposure, leave immediately, call emergency services from fresh air and do not return until responders say it is safe."
+      ],
+      "methodology": "Security Mood Research Desk reviewed the CDC, U.S. Consumer Product Safety Commission, Poland’s State Fire Service, Government Centre for Security and Wrocław regional sanitary authority on 2026-12-04. The requested publication and update date is 2026-11-20; sources dated after that date were not used. U.S. distance guidance is identified as such and does not replace local rules or the equipment manual. No products were tested. Visual limitation: the supplied image allowlist contains no landscape, text-free asset; the selected hero is square and all available images contain English text.",
+      "sections": [
+        {
+          "id": "placement",
+          "heading": "Where can you safely run a portable generator?",
+          "answer": "Run a portable fuel-burning generator outdoors only, more than 20 feet (about 6 metres) from doors, windows and vents, and direct exhaust away from your home and other buildings. Never run one in a garage, shed, basement, carport, porch or another enclosed or partly enclosed space, even with doors open.",
+          "paragraphs": [
+            "Carbon monoxide, or CO, is a poisonous gas you cannot see or smell. Generator exhaust can enter a building through openings, and a dangerous concentration can develop quickly. An open garage door, a fan or an open window does not turn an enclosed or partly enclosed location into a safe generator site.",
+            "The CDC advises a distance greater than 20 feet from windows, doors and vents; the CPSC also advises keeping the unit at least 20 feet from the home and pointing exhaust away from buildings. Treat these U.S. recommendations as a minimum starting point, not a measured guarantee. Check the entire route by which exhaust could reach your home or a neighbour’s home, including air intakes and openings that may be opened later.",
+            "Choose the location before an outage. If the available outdoor space cannot meet these conditions, do not operate the generator there. Arrange another source of power or another place to stay. Wind and the layout of buildings can affect where exhaust travels, so distance alone does not remove the need for alarms or attention to changing conditions.",
+            "Follow the manufacturer’s instructions for weather protection without moving the unit into a garage or under an enclosed shelter. Keep the exhaust unobstructed. If a location seems convenient only because a cable reaches it easily, move the power plan—not the generator—until the safety conditions can be met."
+          ],
+          "bullets": [
+            "Before starting: identify doors, windows, vents and nearby buildings; select an outdoor position beyond the recommended distance.",
+            "Point the exhaust away from all buildings and keep people away from the exhaust stream.",
+            "Check the location again if the wind changes or an opening or air intake comes into use."
+          ],
+          "table": {
+            "headers": [
+              "Proposed location",
+              "Decision",
+              "Reason"
+            ],
+            "rows": [
+              [
+                "Garage with its door open",
+                "Do not use",
+                "An opening does not prevent dangerous CO buildup or entry into the home."
+              ],
+              [
+                "Outdoors close to a window or vent",
+                "Do not use",
+                "Exhaust can enter an occupied building."
+              ],
+              [
+                "Outdoors, more than 20 feet from openings, exhaust away",
+                "Starting point only",
+                "Also assess nearby buildings, airflow, alarms and the manufacturer’s instructions."
+              ]
+            ]
+          },
+          "sourceIds": [
+            "cdc-basics",
+            "cpsc-generator"
+          ]
+        },
+        {
+          "id": "alarms",
+          "heading": "How should carbon monoxide alarms be prepared?",
+          "answer": "Install working carbon monoxide alarms on every level of the home and outside sleeping areas. Choose battery-operated alarms or models with battery backup, install them according to their instructions, and test them monthly. An alarm adds protection but does not make an unsafe generator location acceptable.",
+          "paragraphs": [
+            "An outage is precisely when an alarm that depends solely on mains electricity may lose power. Before an outage, check the batteries or backup supply, learn what the CO alarm signal sounds like, and make sure everyone can hear it from sleeping areas. Follow the specific manufacturer’s placement, testing and replacement instructions.",
+            "CPSC recommends interconnected alarms where practicable: when one sounds, all sound. Keep alarms unobstructed by furniture or curtains. Record replacement dates and respond to fault or end-of-life signals as the manufacturer directs. A test button checks the alarm’s test function; it is not permission to expose the device or household to exhaust.",
+            "A smoke alarm is not automatically a CO alarm. Check the label and instructions for the functions your device actually provides. A generator’s automatic CO shutoff, where fitted, is an additional safeguard; it does not replace outdoor placement, distance or home alarms.",
+            "Plan who will help children, older relatives or anyone needing assistance leave. Agree on a meeting point in fresh air and keep a phone accessible. If you cannot make the alarms work, correct that before operating the generator; do not rely on the absence of an alarm as proof that the air is safe."
+          ],
+          "bullets": [
+            "Put alarms on each level and outside sleeping areas, following the product instructions.",
+            "Test monthly and maintain batteries or backup power; replace each unit when required.",
+            "Rehearse leaving immediately when the CO alarm sounds."
+          ],
+          "image": {
+            "src": "/images/blog/survival_kit_checklist.svg",
+            "alt": "Emergency preparedness illustration with an English-language prompt.",
+            "caption": "Add working CO alarms, spare power and an evacuation plan to your outage preparations."
+          },
+          "sourceIds": [
+            "cpsc-generator",
+            "cpsc-facts",
+            "psp-co"
+          ]
+        },
+        {
+          "id": "symptoms",
+          "heading": "What are the symptoms of carbon monoxide poisoning?",
+          "answer": "Common symptoms include headache, dizziness, weakness, nausea or vomiting, chest pain and confusion. Symptoms are nonspecific and can resemble flu; severe exposure can cause loss of consciousness or death. Suspect CO when symptoms occur around a running generator, particularly if several people feel ill.",
+          "paragraphs": [
+            "Do not wait for every symptom to appear or for someone to collapse. A person who is asleep may not notice warning signs. Children, pregnant people, older adults and people with heart or breathing conditions may need particular attention, but anyone exposed can be harmed.",
+            "If a generator is operating nearby and a person develops unexplained symptoms, move everyone to fresh air immediately and call emergency services. Tell the dispatcher that CO exposure is possible, where the generator is located, who may have been exposed and whether anyone is unconscious or having trouble breathing.",
+            "Feeling better outdoors does not prove that the exposure was harmless. Seek urgent medical assessment as directed by the dispatcher or clinician, even when symptoms appear to improve. Medical teams can decide what testing and treatment are needed; a household alarm reading cannot determine an individual’s exposure or rule out poisoning.",
+            "If more than one household member feels unwell at roughly the same time, mention that pattern to responders. Also tell them about other possible fuel-burning sources in the building. A generator is not the only possible source, and identifying the cause is a job for qualified responders."
+          ],
+          "sourceIds": [
+            "cdc-basics",
+            "cdc-clinical",
+            "rcb-co"
+          ]
+        },
+        {
+          "id": "response",
+          "heading": "What should you do when a CO alarm sounds?",
+          "answer": "Leave immediately for fresh air, taking others with you if you can do so without putting yourself in danger. Call 112 in Poland, 911 in the United States, or the local emergency number. Do not search for the source or re-enter until emergency responders say it is safe.",
+          "paragraphs": [
+            "Once outside, account for everyone and tell the dispatcher if someone is missing or may be trapped inside. Do not go back to retrieve possessions, silence an alarm, open windows or switch off the generator. These actions can delay escape or put you in the contaminated area. If the generator can be stopped without entering danger, follow the dispatcher’s instructions.",
+            "Tell responders about the alarm, symptoms, generator placement and any other fuel-burning appliances. If someone is unconscious, do not enter a hazardous space to attempt a rescue. Follow the dispatcher’s directions; trained responders have equipment to assess the scene and reach people safely.",
+            "In fresh air, if a person is unconscious and not breathing normally, call emergency services and start CPR as directed by the dispatcher. If the person is unconscious but breathing normally, follow the dispatcher’s instructions about the recovery position and monitoring breathing. Continue until professional help takes over.",
+            "Do not assume an alarm is false because it stops sounding or because nobody smells exhaust. After responders permit re-entry, have the source investigated and any faulty equipment serviced by qualified personnel before reuse. If the alarm sounds again, leave and call for help again."
+          ],
+          "bullets": [
+            "Leave immediately and meet in fresh air.",
+            "Call the local emergency number; report suspected CO and anyone missing or unwell.",
+            "Stay out until responders authorize return, and arrange professional investigation before restarting equipment."
+          ],
+          "image": {
+            "src": "/images/blog/bug_out_bag.svg",
+            "alt": "Emergency bag illustration with an English-language prompt.",
+            "caption": "A planned meeting point and accessible essentials can help a household leave promptly."
+          },
+          "sourceIds": [
+            "cpsc-facts",
+            "psp-co",
+            "wsse-co"
+          ],
+          "productId": "first-aid-kit"
+        },
+        {
+          "id": "outage-plan",
+          "heading": "How can you prepare a safer outage power plan?",
+          "answer": "Before an outage, decide which devices are essential, identify a compliant outdoor generator location and test CO alarms. If no suitable location exists, use a practical alternative, such as a charged battery power station for compatible loads, or arrange to stay somewhere with power.",
+          "paragraphs": [
+            "List essential devices and check their power requirements against the equipment manufacturer’s instructions. A battery power station does not burn fuel while supplying stored electricity, so it avoids generator exhaust at the point of use; its capacity and output are limited by the particular model. Charge and use it as instructed, and do not assume it will run medical equipment without checking compatibility and runtime.",
+            "For a fuel-burning generator, read the manual before an emergency and plan safe cable routing. Never feed power into a wall socket or improvise a connection to household wiring. Have a qualified electrician advise on and install an appropriate transfer arrangement where a building connection is needed, in accordance with local requirements.",
+            "Keep fuel in an approved container and follow local storage rules and the manufacturer’s instructions. Turn the generator off and allow it to cool before refuelling. Keep the unit dry as directed by its manufacturer while preserving the outdoor location and airflow.",
+            "If someone depends on electrically powered medical equipment, discuss a backup plan with their care provider and electricity supplier before an outage. Include a way to travel or relocate if power cannot be restored safely. Check on neighbours when it is safe to do so and share the rule about keeping generators outdoors."
+          ],
+          "bullets": [
+            "Write down essential loads, charging needs and a fallback location.",
+            "Test alarms and review the generator manual before the outage.",
+            "Stop and cool the generator before refuelling; arrange professional help for building wiring."
+          ],
+          "sourceIds": [
+            "cpsc-generator",
+            "cpsc-cold",
+            "osha-grounding"
+          ],
+          "productId": "portable-power-station"
+        }
+      ],
+      "faq": [
+        {
+          "question": "Can I run a generator in a garage if the door is fully open?",
+          "answer": "No. A garage remains an unsafe location even with the door open. Run the generator outdoors, more than 20 feet from openings, with exhaust directed away from buildings."
+        },
+        {
+          "question": "Is a generator safe exactly 20 feet from a window?",
+          "answer": "CDC recommends more than 20 feet from windows, doors and vents. Even beyond that distance, exhaust must be directed away from buildings, and placement, nearby openings and changing airflow still matter."
+        },
+        {
+          "question": "Can I smell carbon monoxide from generator exhaust?",
+          "answer": "Carbon monoxide itself has no smell or colour. You cannot use your senses to establish that the air is safe, even if you notice no exhaust odour."
+        },
+        {
+          "question": "Should I open the windows before leaving after an alarm?",
+          "answer": "Leave immediately. Do not delay your escape to ventilate or investigate. Call emergency services from fresh air and follow the dispatcher’s instructions."
+        },
+        {
+          "question": "Does an automatic CO shutoff replace a home alarm?",
+          "answer": "No. An automatic shutoff is an additional safeguard on some generators. Use proper outdoor placement and working CO alarms on every level and outside sleeping areas."
+        }
+      ],
+      "sources": [
+        {
+          "id": "cdc-basics",
+          "title": "Carbon Monoxide Poisoning Basics",
+          "publisher": "U.S. Centers for Disease Control and Prevention",
+          "url": "https://www.cdc.gov/carbon-monoxide/about/index.html",
+          "publishedAt": "2026-10-26",
+          "accessedAt": "2026-12-04"
+        },
+        {
+          "id": "cdc-clinical",
+          "title": "Clinical Guidance for Carbon Monoxide Poisoning Following Disasters and Severe Weather",
+          "publisher": "U.S. Centers for Disease Control and Prevention",
+          "url": "https://www.cdc.gov/carbon-monoxide/hcp/clinical-guidance/",
+          "publishedAt": "2026-08-21",
+          "accessedAt": "2026-12-04"
+        },
+        {
+          "id": "cpsc-generator",
+          "title": "What to Know About Generators and Carbon Monoxide",
+          "publisher": "U.S. Consumer Product Safety Commission",
+          "url": "https://www.cpsc.gov/s3fs-public/468-WhattoKnowGenerators_2022.pdf",
+          "accessedAt": "2026-12-04"
+        },
+        {
+          "id": "cpsc-facts",
+          "title": "Carbon Monoxide Fact Sheet",
+          "publisher": "U.S. Consumer Product Safety Commission",
+          "url": "https://www.cpsc.gov/safety-education/safety-guides/carbon-monoxide/carbon-monoxide-fact-sheet",
+          "accessedAt": "2026-12-04"
+        },
+        {
+          "id": "psp-co",
+          "title": "Czujka na straży Twojego bezpieczeństwa!",
+          "publisher": "Komenda Główna Państwowej Straży Pożarnej",
+          "url": "https://www.gov.pl/web/kgpsp/czujka-na-strazy-twojego-bezpieczenstwa",
+          "accessedAt": "2026-12-04"
+        },
+        {
+          "id": "rcb-co",
+          "title": "Nie dla czadu",
+          "publisher": "Rządowe Centrum Bezpieczeństwa",
+          "url": "https://www.gov.pl/web/rcb/nie-dla-czadu2",
+          "accessedAt": "2026-12-04"
+        },
+        {
+          "id": "wsse-co",
+          "title": "Czad - cichy zabójca",
+          "publisher": "Wojewódzka Stacja Sanitarno-Epidemiologiczna we Wrocławiu",
+          "url": "https://www.gov.pl/web/wsse-wroclaw/czad---cichy-zabojca",
+          "publishedAt": "2026-10-23",
+          "accessedAt": "2026-12-04"
+        },
+        {
+          "id": "cpsc-cold",
+          "title": "There’s a Chill in the Air – Stay Warm Safely",
+          "publisher": "U.S. Consumer Product Safety Commission",
+          "url": "https://www.cpsc.gov/Newsroom/News-Releases/2025/Theres-a-Chill-in-the-Air-Stay-Warm-Safely-Be-Cautious-When-Using-Generators-Furnaces-and-Space-Heaters",
+          "accessedAt": "2026-12-04"
+        },
+        {
+          "id": "osha-grounding",
+          "title": "Grounding Requirements for Portable Generators",
+          "publisher": "U.S. Occupational Safety and Health Administration",
+          "url": "https://www.osha.gov/sites/default/files/publications/GROUNDING_PORT_GENERATOR.pdf",
+          "accessedAt": "2026-12-04"
+        }
+      ]
+    },
+    "pl": {
+      "title": "Bezpieczne używanie generatora podczas awarii prądu: jak uniknąć zatrucia tlenkiem węgla",
+      "excerpt": "Sprawdź, gdzie ustawić agregat, jak przygotować czujki czadu i co zrobić, gdy włączy się alarm lub pojawią się objawy zatrucia.",
+      "heroAlt": "Przenośna stacja zasilania obok laptopa i lampki na grafice z angielskim tekstem o awarii prądu.",
+      "quickAnswer": "Agregat spalinowy uruchamiaj wyłącznie na zewnątrz, ponad 6 metrów od drzwi, okien i kratek wentylacyjnych, kierując spaliny od budynków. W domu używaj sprawnych czujek czadu z zasilaniem bateryjnym lub awaryjnym. Gdy zabrzmi alarm albo podejrzewasz zatrucie, natychmiast wyjdź z innymi na świeże powietrze i wezwij pomoc.",
+      "keyTakeaways": [
+        "Nigdy nie uruchamiaj agregatu w domu, garażu, szopie, piwnicy, wiacie ani innym zamkniętym lub częściowo zamkniętym miejscu.",
+        "Ponad 6 metrów to punkt wyjścia, a nie gwarancja bezpieczeństwa: kieruj spaliny od otworów i sąsiednich budynków.",
+        "Zainstaluj sprawne czujki czadu na każdej kondygnacji i w pobliżu sypialni; zadbaj o zasilanie podczas zaniku prądu.",
+        "Ból i zawroty głowy, nudności, osłabienie, ból w klatce piersiowej oraz splątanie mogą wskazywać na zatrucie.",
+        "Po alarmie lub przy podejrzeniu zatrucia wyjdź na świeże powietrze, zadzwoń pod numer 112 i nie wracaj bez zgody służb."
+      ],
+      "methodology": "Redakcja Security Mood Research Desk sprawdziła 4 grudnia 2026 r. materiały CDC, amerykańskiej CPSC, Państwowej Straży Pożarnej, Rządowego Centrum Bezpieczeństwa i wrocławskiej stacji sanitarno-epidemiologicznej. Zachowano wskazane daty publikacji i aktualizacji: 20 listopada 2026 r.; nie wykorzystano źródeł opublikowanych po tej dacie. Zalecana odległość pochodzi z wytycznych amerykańskich i nie zastępuje lokalnych przepisów ani instrukcji urządzenia. Nie przeprowadzono testów produktów. Ograniczenie graficzne: w dozwolonej puli nie ma poziomego obrazu bez napisów; wybrana grafika główna jest kwadratowa, a wszystkie dostępne ilustracje zawierają tekst po angielsku.",
+      "sections": [
+        {
+          "id": "placement",
+          "heading": "Gdzie bezpiecznie ustawić agregat prądotwórczy?",
+          "answer": "Przenośny agregat spalinowy uruchamiaj tylko na zewnątrz, ponad 20 stóp, czyli około 6 metrów, od drzwi, okien i kratek wentylacyjnych. Skieruj spaliny od swojego i sąsiednich budynków. Nigdy nie używaj go w garażu, szopie, piwnicy, wiacie ani na werandzie, nawet przy otwartych drzwiach.",
+          "paragraphs": [
+            "Tlenek węgla, nazywany czadem, jest trującym gazem, którego nie widać i nie czuć. Spaliny agregatu mogą przedostać się do budynku przez otwory, a niebezpieczne stężenie może powstać szybko. Otwarcie bramy garażowej lub okna ani użycie wentylatora nie zmienia zamkniętej albo częściowo zamkniętej przestrzeni w bezpieczne miejsce pracy silnika.",
+            "Amerykańskie CDC zaleca odległość większą niż 20 stóp od okien, drzwi i otworów wentylacyjnych. CPSC zaleca również co najmniej 20 stóp od domu i kierowanie spalin od budynków. Traktuj te wytyczne jako minimalny punkt wyjścia, a nie gwarancję. Sprawdź również sąsiednie budynki, czerpnie powietrza i otwory, które ktoś może później otworzyć.",
+            "Wybierz miejsce jeszcze przed awarią. Jeśli nie masz dostępnej przestrzeni spełniającej te warunki, nie uruchamiaj tam agregatu. Przygotuj inne źródło energii albo miejsce, w którym można przeczekać przerwę. Wiatr i układ zabudowy wpływają na przemieszczanie się spalin, dlatego sama odległość nie zastępuje sprawnych czujek ani obserwacji warunków.",
+            "Ochronę przed deszczem dobierz zgodnie z instrukcją producenta, nie przenosząc agregatu do garażu ani pod zabudowane zadaszenie. Nie zasłaniaj wylotu spalin. Jeżeli jedyną zaletą miejsca jest wygodny dostęp do przewodu, zmień plan zasilania tak, aby spełnić warunki bezpiecznego ustawienia urządzenia."
+          ],
+          "bullets": [
+            "Przed uruchomieniem sprawdź położenie drzwi, okien, wentylacji i pobliskich budynków.",
+            "Skieruj wylot spalin od wszystkich budynków i nie przebywaj w strumieniu spalin.",
+            "Ponownie oceń miejsce, gdy zmieni się wiatr albo ktoś otworzy okno lub uruchomi czerpnię."
+          ],
+          "table": {
+            "headers": [
+              "Proponowane miejsce",
+              "Decyzja",
+              "Powód"
+            ],
+            "rows": [
+              [
+                "Garaż z otwartą bramą",
+                "Nie używaj",
+                "Otwarcie bramy nie zapobiega gromadzeniu się czadu ani jego przedostawaniu się do domu."
+              ],
+              [
+                "Na zewnątrz blisko okna lub wentylacji",
+                "Nie używaj",
+                "Spaliny mogą dostać się do budynku."
+              ],
+              [
+                "Na zewnątrz, ponad 6 metrów od otworów, spaliny skierowane od budynków",
+                "Tylko punkt wyjścia",
+                "Sprawdź także sąsiednią zabudowę, przepływ powietrza, czujki i instrukcję."
+              ]
+            ]
+          },
+          "sourceIds": [
+            "cdc-basics",
+            "cpsc-generator"
+          ]
+        },
+        {
+          "id": "alarms",
+          "heading": "Jak przygotować czujki tlenku węgla?",
+          "answer": "Zainstaluj sprawne czujki czadu na każdej kondygnacji i w pobliżu sypialni. Wybierz urządzenia bateryjne albo z zasilaniem awaryjnym, zamontuj je zgodnie z instrukcją i testuj co miesiąc. Czujka zwiększa ochronę, ale nie pozwala bezpiecznie używać agregatu w niewłaściwym miejscu.",
+          "paragraphs": [
+            "Podczas awarii prądu czujka zależna wyłącznie od sieci może przestać działać. Z wyprzedzeniem sprawdź baterie lub zasilanie awaryjne, poznaj dźwięk alarmu czadu i upewnij się, że domownicy usłyszą go w sypialniach. Stosuj wskazówki producenta dotyczące montażu, testowania i wymiany konkretnego urządzenia.",
+            "CPSC zaleca, jeśli to możliwe, czujki połączone ze sobą, tak aby uruchomienie jednej włączyło pozostałe. Nie zasłaniaj ich meblami ani zasłonami. Zapisz termin wymiany i reaguj na sygnały usterki lub końca żywotności zgodnie z instrukcją. Przycisk testowy służy do sprawdzania funkcji testowej urządzenia, a nie do sprawdzania bezpieczeństwa przez wystawianie domowników na spaliny.",
+            "Czujka dymu nie musi wykrywać czadu. Sprawdź na etykiecie i w instrukcji, jakie funkcje rzeczywiście ma urządzenie. Automatyczne wyłączenie agregatu po wykryciu CO, jeśli występuje w danym modelu, stanowi dodatkowe zabezpieczenie. Nie zastępuje ustawienia na zewnątrz, odpowiedniej odległości ani domowych czujek.",
+            "Ustal, kto pomoże wyjść dzieciom, starszym osobom i osobom potrzebującym wsparcia. Wyznacz miejsce zbiórki na świeżym powietrzu i trzymaj telefon w dostępnym miejscu. Jeżeli czujki nie działają, napraw ten problem przed uruchomieniem agregatu. Brak alarmu nie jest dowodem, że powietrze jest bezpieczne."
+          ],
+          "bullets": [
+            "Umieść czujki na każdej kondygnacji i w pobliżu sypialni, zgodnie z instrukcją.",
+            "Testuj je co miesiąc, dbaj o zasilanie i wymieniaj urządzenia w wymaganym terminie.",
+            "Przećwicz natychmiastowe wyjście po usłyszeniu alarmu czadu."
+          ],
+          "image": {
+            "src": "/images/blog/survival_kit_checklist.svg",
+            "alt": "Ilustracja dotycząca przygotowania awaryjnego z angielskim napisem.",
+            "caption": "Do przygotowań na awarię dodaj sprawne czujki czadu, zasilanie zapasowe i plan ewakuacji."
+          },
+          "sourceIds": [
+            "cpsc-generator",
+            "cpsc-facts",
+            "psp-co"
+          ]
+        },
+        {
+          "id": "symptoms",
+          "heading": "Jak rozpoznać objawy zatrucia tlenkiem węgla?",
+          "answer": "Typowe objawy to ból i zawroty głowy, osłabienie, nudności lub wymioty, ból w klatce piersiowej oraz splątanie. Są nieswoiste i mogą przypominać grypę. Ciężkie zatrucie może prowadzić do utraty przytomności i śmierci; podejrzewaj czad zwłaszcza wtedy, gdy kilka osób źle się czuje w pobliżu pracującego agregatu.",
+          "paragraphs": [
+            "Nie czekaj na wystąpienie wszystkich objawów ani na utratę przytomności. Osoba śpiąca może nie zauważyć sygnałów ostrzegawczych. Szczególnej uwagi mogą potrzebować dzieci, osoby w ciąży, osoby starsze oraz osoby z chorobami serca lub układu oddechowego, ale zatrucie zagraża każdemu.",
+            "Jeśli w pobliżu pracuje agregat i u kogoś pojawią się niewyjaśnione objawy, natychmiast wyjdźcie na świeże powietrze i wezwijcie pomoc. Powiedz dyspozytorowi, że możliwe jest narażenie na czad, gdzie stoi agregat, kto mógł mieć kontakt ze spalinami i czy ktoś jest nieprzytomny albo ma trudności z oddychaniem.",
+            "Poprawa samopoczucia po wyjściu nie dowodzi, że narażenie było niegroźne. Uzyskaj pilną ocenę medyczną zgodnie z zaleceniami dyspozytora lub lekarza, nawet jeśli objawy ustępują. To personel medyczny decyduje o badaniach i leczeniu; wskazanie domowej czujki nie określa indywidualnej dawki i nie wyklucza zatrucia.",
+            "Jeżeli kilka osób poczuło się źle w podobnym czasie, przekaż tę informację ratownikom. Powiedz również o innych urządzeniach spalających paliwo w budynku. Agregat nie jest jedynym możliwym źródłem czadu, a ustalenie przyczyny należy do odpowiednio przygotowanych służb."
+          ],
+          "sourceIds": [
+            "cdc-basics",
+            "cdc-clinical",
+            "rcb-co"
+          ]
+        },
+        {
+          "id": "response",
+          "heading": "Co zrobić, gdy uruchomi się czujka czadu?",
+          "answer": "Natychmiast wyjdź na świeże powietrze i zabierz innych, jeśli możesz zrobić to bez narażania siebie. W Polsce zadzwoń pod numer 112; za granicą użyj lokalnego numeru alarmowego. Nie szukaj źródła zagrożenia i nie wracaj do budynku, dopóki służby nie potwierdzą, że jest to bezpieczne.",
+          "paragraphs": [
+            "Po wyjściu sprawdź, czy wszyscy są obecni, i powiedz dyspozytorowi o osobach, które mogły zostać w środku. Nie wracaj po rzeczy, aby wyciszyć alarm, otworzyć okna ani wyłączyć agregat. Takie działania mogą opóźnić ewakuację lub narazić Cię na skażone powietrze. Jeśli urządzenie można zatrzymać bez wejścia w strefę zagrożenia, postępuj według wskazówek dyspozytora.",
+            "Przekaż ratownikom informacje o alarmie, objawach, położeniu agregatu i innych urządzeniach spalających paliwo. Jeżeli ktoś jest nieprzytomny, nie wchodź do niebezpiecznej przestrzeni, aby samodzielnie prowadzić akcję ratunkową. Stosuj się do wskazówek dyspozytora; służby mają wyposażenie do oceny sytuacji i dotarcia do poszkodowanych.",
+            "Na świeżym powietrzu, gdy poszkodowany jest nieprzytomny i nie oddycha prawidłowo, wezwij pomoc i rozpocznij resuscytację zgodnie z instrukcjami dyspozytora. Jeśli jest nieprzytomny, ale oddycha prawidłowo, postępuj według wskazówek dotyczących pozycji bezpiecznej i kontroli oddechu. Kontynuuj pomoc do przejęcia jej przez ratowników.",
+            "Nie uznawaj alarmu za fałszywy dlatego, że ucichł lub nikt nie czuje spalin. Po zgodzie służb na powrót zleć wykwalifikowanej osobie znalezienie przyczyny i naprawę wadliwego urządzenia przed ponownym użyciem. Jeśli alarm włączy się ponownie, znów wyjdź i wezwij pomoc."
+          ],
+          "bullets": [
+            "Wyjdź natychmiast i spotkaj się z domownikami na świeżym powietrzu.",
+            "Zadzwoń pod numer 112; poinformuj o podejrzeniu zatrucia oraz osobach zaginionych lub chorych.",
+            "Nie wracaj bez zgody służb; przed ponownym uruchomieniem zleć sprawdzenie źródła zagrożenia."
+          ],
+          "image": {
+            "src": "/images/blog/bug_out_bag.svg",
+            "alt": "Ilustracja torby awaryjnej z angielskim napisem.",
+            "caption": "Ustalone miejsce zbiórki i dostępne najpotrzebniejsze rzeczy ułatwiają szybkie opuszczenie domu."
+          },
+          "sourceIds": [
+            "cpsc-facts",
+            "psp-co",
+            "wsse-co"
+          ],
+          "productId": "first-aid-kit"
+        },
+        {
+          "id": "outage-plan",
+          "heading": "Jak przygotować bezpieczniejszy plan zasilania awaryjnego?",
+          "answer": "Przed awarią ustal, które urządzenia są niezbędne, wybierz odpowiednie miejsce dla agregatu na zewnątrz i przetestuj czujki czadu. Jeśli nie masz odpowiedniego miejsca, wybierz możliwą alternatywę: naładowaną stację zasilania dla zgodnych odbiorników albo pobyt w miejscu z dostępem do prądu.",
+          "paragraphs": [
+            "Spisz najważniejsze urządzenia i porównaj ich zapotrzebowanie na moc z instrukcją źródła zasilania. Akumulatorowa stacja zasilania nie spala paliwa podczas oddawania zgromadzonej energii, więc w miejscu użycia nie emituje spalin agregatu. Jej pojemność i moc zależą jednak od modelu. Ładuj ją i używaj zgodnie z instrukcją, a przed podłączeniem sprzętu medycznego sprawdź zgodność oraz przewidywany czas pracy.",
+            "Przed awarią przeczytaj instrukcję agregatu spalinowego i zaplanuj bezpieczne poprowadzenie przewodów. Nigdy nie podawaj zasilania do gniazdka ściennego ani nie wykonuj prowizorycznego połączenia z instalacją domu. Jeżeli potrzebne jest zasilanie instalacji budynku, skorzystaj z pomocy wykwalifikowanego elektryka, który dobierze i zamontuje odpowiedni układ przełączania zgodnie z lokalnymi wymaganiami.",
+            "Przechowuj paliwo w przeznaczonym do tego pojemniku, stosując lokalne zasady i instrukcję producenta. Przed tankowaniem wyłącz agregat i poczekaj, aż ostygnie. Chroń urządzenie przed wilgocią zgodnie z instrukcją, zachowując jednocześnie ustawienie na zewnątrz i wymagany przepływ powietrza.",
+            "Jeśli ktoś korzysta z elektrycznego sprzętu medycznego, omów plan awaryjny z personelem prowadzącym i dostawcą energii jeszcze przed awarią. Uwzględnij transport lub zmianę miejsca pobytu, gdy bezpieczne zasilanie nie będzie możliwe. Gdy sytuacja na to pozwala, sprawdź, czy sąsiedzi nie potrzebują pomocy, i przypomnij im o pracy agregatu wyłącznie na zewnątrz."
+          ],
+          "bullets": [
+            "Zapisz listę niezbędnych odbiorników, potrzeby ładowania i miejsce zastępczego pobytu.",
+            "Przed awarią sprawdź czujki i zapoznaj się z instrukcją agregatu.",
+            "Przed tankowaniem wyłącz agregat i poczekaj, aż ostygnie; podłączenie do instalacji powierz fachowcowi."
+          ],
+          "sourceIds": [
+            "cpsc-generator",
+            "cpsc-cold",
+            "osha-grounding"
+          ],
+          "productId": "portable-power-station"
+        }
+      ],
+      "faq": [
+        {
+          "question": "Czy można uruchomić agregat w garażu z całkowicie otwartą bramą?",
+          "answer": "Nie. Garaż pozostaje niebezpiecznym miejscem nawet przy otwartej bramie. Agregat uruchamiaj na zewnątrz, ponad 6 metrów od otworów, kierując spaliny od budynków."
+        },
+        {
+          "question": "Czy agregat ustawiony dokładnie 6 metrów od okna jest bezpieczny?",
+          "answer": "CDC zaleca więcej niż 20 stóp, czyli około 6 metrów, od okien, drzwi i wentylacji. Także przy większej odległości znaczenie mają kierunek spalin, pobliska zabudowa, otwory i zmieniający się przepływ powietrza."
+        },
+        {
+          "question": "Czy tlenek węgla ze spalin można wyczuć?",
+          "answer": "Sam tlenek węgla jest bezwonny i bezbarwny. Nie da się ocenić bezpieczeństwa powietrza zmysłami, nawet gdy nie czuć zapachu spalin."
+        },
+        {
+          "question": "Czy po alarmie trzeba najpierw otworzyć okna?",
+          "answer": "Najpierw natychmiast wyjdź. Nie opóźniaj ewakuacji, aby wietrzyć lub szukać przyczyny. Zadzwoń po pomoc ze świeżego powietrza i stosuj się do wskazówek dyspozytora."
+        },
+        {
+          "question": "Czy automatyczne wyłączenie agregatu zastępuje domową czujkę?",
+          "answer": "Nie. Automatyczne wyłączenie dostępne w niektórych agregatach jest dodatkowym zabezpieczeniem. Nadal potrzebne są właściwe ustawienie na zewnątrz i sprawne czujki na kondygnacjach oraz w pobliżu sypialni."
+        }
+      ],
+      "sources": [
+        {
+          "id": "cdc-basics",
+          "title": "Carbon Monoxide Poisoning Basics",
+          "publisher": "U.S. Centers for Disease Control and Prevention",
+          "url": "https://www.cdc.gov/carbon-monoxide/about/index.html",
+          "publishedAt": "2026-10-26",
+          "accessedAt": "2026-12-04"
+        },
+        {
+          "id": "cdc-clinical",
+          "title": "Clinical Guidance for Carbon Monoxide Poisoning Following Disasters and Severe Weather",
+          "publisher": "U.S. Centers for Disease Control and Prevention",
+          "url": "https://www.cdc.gov/carbon-monoxide/hcp/clinical-guidance/",
+          "publishedAt": "2026-08-21",
+          "accessedAt": "2026-12-04"
+        },
+        {
+          "id": "cpsc-generator",
+          "title": "What to Know About Generators and Carbon Monoxide",
+          "publisher": "U.S. Consumer Product Safety Commission",
+          "url": "https://www.cpsc.gov/s3fs-public/468-WhattoKnowGenerators_2022.pdf",
+          "accessedAt": "2026-12-04"
+        },
+        {
+          "id": "cpsc-facts",
+          "title": "Carbon Monoxide Fact Sheet",
+          "publisher": "U.S. Consumer Product Safety Commission",
+          "url": "https://www.cpsc.gov/safety-education/safety-guides/carbon-monoxide/carbon-monoxide-fact-sheet",
+          "accessedAt": "2026-12-04"
+        },
+        {
+          "id": "psp-co",
+          "title": "Czujka na straży Twojego bezpieczeństwa!",
+          "publisher": "Komenda Główna Państwowej Straży Pożarnej",
+          "url": "https://www.gov.pl/web/kgpsp/czujka-na-strazy-twojego-bezpieczenstwa",
+          "accessedAt": "2026-12-04"
+        },
+        {
+          "id": "rcb-co",
+          "title": "Nie dla czadu",
+          "publisher": "Rządowe Centrum Bezpieczeństwa",
+          "url": "https://www.gov.pl/web/rcb/nie-dla-czadu2",
+          "accessedAt": "2026-12-04"
+        },
+        {
+          "id": "wsse-co",
+          "title": "Czad - cichy zabójca",
+          "publisher": "Wojewódzka Stacja Sanitarno-Epidemiologiczna we Wrocławiu",
+          "url": "https://www.gov.pl/web/wsse-wroclaw/czad---cichy-zabojca",
+          "publishedAt": "2026-10-23",
+          "accessedAt": "2026-12-04"
+        },
+        {
+          "id": "cpsc-cold",
+          "title": "There’s a Chill in the Air – Stay Warm Safely",
+          "publisher": "U.S. Consumer Product Safety Commission",
+          "url": "https://www.cpsc.gov/Newsroom/News-Releases/2025/Theres-a-Chill-in-the-Air-Stay-Warm-Safely-Be-Cautious-When-Using-Generators-Furnaces-and-Space-Heaters",
+          "accessedAt": "2026-12-04"
+        },
+        {
+          "id": "osha-grounding",
+          "title": "Grounding Requirements for Portable Generators",
+          "publisher": "U.S. Occupational Safety and Health Administration",
+          "url": "https://www.osha.gov/sites/default/files/publications/GROUNDING_PORT_GENERATOR.pdf",
+          "accessedAt": "2026-12-04"
+        }
+      ]
+    }
+  }
+}
