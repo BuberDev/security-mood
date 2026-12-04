@@ -240,7 +240,7 @@ async function main() {
     let committed = false;
 
     try {
-      run("npm", ["run", "articles:validate", "--", "--network"], { stdio: "inherit" });
+      run("npm", ["run", "articles:validate", "--", "--network", "--slug", article.slug], { stdio: "inherit" });
       run("npm", ["run", "lint"], { stdio: "inherit" });
       run("npm", ["run", "build"], { stdio: "inherit" });
       if (process.env.PUBLISH !== "true") {

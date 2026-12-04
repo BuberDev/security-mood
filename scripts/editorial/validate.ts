@@ -59,8 +59,16 @@ async function verifySources(article: EditorialArticle) {
 }
 
 async function main() {
-  const files = fs.readdirSync(contentDirectory).filter((fileName) => fileName.endsWith(".json"));
+  const slugOptionIndex = process.argv.indexOf("--slug");
+  const requestedSlug = slugOptionIndex >= 0 ? process.argv[slugOptionIndex + 1] : undefined;
+  if (slugOptionIndex >= 0 && (!requestedSlug || !/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(requestedSlug))) {
+    throw new Error("--slug must be followed by a valid article slug.");
+  }
+
+  const allFiles = fs.readdirSync(contentDirectory).filter((fileName) => fileName.endsWith(".json"));
+  const files = requestedSlug ? allFiles.filter((fileName) => fileName === `${requestedSlug}.json`) : allFiles;
   if (!files.length) throw new Error("No editorial article files found.");
+  if (requestedSlug && files.length !== 1) throw new Error(`No article found for slug: ${requestedSlug}`);
 
   for (const fileName of files) {
     const raw = JSON.parse(fs.readFileSync(path.join(contentDirectory, fileName), "utf8")) as unknown;
