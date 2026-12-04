@@ -1,0 +1,531 @@
+{
+  "version": 1,
+  "topicKey": "online-scam-payment-recovery",
+  "slug": "online-scam-payment-recovery",
+  "status": "published",
+  "categoryId": "cyber-shield",
+  "publishedAt": "2026-12-04",
+  "updatedAt": "2026-12-04",
+  "heroImage": "/images/blog/cyber_shield_guide.svg",
+  "author": {
+    "name": "Security Mood Research Desk",
+    "role": {
+      "en": "Security and resilience editorial team",
+      "pl": "Redakcja bezpieczeństwa i odporności"
+    },
+    "credentials": {
+      "en": "Guidance reviewed against public-agency sources; no certification or laboratory testing is claimed.",
+      "pl": "Porady zweryfikowane na podstawie źródeł instytucji publicznych; nie deklarujemy certyfikacji ani badań laboratoryjnych."
+    }
+  },
+  "internalLinks": [
+    {
+      "href": "/blog",
+      "label": {
+        "en": "More security guides",
+        "pl": "Więcej poradników bezpieczeństwa"
+      }
+    },
+    {
+      "href": "/favorites",
+      "label": {
+        "en": "Saved security resources",
+        "pl": "Zapisane materiały o bezpieczeństwie"
+      }
+    },
+    {
+      "href": "/landing",
+      "label": {
+        "en": "Explore Security Mood",
+        "pl": "Poznaj Security Mood"
+      }
+    }
+  ],
+  "productIds": [
+    "hardware-security-key"
+  ],
+  "locales": {
+    "en": {
+      "title": "Sent money to an online scammer? What to do now",
+      "excerpt": "Contact the payment provider immediately, preserve the transaction trail, secure exposed accounts and report the fraud. The right recovery route depends on how you paid and what happened.",
+      "heroAlt": "Illustration about digital security and online threats",
+      "quickAnswer": "Contact your bank or payment provider immediately using a verified number, explain that the payment was connected to fraud, and ask whether it can be stopped, recalled or disputed. Preserve receipts and messages, secure any exposed accounts, and report the incident to police and the appropriate cybercrime authority. Recovery is possible in some cases, but never guaranteed.",
+      "keyTakeaways": [
+        "Call the institution that sent the money first; do not wait to assemble a complete evidence file.",
+        "Describe exactly who initiated and approved each transaction. An authorized payment induced by deception and an unauthorized transaction may follow different procedures.",
+        "Keep transaction details, messages and account identifiers, and give them to your provider and the appropriate authorities.",
+        "Secure exposed accounts and devices, and distrust anyone who demands an advance fee to recover your loss."
+      ],
+      "methodology": "Security Mood Research Desk reviewed accessible guidance from the FTC, FBI Internet Crime Complaint Center, CFPB, CERT Polska, Polish police and the Polish Financial Ombudsman on 2026-12-04. We prioritized direct actions and distinguished Polish and US reporting routes. Payment rules, deadlines and available remedies depend on the provider, facts and jurisdiction; the sources do not guarantee recovery.",
+      "sections": [
+        {
+          "id": "first-actions",
+          "heading": "What should you do immediately after paying a scammer?",
+          "answer": "Call your bank or payment provider immediately through a number you independently verify, report the suspected fraud, and ask it to stop, recall or reverse the payment. Give the transaction details you have now; you can supply further evidence later. Stop sending money and do not rely on contact details supplied by the suspected scammer.",
+          "paragraphs": [
+            "Use the number on your card, your provider’s official app or a website address you enter yourself. Say when and how much you paid, the recipient’s details and whether the payment is pending or completed. Ask to speak to the fraud team and request a case reference, a record of what was requested and the next steps.",
+            "Be precise about what happened. If you knowingly sent a payment because a person deceived you, say so. If someone else made a transaction without your permission, say that too. Explain any codes, card details, passwords or remote access you provided. Do not guess or label a payment inaccurately: the provider needs the facts to assess the correct process.",
+            "Ask whether additional payments, scheduled transfers or cards need to be blocked and whether the receiving institution can be contacted. If the first adviser cannot help, ask how to submit a formal complaint and when you can expect a response. Note the date, time and name or team for each contact. A prompt request can matter, but neither a recall request nor a police report guarantees that funds will be returned."
+          ],
+          "bullets": [
+            "Find the transaction reference, amount, currency, date and recipient account or wallet.",
+            "Ask for an urgent stop, recall, reversal or dispute, as appropriate to the payment.",
+            "Request a case number and written instructions for sending evidence.",
+            "If further money is leaving your account, tell the provider immediately."
+          ],
+          "sourceIds": [
+            "ftc-payment",
+            "police-first",
+            "ombudsman-unauthorized"
+          ]
+        },
+        {
+          "id": "payment-method",
+          "heading": "Which recovery request fits your payment method?",
+          "answer": "The institution to contact and the available remedy depend on the payment method. Ask the bank, card issuer, transfer company, payment app, gift-card issuer or cryptocurrency service to investigate and explain its process. A card dispute, transfer recall and cryptocurrency report are different requests, and none promises a refund.",
+          "paragraphs": [
+            "For a bank transfer, ask your bank to attempt a recall and contact the receiving bank where possible. If you used a money-transfer company or payment app, contact that provider immediately; if an app was funded by a card or bank account, notify that institution as well. Keep the provider’s confirmation and follow its instructions for supplying transaction identifiers.",
+            "For a card payment, ask the issuer about a dispute or chargeback and applicable deadlines. Explain whether you made the payment yourself or someone else used the card. For gift cards, contact the issuer, ask whether remaining value can be protected or refunded, and keep both the card and receipt. For cryptocurrency, contact the exchange or ATM operator and provide the transaction hash, network and destination address; completed blockchain transfers are generally difficult to reverse.",
+            "Rules are local and fact-specific. For example, US federal protections for qualifying unauthorized electronic transfers should not be assumed to apply to every payment a customer was tricked into initiating, or to a transaction in another country. Ask your provider what rules and complaint deadlines apply to your case."
+          ],
+          "table": {
+            "headers": [
+              "Payment",
+              "Contact and request",
+              "Useful detail"
+            ],
+            "rows": [
+              [
+                "Bank transfer",
+                "Bank: urgent recall or available recovery action",
+                "Recipient account, transfer reference and time"
+              ],
+              [
+                "Card",
+                "Card issuer: fraud report and dispute or chargeback",
+                "Card transaction and merchant details"
+              ],
+              [
+                "Payment app or transfer service",
+                "Service provider; also contact the linked bank or card issuer",
+                "Transaction ID and recipient profile"
+              ],
+              [
+                "Gift card",
+                "Gift-card issuer: ask about blocking value or a refund",
+                "Card and purchase receipt"
+              ],
+              [
+                "Cryptocurrency",
+                "Exchange or ATM operator: report fraud and ask about available action",
+                "Transaction hash, network and wallet address"
+              ]
+            ]
+          },
+          "sourceIds": [
+            "ftc-payment",
+            "cfpb-eft",
+            "cert-shopping"
+          ]
+        },
+        {
+          "id": "evidence-report",
+          "heading": "What evidence should you preserve, and where should you report?",
+          "answer": "Save the payment confirmation, recipient identifiers, messages and a short timeline, then report the suspected crime to police and the relevant cybercrime reporting service. In Poland, notify police and report the cyber incident to CERT Polska; in the United States, use the FBI’s IC3 and FTC reporting channels as applicable.",
+          "paragraphs": [
+            "Preserve original emails where possible, including headers and attachments, as well as messages, profile names, phone numbers, website addresses, advertisements and screenshots. Record the date and time of conversations, what you were told, and how you made each payment. For a transfer, include the recipient account and payment confirmation; for cryptocurrency, include wallet addresses and transaction identifiers.",
+            "Do not delay the first call to your financial provider while collecting material. Store copies securely, retain originals, and provide them through the official channel requested by the institution or investigators. Avoid sharing passwords, one-time codes or complete card security details in an ordinary email or public post. Ask the recipient how sensitive material should be submitted.",
+            "In Poland, a suspected offence can be reported at any police unit; CERT Polska’s incident form is a separate cyber-incident reporting route and does not replace a police notification. In the US, IC3 accepts internet-crime complaints and the FTC accepts fraud reports. Report the account or listing to the platform where the scam occurred as well. Keep every reference number and add any later transaction or contact to your timeline."
+          ],
+          "bullets": [
+            "Payment evidence: amount, currency, date, reference, recipient account and receipt.",
+            "Communication evidence: original messages, emails, profile URLs and telephone numbers.",
+            "Case record: provider contacts, police or agency references, and a chronological account."
+          ],
+          "image": {
+            "src": "/images/blog/editorial/passkeys-hardware-keys-recovery.webp",
+            "alt": "Editorial image illustrating account recovery and digital security",
+            "caption": "Keep a secure record of payment details and reports while you work through recovery."
+          },
+          "sourceIds": [
+            "police-report",
+            "gov-report",
+            "fbi-resources"
+          ]
+        },
+        {
+          "id": "secure-accounts",
+          "heading": "How do you secure accounts and devices after the scam?",
+          "answer": "If you shared credentials, card information or device access, tell your financial provider and secure the affected accounts from a trusted device. Change exposed passwords, review recovery details and active sessions, and follow the provider’s instructions for blocking or replacing compromised payment credentials.",
+          "paragraphs": [
+            "Start with your email and financial accounts because they may be used to reset access elsewhere. Use a different, unique password for each affected account and review contact details, forwarding rules and recovery methods for changes you did not make. Enable a supported second factor. A hardware security key can be useful for accounts that support it, but it does not reverse a payment or replace incident reporting; retain a supported backup sign-in method.",
+            "If you allowed remote access or installed software at the scammer’s direction, disconnect the affected device from the internet and seek qualified help to remove the access and check the device. Use a separate trusted device to contact institutions and change passwords. Tell your bank exactly what access was granted, since it may recommend further protective steps.",
+            "Check account activity and statements for unfamiliar transactions or changes. If identity information was exposed, follow local guidance for identity protection; in Poland, CERT Polska advises considering PESEL restriction and monitoring for obligations taken out in your name. Ask your mobile operator for help if your phone number or SIM may have been compromised."
+          ],
+          "bullets": [
+            "Replace exposed passwords and review account recovery settings.",
+            "Ask the bank whether cards, online access or payment limits need attention.",
+            "Keep a reliable backup authentication method and monitor accounts for new activity."
+          ],
+          "image": {
+            "src": "/images/blog/editorial/passkeys-hardware-keys-setup.webp",
+            "alt": "Editorial image illustrating the setup of hardware security keys",
+            "caption": "After securing an account, consider a supported security key and a backup sign-in method."
+          },
+          "sourceIds": [
+            "cert-data",
+            "ftc-payment",
+            "fbi-resources"
+          ],
+          "productId": "hardware-security-key"
+        },
+        {
+          "id": "follow-up",
+          "heading": "How should you follow up without falling for a recovery scam?",
+          "answer": "Track the provider’s case number, response dates and written decisions, and use its formal complaint route if necessary. Verify any supposed investigator or recovery service independently. Do not send an advance fee or disclose financial credentials to someone who promises to recover your loss.",
+          "paragraphs": [
+            "Write down what the provider agreed to do, when you should hear back and how to add evidence. If it declines your request, ask for the reason in writing, the applicable complaint procedure and any escalation options or deadlines. In Poland, the Financial Ombudsman publishes guidance on unauthorized transactions; the right route depends on the circumstances. In other countries, ask the relevant consumer or financial authority about local options.",
+            "A caller may know details of the original fraud and claim to be a lawyer, investigator, exchange or government official. That knowledge does not establish identity. End the call and contact the organization using contact details you find independently. The FTC warns against paying upfront to obtain a refund or recovery; a demand for a fee or sensitive financial information is a reason to stop.",
+            "Tell a trusted person what happened if you can. Fraud can be distressing, and a second person can help you record calls, organize documents and spot pressure to make another payment. Continue following up, but treat any outcome as uncertain until the institution confirms it."
+          ],
+          "sourceIds": [
+            "ftc-recovery",
+            "ombudsman-unauthorized",
+            "fbi-resources"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Can my bank definitely get the money back?",
+          "answer": "No. Ask immediately for the action available for your payment, such as a recall or dispute. The outcome depends on the payment method, timing, applicable rules and what happened to the funds."
+        },
+        {
+          "question": "Should I call the bank even if I approved the transfer?",
+          "answer": "Yes. Explain that you made the payment but were deceived, and ask what recovery and complaint procedures are available. Describe the facts accurately rather than calling a payment unauthorized if you knowingly initiated it."
+        },
+        {
+          "question": "Should I report to police before calling my bank?",
+          "answer": "Contact the bank or payment provider first without delay, then preserve evidence and report to police. Provide any police reference to the provider when available."
+        },
+        {
+          "question": "What if the scammer promises a refund after I pay a fee?",
+          "answer": "Stop and verify the claim independently. The FTC warns that advance-fee recovery offers can be another scam. Do not send another payment or disclose account credentials."
+        }
+      ],
+      "sources": [
+        {
+          "id": "ftc-payment",
+          "title": "What To Do if You Were Scammed",
+          "publisher": "Federal Trade Commission",
+          "url": "https://consumer.ftc.gov/articles/what-do-if-you-were-scammed",
+          "accessedAt": "2026-12-04"
+        },
+        {
+          "id": "ftc-recovery",
+          "title": "Refund and Recovery Scams",
+          "publisher": "Federal Trade Commission",
+          "url": "https://consumer.ftc.gov/articles/refund-and-recovery-scams",
+          "accessedAt": "2026-12-04"
+        },
+        {
+          "id": "cfpb-eft",
+          "title": "Electronic Fund Transfers FAQs",
+          "publisher": "Consumer Financial Protection Bureau",
+          "url": "https://www.consumerfinance.gov/compliance/compliance-resources/deposit-accounts-resources/electronic-fund-transfers/electronic-fund-transfers-faqs/",
+          "accessedAt": "2026-12-04"
+        },
+        {
+          "id": "cert-data",
+          "title": "Co zrobić w przypadku wycieku danych? Praktyczny poradnik krok po kroku",
+          "publisher": "CERT Polska",
+          "url": "https://wiedza.cert.pl/sciezki-postepowania/wycieki-danych/",
+          "accessedAt": "2026-12-04"
+        },
+        {
+          "id": "cert-shopping",
+          "title": "Jak bezpiecznie kupować w internecie",
+          "publisher": "CERT Polska",
+          "url": "https://cert.pl/uploads/docs/CERT_poradnik_zakupowy.pdf",
+          "accessedAt": "2026-12-04"
+        },
+        {
+          "id": "police-first",
+          "title": "Przelałeś pieniądze oszustowi? Liczy się każda minuta!",
+          "publisher": "Policja Mazowiecka",
+          "url": "https://mazowiecka.policja.gov.pl/ra/aktualnosci/aktualnosci/140416%2CPrzelales-pieniadze-oszustowi-Liczy-sie-kazda-minuta.html",
+          "accessedAt": "2026-12-04"
+        },
+        {
+          "id": "police-report",
+          "title": "Zgłoś cyberoszustwo",
+          "publisher": "Centralne Biuro Zwalczania Cyberprzestępczości",
+          "url": "https://cbzc.policja.gov.pl/bzc/zglos-cyberprzestepstwo/464%2CZglos-cyberoszustwo.html",
+          "accessedAt": "2026-12-04"
+        },
+        {
+          "id": "gov-report",
+          "title": "Cyberprzestępczość",
+          "publisher": "Ministerstwo Cyfryzacji",
+          "url": "https://www.gov.pl/web/cyfryzacja/cyberprzestepczosc",
+          "accessedAt": "2026-12-04"
+        },
+        {
+          "id": "fbi-resources",
+          "title": "Resources",
+          "publisher": "FBI Internet Crime Complaint Center",
+          "url": "https://www.ic3.gov/Outreach/Resources",
+          "accessedAt": "2026-12-04"
+        },
+        {
+          "id": "ombudsman-unauthorized",
+          "title": "Co robić w przypadku nieautoryzowanej transakcji?",
+          "publisher": "Rzecznik Finansowy",
+          "url": "https://rf.gov.pl/co-robic-w-przypadku-nieautoryzowanej-transakcji/",
+          "accessedAt": "2026-12-04"
+        }
+      ]
+    },
+    "pl": {
+      "title": "Pieniądze wysłane oszustowi internetowemu? Co zrobić teraz",
+      "excerpt": "Niezwłocznie skontaktuj się z dostawcą płatności, zachowaj ślady transakcji, zabezpiecz ujawnione konta i zgłoś oszustwo. Możliwości odzyskania środków zależą od sposobu płatności i okoliczności.",
+      "heroAlt": "Ilustracja dotycząca bezpieczeństwa cyfrowego i zagrożeń internetowych",
+      "quickAnswer": "Natychmiast skontaktuj się z bankiem lub dostawcą płatności przez samodzielnie zweryfikowany numer. Powiedz o oszustwie i zapytaj, czy można zatrzymać, odwołać lub zareklamować transakcję. Zachowaj potwierdzenia oraz wiadomości, zabezpiecz ujawnione konta i zgłoś sprawę policji oraz właściwemu zespołowi reagowania na incydenty. Odzyskanie pieniędzy bywa możliwe, ale nie jest gwarantowane.",
+      "keyTakeaways": [
+        "Najpierw zadzwoń do instytucji, przez którą wysłano pieniądze; nie czekaj na skompletowanie wszystkich dowodów.",
+        "Opisz dokładnie, kto zlecił i zatwierdził każdą transakcję. Płatność wykonana pod wpływem oszustwa i transakcja nieautoryzowana mogą podlegać innym procedurom.",
+        "Zachowaj dane transakcji, korespondencję i identyfikatory odbiorcy, a następnie przekaż je dostawcy oraz właściwym organom.",
+        "Zabezpiecz ujawnione konta i urządzenia. Nie ufaj osobom, które żądają opłaty z góry za odzyskanie straty."
+      ],
+      "methodology": "Redakcja Security Mood Research Desk przeanalizowała 4 grudnia 2026 r. dostępne wskazówki FTC, FBI IC3, CFPB, CERT Polska, polskiej policji i Rzecznika Finansowego. Wybraliśmy konkretne działania oraz rozróżniliśmy ścieżki zgłoszenia w Polsce i USA. Przepisy, terminy i środki ochrony zależą od dostawcy, okoliczności i jurysdykcji; źródła nie gwarantują odzyskania pieniędzy.",
+      "sections": [
+        {
+          "id": "first-actions",
+          "heading": "Co zrobić natychmiast po wysłaniu pieniędzy oszustowi?",
+          "answer": "Natychmiast zadzwoń do banku lub dostawcy płatności pod samodzielnie zweryfikowany numer, zgłoś podejrzenie oszustwa i poproś o zatrzymanie, odwołanie albo zwrot płatności. Przekaż dostępne już dane transakcji; kolejne dowody możesz dostarczyć później. Nie wysyłaj dalszych pieniędzy i nie korzystaj z danych kontaktowych podanych przez podejrzaną osobę.",
+          "paragraphs": [
+            "Użyj numeru z karty, oficjalnej aplikacji albo adresu strony wpisanego samodzielnie. Podaj kwotę, czas, dane odbiorcy oraz informację, czy płatność oczekuje na realizację, czy została wykonana. Poproś o kontakt z działem zajmującym się oszustwami, numer sprawy, zapis zgłoszonego żądania i instrukcję dalszego postępowania.",
+            "Dokładnie przedstaw przebieg zdarzenia. Jeśli samodzielnie wykonałeś przelew, ponieważ ktoś wprowadził Cię w błąd, powiedz o tym. Jeśli inna osoba wykonała transakcję bez Twojej zgody, również to zaznacz. Wyjaśnij, czy podałeś kody, dane karty lub hasła albo udostępniłeś zdalny dostęp. Nie zgaduj i nie opisuj płatności niezgodnie z faktami: dostawca potrzebuje rzeczywistego przebiegu, aby ocenić właściwą procedurę.",
+            "Zapytaj, czy trzeba zablokować kolejne płatności, zlecenia lub karty i czy bank może skontaktować się z instytucją odbiorcy. Jeśli konsultant nie może pomóc, zapytaj o formalną reklamację i termin odpowiedzi. Zapisuj daty, godziny oraz nazwiska lub nazwy zespołów. Szybkie zgłoszenie może mieć znaczenie, ale ani próba odwołania przelewu, ani zawiadomienie policji nie gwarantują zwrotu."
+          ],
+          "bullets": [
+            "Przygotuj numer transakcji, kwotę, walutę, datę oraz rachunek lub portfel odbiorcy.",
+            "Poproś o pilne zatrzymanie, odwołanie, zwrot albo reklamację odpowiednią do rodzaju płatności.",
+            "Poproś o numer sprawy i pisemną instrukcję przekazania dowodów.",
+            "Jeśli z konta nadal wypływają pieniądze, natychmiast powiedz o tym dostawcy."
+          ],
+          "sourceIds": [
+            "ftc-payment",
+            "police-first",
+            "ombudsman-unauthorized"
+          ]
+        },
+        {
+          "id": "payment-method",
+          "heading": "Jakie żądanie złożyć zależnie od sposobu płatności?",
+          "answer": "Właściwy kontakt i dostępna procedura zależą od sposobu zapłaty. Poproś bank, wydawcę karty, firmę przekazującą pieniądze, aplikację płatniczą, wydawcę karty podarunkowej albo usługę kryptowalutową o zbadanie sprawy i wyjaśnienie możliwości działania. Reklamacja płatności kartą, próba odwołania przelewu i zgłoszenie kryptowaluty to różne procedury; żadna nie obiecuje zwrotu.",
+          "paragraphs": [
+            "Po przelewie poproś bank o próbę jego odwołania oraz, jeśli to możliwe, kontakt z bankiem odbiorcy. Jeśli użyto firmy realizującej przekazy lub aplikacji płatniczej, niezwłocznie zgłoś sprawę także temu dostawcy. Gdy aplikacja pobrała środki z karty lub rachunku, powiadom również bank albo wydawcę karty. Zachowaj potwierdzenie zgłoszenia i postępuj zgodnie z instrukcją przekazania identyfikatorów.",
+            "Po płatności kartą zapytaj wydawcę o reklamację, procedurę chargeback i obowiązujące terminy. Wyjaśnij, czy samodzielnie zapłaciłeś, czy ktoś inny użył karty. W przypadku karty podarunkowej skontaktuj się z jej wydawcą i zapytaj o zabezpieczenie pozostałej wartości lub zwrot; zachowaj kartę oraz paragon. Przy kryptowalucie zgłoś oszustwo giełdzie albo operatorowi bitomatu, podając identyfikator transakcji, sieć i adres portfela. Cofnięcie zakończonego transferu w sieci blockchain jest zwykle trudne.",
+            "Zasady zależą od kraju i szczegółów sprawy. Na przykład amerykańskiej ochrony niektórych nieautoryzowanych transferów elektronicznych nie należy automatycznie odnosić do każdej płatności samodzielnie zleconej pod wpływem oszustwa ani do transakcji w innym kraju. Zapytaj swojego dostawcę o właściwe zasady i terminy reklamacyjne."
+          ],
+          "table": {
+            "headers": [
+              "Sposób płatności",
+              "Kontakt i żądanie",
+              "Przydatne dane"
+            ],
+            "rows": [
+              [
+                "Przelew bankowy",
+                "Bank: pilna próba odwołania lub inne dostępne działania",
+                "Rachunek odbiorcy, numer i czas przelewu"
+              ],
+              [
+                "Karta płatnicza",
+                "Wydawca karty: zgłoszenie oszustwa i reklamacja lub chargeback",
+                "Dane transakcji i sprzedawcy"
+              ],
+              [
+                "Aplikacja lub firma przekazująca pieniądze",
+                "Dostawca usługi; także bank lub wydawca powiązanej karty",
+                "Identyfikator transakcji i profil odbiorcy"
+              ],
+              [
+                "Karta podarunkowa",
+                "Wydawca karty: pytanie o zablokowanie wartości lub zwrot",
+                "Karta i dowód zakupu"
+              ],
+              [
+                "Kryptowaluta",
+                "Giełda lub operator bitomatu: zgłoszenie i pytanie o dostępne działania",
+                "Identyfikator transakcji, sieć i adres portfela"
+              ]
+            ]
+          },
+          "sourceIds": [
+            "ftc-payment",
+            "cfpb-eft",
+            "cert-shopping"
+          ]
+        },
+        {
+          "id": "evidence-report",
+          "heading": "Jakie dowody zachować i gdzie zgłosić sprawę?",
+          "answer": "Zachowaj potwierdzenie płatności, dane odbiorcy, wiadomości i krótki opis kolejności zdarzeń, a następnie zgłoś podejrzenie przestępstwa policji oraz właściwemu zespołowi reagowania. W Polsce zawiadom policję i zgłoś incydent do CERT Polska; w USA odpowiednimi kanałami są m.in. FBI IC3 oraz FTC.",
+          "paragraphs": [
+            "Jeśli to możliwe, zachowaj oryginalne e-maile wraz z nagłówkami i załącznikami, a także wiadomości, nazwy profili, numery telefonów, adresy stron, ogłoszenia i zrzuty ekranu. Zapisz daty i godziny rozmów, treść obietnic oraz sposób wykonania poszczególnych płatności. Przy przelewie zachowaj rachunek odbiorcy i potwierdzenie; przy kryptowalucie — adresy portfeli i identyfikatory transakcji.",
+            "Nie odkładaj pierwszego telefonu do dostawcy płatności na czas zbierania materiałów. Przechowuj kopie w bezpiecznym miejscu, zachowaj oryginały i przekazuj je oficjalnym kanałem wskazanym przez instytucję lub prowadzących sprawę. Nie umieszczaj haseł, kodów jednorazowych ani pełnych danych zabezpieczających karty w zwykłym e-mailu czy publicznym wpisie. Zapytaj odbiorcę, jak bezpiecznie dostarczyć materiały wrażliwe.",
+            "W Polsce zawiadomienie o podejrzeniu przestępstwa możesz złożyć w dowolnej jednostce policji. Formularz CERT Polska służy osobnemu zgłoszeniu incydentu i nie zastępuje zawiadomienia policji. W USA IC3 przyjmuje zgłoszenia przestępstw internetowych, a FTC — zgłoszenia oszustw. Zgłoś też profil lub ogłoszenie platformie, na której doszło do oszustwa. Zachowaj numery spraw i dopisuj do osi czasu kolejne kontakty lub transakcje."
+          ],
+          "bullets": [
+            "Dowody płatności: kwota, waluta, data, numer, rachunek odbiorcy i potwierdzenie.",
+            "Dowody kontaktu: oryginalna korespondencja, adresy profili i numery telefonów.",
+            "Dokumentacja sprawy: kontakty z dostawcą, numery zgłoszeń i chronologiczny opis zdarzeń."
+          ],
+          "image": {
+            "src": "/images/blog/editorial/passkeys-hardware-keys-recovery.webp",
+            "alt": "Ilustracja redakcyjna dotycząca odzyskiwania dostępu i bezpieczeństwa cyfrowego",
+            "caption": "Podczas wyjaśniania sprawy przechowuj bezpiecznie dane płatności i numery zgłoszeń."
+          },
+          "sourceIds": [
+            "police-report",
+            "gov-report",
+            "fbi-resources"
+          ]
+        },
+        {
+          "id": "secure-accounts",
+          "heading": "Jak zabezpieczyć konta i urządzenia po oszustwie?",
+          "answer": "Jeśli ujawniłeś dane logowania lub karty albo udostępniłeś urządzenie, poinformuj dostawcę usług finansowych i zabezpiecz konta z zaufanego urządzenia. Zmień ujawnione hasła, sprawdź dane odzyskiwania i aktywne sesje oraz wykonaj instrukcje dostawcy dotyczące blokady lub wymiany ujawnionych danych płatniczych.",
+          "paragraphs": [
+            "Zacznij od poczty elektronicznej i kont finansowych: mogą służyć do odzyskiwania dostępu do innych usług. Ustaw inne, unikalne hasło dla każdego zagrożonego konta i sprawdź, czy nie zmieniono danych kontaktowych, reguł przekazywania poczty lub metod odzyskiwania. Włącz obsługiwaną drugą metodę uwierzytelniania. Klucz sprzętowy może być przydatny w usługach, które go obsługują, ale nie cofnie płatności ani nie zastąpi zgłoszenia; zachowaj również obsługiwaną zapasową metodę logowania.",
+            "Jeśli na prośbę oszusta zainstalowałeś program lub udzieliłeś zdalnego dostępu, odłącz zagrożone urządzenie od internetu i poproś wykwalifikowaną osobę o pomoc w usunięciu dostępu oraz sprawdzeniu urządzenia. Do kontaktu z instytucjami i zmiany haseł użyj innego, zaufanego urządzenia. Dokładnie powiedz bankowi, jaki dostęp został udzielony: może zalecić dodatkowe zabezpieczenia.",
+            "Sprawdzaj historię i wyciągi pod kątem nieznanych transakcji lub zmian. Jeśli ujawniono dane tożsamości, zastosuj lokalne zalecenia dotyczące ich ochrony. CERT Polska radzi między innymi rozważyć zastrzeżenie numeru PESEL i monitorowanie zobowiązań na swoje nazwisko. Jeśli zagrożony może być numer telefonu lub karta SIM, poproś operatora o pomoc."
+          ],
+          "bullets": [
+            "Zmień ujawnione hasła i sprawdź ustawienia odzyskiwania dostępu.",
+            "Zapytaj bank, czy trzeba zabezpieczyć karty, dostęp internetowy lub limity płatności.",
+            "Zachowaj niezawodną zapasową metodę uwierzytelniania i obserwuj nowe operacje."
+          ],
+          "image": {
+            "src": "/images/blog/editorial/passkeys-hardware-keys-setup.webp",
+            "alt": "Ilustracja redakcyjna przedstawiająca konfigurację sprzętowych kluczy bezpieczeństwa",
+            "caption": "Po zabezpieczeniu konta rozważ obsługiwany klucz bezpieczeństwa oraz zapasową metodę logowania."
+          },
+          "sourceIds": [
+            "cert-data",
+            "ftc-payment",
+            "fbi-resources"
+          ],
+          "productId": "hardware-security-key"
+        },
+        {
+          "id": "follow-up",
+          "heading": "Jak prowadzić sprawę i nie paść ofiarą kolejnego oszustwa?",
+          "answer": "Zapisuj numer sprawy, terminy odpowiedzi i pisemne decyzje dostawcy, a w razie potrzeby skorzystaj z formalnej reklamacji. Niezależnie weryfikuj osoby podające się za śledczych lub specjalistów od odzyskiwania pieniędzy. Nie płać z góry i nie ujawniaj danych finansowych komuś, kto obiecuje odzyskać stratę.",
+          "paragraphs": [
+            "Zapisz, jakie działania obiecał dostawca, kiedy powinien odpowiedzieć i jak można dosłać dowody. Jeśli odrzuci żądanie, poproś o pisemne uzasadnienie, informacje o reklamacji, dalszych możliwościach i terminach. W Polsce Rzecznik Finansowy publikuje wskazówki dotyczące nieautoryzowanych transakcji; właściwa droga zależy od okoliczności. W innym kraju zapytaj odpowiedni organ ochrony konsumentów lub nadzoru finansowego o lokalne możliwości.",
+            "Dzwoniący może znać szczegóły pierwotnego oszustwa i twierdzić, że jest prawnikiem, śledczym, pracownikiem giełdy lub urzędu. Sama znajomość szczegółów nie potwierdza jego tożsamości. Rozłącz się i skontaktuj z instytucją przez samodzielnie znalezione dane. FTC ostrzega przed opłatami z góry za zwrot lub pomoc w odzyskaniu pieniędzy; żądanie takiej opłaty albo wrażliwych danych finansowych jest sygnałem, by przerwać kontakt.",
+            "Jeśli możesz, opowiedz o zdarzeniu zaufanej osobie. Oszustwo bywa bardzo obciążające, a druga osoba może pomóc w zapisywaniu rozmów, porządkowaniu dokumentów i rozpoznaniu nacisku na kolejną płatność. Kontynuuj wyjaśnianie sprawy, ale traktuj wynik jako niepewny, dopóki instytucja go nie potwierdzi."
+          ],
+          "sourceIds": [
+            "ftc-recovery",
+            "ombudsman-unauthorized",
+            "fbi-resources"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Czy bank na pewno odzyska moje pieniądze?",
+          "answer": "Nie. Natychmiast poproś o działania dostępne dla danej płatności, na przykład próbę odwołania przelewu lub reklamację. Wynik zależy od sposobu płatności, czasu, właściwych zasad i dalszych losów środków."
+        },
+        {
+          "question": "Czy dzwonić do banku, jeśli samodzielnie zatwierdziłem przelew?",
+          "answer": "Tak. Wyjaśnij, że samodzielnie wykonałeś płatność pod wpływem oszustwa, i zapytaj o dostępne działania oraz reklamację. Opisuj fakty rzetelnie: nie nazywaj przelewu nieautoryzowanym, jeśli świadomie go zleciłeś."
+        },
+        {
+          "question": "Czy najpierw zgłosić sprawę policji, czy bankowi?",
+          "answer": "Niezwłocznie skontaktuj się z bankiem lub dostawcą płatności. Następnie zabezpiecz dowody i zawiadom policję. Gdy otrzymasz numer sprawy, przekaż go dostawcy."
+        },
+        {
+          "question": "Co zrobić, jeśli oszust obiecuje zwrot po zapłaceniu opłaty?",
+          "answer": "Przerwij kontakt i niezależnie zweryfikuj twierdzenie. FTC ostrzega, że oferta odzyskania pieniędzy za opłatą z góry może być kolejnym oszustwem. Nie wysyłaj następnej płatności ani danych logowania."
+        }
+      ],
+      "sources": [
+        {
+          "id": "ftc-payment",
+          "title": "What To Do if You Were Scammed",
+          "publisher": "Federal Trade Commission",
+          "url": "https://consumer.ftc.gov/articles/what-do-if-you-were-scammed",
+          "accessedAt": "2026-12-04"
+        },
+        {
+          "id": "ftc-recovery",
+          "title": "Refund and Recovery Scams",
+          "publisher": "Federal Trade Commission",
+          "url": "https://consumer.ftc.gov/articles/refund-and-recovery-scams",
+          "accessedAt": "2026-12-04"
+        },
+        {
+          "id": "cfpb-eft",
+          "title": "Electronic Fund Transfers FAQs",
+          "publisher": "Consumer Financial Protection Bureau",
+          "url": "https://www.consumerfinance.gov/compliance/compliance-resources/deposit-accounts-resources/electronic-fund-transfers/electronic-fund-transfers-faqs/",
+          "accessedAt": "2026-12-04"
+        },
+        {
+          "id": "cert-data",
+          "title": "Co zrobić w przypadku wycieku danych? Praktyczny poradnik krok po kroku",
+          "publisher": "CERT Polska",
+          "url": "https://wiedza.cert.pl/sciezki-postepowania/wycieki-danych/",
+          "accessedAt": "2026-12-04"
+        },
+        {
+          "id": "cert-shopping",
+          "title": "Jak bezpiecznie kupować w internecie",
+          "publisher": "CERT Polska",
+          "url": "https://cert.pl/uploads/docs/CERT_poradnik_zakupowy.pdf",
+          "accessedAt": "2026-12-04"
+        },
+        {
+          "id": "police-first",
+          "title": "Przelałeś pieniądze oszustowi? Liczy się każda minuta!",
+          "publisher": "Policja Mazowiecka",
+          "url": "https://mazowiecka.policja.gov.pl/ra/aktualnosci/aktualnosci/140416%2CPrzelales-pieniadze-oszustowi-Liczy-sie-kazda-minuta.html",
+          "accessedAt": "2026-12-04"
+        },
+        {
+          "id": "police-report",
+          "title": "Zgłoś cyberoszustwo",
+          "publisher": "Centralne Biuro Zwalczania Cyberprzestępczości",
+          "url": "https://cbzc.policja.gov.pl/bzc/zglos-cyberprzestepstwo/464%2CZglos-cyberoszustwo.html",
+          "accessedAt": "2026-12-04"
+        },
+        {
+          "id": "gov-report",
+          "title": "Cyberprzestępczość",
+          "publisher": "Ministerstwo Cyfryzacji",
+          "url": "https://www.gov.pl/web/cyfryzacja/cyberprzestepczosc",
+          "accessedAt": "2026-12-04"
+        },
+        {
+          "id": "fbi-resources",
+          "title": "Resources",
+          "publisher": "FBI Internet Crime Complaint Center",
+          "url": "https://www.ic3.gov/Outreach/Resources",
+          "accessedAt": "2026-12-04"
+        },
+        {
+          "id": "ombudsman-unauthorized",
+          "title": "Co robić w przypadku nieautoryzowanej transakcji?",
+          "publisher": "Rzecznik Finansowy",
+          "url": "https://rf.gov.pl/co-robic-w-przypadku-nieautoryzowanej-transakcji/",
+          "accessedAt": "2026-12-04"
+        }
+      ]
+    }
+  }
+}
