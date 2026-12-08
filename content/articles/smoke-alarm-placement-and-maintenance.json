@@ -1,0 +1,545 @@
+{
+  "version": 1,
+  "topicKey": "smoke-alarm-placement-and-maintenance",
+  "slug": "smoke-alarm-placement-and-maintenance",
+  "status": "published",
+  "categoryId": "home-security",
+  "publishedAt": "2026-12-08",
+  "updatedAt": "2026-12-08",
+  "heroImage": "/images/blog/editorial/home-security-audit-hero.webp",
+  "author": {
+    "name": "Security Mood Research Desk",
+    "role": {
+      "en": "Security and resilience editorial team",
+      "pl": "Redakcja bezpieczeństwa i odporności"
+    },
+    "credentials": {
+      "en": "Guidance reviewed against public-agency and standards-body sources.",
+      "pl": "Zalecenia zweryfikowane na podstawie źródeł instytucji publicznych i organizacji normalizacyjnych."
+    }
+  },
+  "internalLinks": [
+    {
+      "href": "/blog",
+      "label": {
+        "en": "Explore home safety articles",
+        "pl": "Poznaj artykuły o bezpieczeństwie domu"
+      }
+    },
+    {
+      "href": "/favorites",
+      "label": {
+        "en": "View saved favorites",
+        "pl": "Zobacz zapisane ulubione"
+      }
+    },
+    {
+      "href": "/landing",
+      "label": {
+        "en": "Explore Security Mood",
+        "pl": "Poznaj Security Mood"
+      }
+    }
+  ],
+  "productIds": [
+    "window-alarm-kit"
+  ],
+  "locales": {
+    "en": {
+      "title": "Where to Place and How to Maintain Home Smoke Alarms",
+      "excerpt": "A room-by-room placement guide and practical testing, cleaning, battery and replacement checklist, based on U.S. and Polish fire-safety guidance.",
+      "heroAlt": "Home security assessment",
+      "quickAnswer": "Install smoke alarms inside every bedroom, outside each separate sleeping area and on every level, including the basement. Mount them on the ceiling or high on a wall according to the manufacturer’s instructions. Test monthly, respond promptly to warning chirps and replace alarms by their stated deadline; U.S. guidance calls for replacement 10 years after manufacture.",
+      "keyTakeaways": [
+        "Map every bedroom, sleeping area and floor before deciding how many alarms you need.",
+        "Keep alarms at least 10 feet (3 metres) from cooking appliances under NFPA guidance, and follow the device instructions for exact placement.",
+        "Test each alarm monthly, clean it as directed and never leave it without power to stop a nuisance alarm.",
+        "Record the manufacture and replacement dates; replace a failed or expired alarm promptly.",
+        "Use interconnected alarms where practicable, plan an accessible escape and check local requirements."
+      ],
+      "methodology": "Security Mood reviewed the U.S. Fire Administration’s specified smoke-alarm page, NFPA installation guidance, U.S. Consumer Product Safety Commission advice, and Polish State Fire Service and Interior Ministry guidance available on 2026-12-08. U.S. placement recommendations are identified as such; local rules and the particular alarm’s instructions can differ. This is a source review, not a product test, site inspection or substitute for local fire-safety advice.",
+      "sections": [
+        {
+          "id": "room-by-room",
+          "heading": "Where should smoke alarms go in each room and level?",
+          "answer": "As a practical U.S. baseline, put a smoke alarm inside every bedroom, outside each separate sleeping area and on every level of the home, including the basement. On a level without bedrooms, NFPA recommends an alarm in a living area or near the stairs to the next level, or both.",
+          "paragraphs": [
+            "Start with a simple floor plan. Mark each bedroom, each group of sleeping rooms, every storey and the basement. Count an alarm inside each bedroom and another outside each separate sleeping area; an alarm in a hallway alone does not satisfy the bedroom recommendation. A home with bedrooms in separate wings may need more than one hallway alarm. Larger or unusually arranged homes may need additional devices.",
+            "For example, a two-storey home with two upstairs bedrooms next to one hallway needs an alarm in each bedroom and one outside them, plus coverage on the ground floor and in the basement if there is one. That is a planning example, not a universal device count: check the layout, local rules and manufacturer’s instructions before installing.",
+            "In the basement, NFPA recommends the ceiling at the bottom of the stairs leading to the next level. On a floor without sleeping rooms, consider the living room or family room and the route toward the stairs. An alarm needs a suitable location where it can detect smoke and be heard; a closed bedroom door is one reason to provide alarms inside and outside sleeping spaces.",
+            "In Poland, the State Fire Service recommends following the manufacturer’s placement instructions. The U.S. room-by-room baseline is a useful conservative planning approach, but it does not establish Polish legal minimums. Ask the local fire service or building manager about requirements for your property."
+          ],
+          "bullets": [
+            "Bedrooms: one inside each room used for sleeping.",
+            "Sleeping areas: one outside each separate group of bedrooms.",
+            "Each level: include the basement and floors without bedrooms.",
+            "Basement: use the ceiling near the bottom of the stairs, subject to the instructions.",
+            "Large or complex layouts: seek advice on additional coverage."
+          ],
+          "table": {
+            "headers": [
+              "Area",
+              "Planning position",
+              "Check before mounting"
+            ],
+            "rows": [
+              [
+                "Bedroom",
+                "Inside every bedroom",
+                "Use a permitted ceiling or high-wall position."
+              ],
+              [
+                "Hall outside bedrooms",
+                "Outside each separate sleeping area",
+                "Separate wings may need separate alarms."
+              ],
+              [
+                "Floor without bedrooms",
+                "Living area or near the stairs, or both",
+                "Include every level in the floor plan."
+              ],
+              [
+                "Basement",
+                "Ceiling at the bottom of the stairs",
+                "Check the device’s environmental limits."
+              ]
+            ]
+          },
+          "image": {
+            "src": "/images/blog/renter_security_upgrades.png",
+            "alt": "Illustration about home security upgrades",
+            "caption": "A room-by-room home assessment can include alarm coverage as well as entry-point security."
+          },
+          "sourceIds": [
+            "usfa",
+            "nfpa",
+            "psp"
+          ]
+        },
+        {
+          "id": "mounting",
+          "heading": "How do you choose a position that avoids nuisance alarms?",
+          "answer": "Mount a smoke alarm on the ceiling or high on a wall, using the manufacturer’s mounting instructions. NFPA recommends keeping it at least 10 feet (3 metres) from a cooking appliance and positioning wall-mounted units with their top no more than 12 inches (30 centimetres) below the ceiling.",
+          "paragraphs": [
+            "Before drilling, read the instructions for the exact model and check for obstructions, air movement, temperature and humidity limits. Avoid placing an alarm where a vent or fan can interfere with airflow to it. Bathrooms and their steam, and areas close to cooking, can cause nuisance alarms. The objective is to retain coverage while choosing a location suitable for the device and the home.",
+            "For a pitched ceiling, NFPA advises installing within 3 feet (about 0.9 metre) of the peak, but not in the top 4 inches (about 10 centimetres). The instructions and applicable local rules still matter, particularly where beams, unusual ceilings or long corridors complicate the layout. If a location seems impossible, consult a fire-safety professional instead of omitting coverage.",
+            "Do not paint an alarm or conceal its openings. For hardwired alarms, the U.S. Fire Administration says installation should be carried out by a qualified electrician. If you rent, coordinate installation or replacement with the landlord or building manager and report a missing or defective alarm promptly.",
+            "If cooking triggers an alarm, first make sure there is no fire. For a known nuisance alarm, use the device’s hush function if available and ventilate as directed. If the problem recurs, consider a compliant location farther from cooking or steam in line with the instructions and local guidance. Never remove the battery or leave the alarm disabled."
+          ],
+          "bullets": [
+            "Check the mounting surface and the model’s instructions before drilling.",
+            "Measure the separation from cooking appliances; avoid steam and strong airflow.",
+            "Keep the alarm accessible for testing, cleaning and replacement.",
+            "Use a qualified electrician for hardwired installation."
+          ],
+          "image": {
+            "src": "/images/blog/smart_home_security.svg",
+            "alt": "Illustration of smart home security",
+            "caption": "When planning home devices, include accessible positions for regular alarm testing."
+          },
+          "sourceIds": [
+            "usfa",
+            "nfpa",
+            "psp"
+          ]
+        },
+        {
+          "id": "maintenance",
+          "heading": "What is the monthly smoke-alarm maintenance checklist?",
+          "answer": "Press the test button on every smoke alarm at least once a month, following its instructions. Investigate any silence or warning chirp immediately, clean the device as its manufacturer directs and record the next battery and whole-device replacement dates.",
+          "paragraphs": [
+            "Choose a recurring date and tell everyone in the home before testing. Press or hold the test button as the manual specifies and confirm that the alarm sounds. Where devices are interconnected, check the manufacturer’s procedure for confirming that the other alarms respond too. Make sure the warning can be noticed in sleeping areas; arrange suitable visual or vibrating alerts for a person who cannot reliably hear a standard alarm.",
+            "The test button is a routine operational check; it is not a reason to expose an alarm to flames, cigarette smoke or improvised test materials. Poland’s Interior Ministry warns against test methods other than those recommended in the device instructions. If a unit does not respond, check that it is correctly fitted and powered, follow the troubleshooting instructions and replace it promptly if it still fails. Restore coverage as soon as possible.",
+            "Clean on the schedule and with the method specified for your model. Dust and renovation debris can interfere with the device or cause unwanted alarms. Do not apply a cleaning method, liquid or compressed air unless the manufacturer permits it. If the instructions call for a temporary protective cover during dusty work, remove it immediately afterwards and test the alarm; a covered device cannot be relied on for normal protection.",
+            "Record the location, model, manufacture date, power type, replacement deadline and latest test result in a simple list. This helps when several alarms have different ages or battery types. Review the list after moving in, changing a room into a bedroom or completing renovation work."
+          ],
+          "bullets": [
+            "Monthly: test every unit and address failures.",
+            "As directed: clean and check for obstruction or damage.",
+            "After dusty work: remove any temporary cover and test.",
+            "Keep a record of warning signals, battery service and replacement dates."
+          ],
+          "sourceIds": [
+            "usfa",
+            "nfpa",
+            "cpsc",
+            "mswia",
+            "psp"
+          ]
+        },
+        {
+          "id": "replacement",
+          "heading": "When should batteries and the whole alarm be replaced?",
+          "answer": "Replace the entire alarm by the manufacturer’s deadline and sooner if it fails or signals end of life. The U.S. Fire Administration says to replace smoke alarms 10 years from manufacture. For replaceable 9-volt batteries and replaceable hardwired backup batteries, its general advice is at least yearly and promptly when low.",
+          "paragraphs": [
+            "Find the manufacture date on the unit and calculate the deadline from that date, not from the day you moved in. If the date is missing or unreadable, treat the device’s age as uncertain and arrange replacement rather than assuming it is recent. A manufacturer may specify an earlier replacement or a different service procedure for a particular model; follow the applicable instructions.",
+            "A sealed long-life battery is not a battery to pry out and replace. Follow the alarm’s instructions: NFPA advises replacing the entire sealed-battery alarm promptly when it chirps for low battery. For a device with a replaceable battery, use a battery specified by the manufacturer, fit it correctly and test the unit. Do not borrow the battery for another device.",
+            "A periodic chirp can indicate low power, a fault or end of life, depending on the model. Consult the manual to distinguish the signals, but do not ignore an unexplained chirp. If the warning continues after the prescribed remedy, replace the unit or contact the manufacturer. A sounding fire alarm requires a different response from a short maintenance chirp: if fire or smoke may be present, leave and call emergency services.",
+            "For a hardwired unit, avoid working on household wiring yourself unless qualified. Arrange a qualified electrician, retain protection while replacement is organized and test the new alarm after installation. Dispose of old units and batteries according to local collection rules and the manufacturer’s directions."
+          ],
+          "table": {
+            "headers": [
+              "Power arrangement",
+              "Routine action",
+              "When a warning sounds"
+            ],
+            "rows": [
+              [
+                "Replaceable battery",
+                "Test monthly; replace the battery as directed, at least yearly for the U.S. 9-volt example.",
+                "Identify the signal, replace the specified battery if low and test."
+              ],
+              [
+                "Sealed long-life battery",
+                "Test monthly; record the unit’s replacement deadline.",
+                "For a low-battery chirp, replace the whole unit."
+              ],
+              [
+                "Hardwired with replaceable backup",
+                "Test monthly; service the backup battery as instructed.",
+                "Follow the manual and use a qualified electrician when wiring work is needed."
+              ]
+            ]
+          },
+          "sourceIds": [
+            "usfa",
+            "nfpa",
+            "cpsc",
+            "mswia"
+          ]
+        },
+        {
+          "id": "response",
+          "heading": "How do alarms fit into an escape plan?",
+          "answer": "Treat a sounding smoke alarm as a reason to act immediately: get everyone outside, call emergency services from a safe place and do not go back inside until firefighters say it is safe. Agree on an escape plan and meeting place before an emergency.",
+          "paragraphs": [
+            "Interconnected alarms can make a warning easier to hear throughout a home: when one sounds, all sound. Check that the selected devices are compatible and follow their instructions for installation and testing. An internet notification or another home-security device is not a substitute for an audible local smoke alarm.",
+            "Walk through escape routes with everyone, including children and people who may need assistance. Agree who will help, where to meet outside and how to contact emergency services. Check that exits can be opened promptly. If a sleeping person may not hear a conventional alarm, plan and test appropriate alerting arrangements rather than assuming the sound will wake them.",
+            "Smoke alarms detect smoke; carbon monoxide requires an appropriate CO alarm or a combination device that explicitly provides both functions. Follow the separate instructions for each hazard, because suitable placement can differ. Review the plan when residents, sleeping rooms or the layout change, and contact the local fire service for practical advice where needed."
+          ],
+          "bullets": [
+            "Choose a meeting place outside and account for everyone there.",
+            "Plan assistance for children and anyone who needs help escaping.",
+            "Check both local alarm audibility and any accessibility devices.",
+            "Keep smoke and carbon monoxide protection appropriate to each hazard."
+          ],
+          "sourceIds": [
+            "usfa",
+            "cpsc",
+            "psp-fire"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Is one smoke alarm in the hallway enough?",
+          "answer": "Usually not under the U.S. Fire Administration’s recommended baseline. Install one inside every bedroom, outside each separate sleeping area and on every level, including the basement. Larger or divided layouts may need more."
+        },
+        {
+          "question": "Can I test an alarm with a candle or cigarette?",
+          "answer": "Use the test method specified in the manufacturer’s instructions, normally the test button. Poland’s Interior Ministry cautions against other methods because incorrect testing can damage a device."
+        },
+        {
+          "question": "What if the alarm keeps sounding while I cook?",
+          "answer": "First check for a real fire. If it is a confirmed nuisance alarm, use the hush function if available and ventilate as directed. Review placement if it recurs; do not remove the battery or disable the unit."
+        },
+        {
+          "question": "Does a smoke alarm also detect carbon monoxide?",
+          "answer": "Only if the device is explicitly designed and labelled for both hazards. Otherwise use a separate CO alarm and follow its own placement and maintenance instructions."
+        }
+      ],
+      "sources": [
+        {
+          "id": "usfa",
+          "title": "Smoke Alarms",
+          "publisher": "U.S. Fire Administration",
+          "url": "https://www.usfa.fema.gov/prevention/home-fires/prepare-for-fire/smoke-alarms/",
+          "accessedAt": "2026-12-08"
+        },
+        {
+          "id": "nfpa",
+          "title": "Installing and maintaining smoke alarms",
+          "publisher": "National Fire Protection Association",
+          "url": "https://www.nfpa.org/education-and-research/home-fire-safety/smoke-alarms/installing-and-maintaining-smoke-alarms",
+          "accessedAt": "2026-12-08"
+        },
+        {
+          "id": "cpsc",
+          "title": "Keep Warm and Safe This Winter: Tips for Using Generators, Furnaces and Space Heaters",
+          "publisher": "U.S. Consumer Product Safety Commission",
+          "url": "https://www.cpsc.gov/Newsroom/News-Releases/2026/Keep-Warm-and-Safe-This-Winter-Tips-for-Using-Generators-Furnaces-and-Space-Heaters",
+          "accessedAt": "2026-12-08"
+        },
+        {
+          "id": "psp",
+          "title": "Czy muszę konserwować autonomiczną czujkę dymu lub tlenku węgla?",
+          "publisher": "Komenda Główna Państwowej Straży Pożarnej",
+          "url": "https://www.gov.pl/web/kgpsp/czy-musze-konserwowac-autonomiczna-czujke-dymu-lub-tlenku-wegla",
+          "accessedAt": "2026-12-08"
+        },
+        {
+          "id": "mswia",
+          "title": "Bezpieczny sen z certyfikowaną ochroną",
+          "publisher": "Ministerstwo Spraw Wewnętrznych i Administracji",
+          "url": "https://www.gov.pl/web/mswia/bezpieczny-sen-z-certyfikowana-ochrona--dementujemy-nieprawdziwe-informacje-o-czujkach-dymu-i-tlenku-wegla",
+          "accessedAt": "2026-12-08"
+        },
+        {
+          "id": "psp-fire",
+          "title": "Jak działa czujka dymu?",
+          "publisher": "Komenda Powiatowa Państwowej Straży Pożarnej w Sierpcu",
+          "url": "https://www.gov.pl/web/kppsp-sierpc/jak-dziala-czujka-dymu-",
+          "accessedAt": "2026-12-08"
+        }
+      ]
+    },
+    "pl": {
+      "title": "Gdzie zamontować i jak utrzymywać domowe czujniki dymu",
+      "excerpt": "Plan rozmieszczenia czujek w poszczególnych pomieszczeniach oraz praktyczna lista testowania, czyszczenia i wymiany, oparta na polskich i amerykańskich zaleceniach przeciwpożarowych.",
+      "heroAlt": "Ocena bezpieczeństwa domu",
+      "quickAnswer": "Zamontuj czujkę dymu w każdej sypialni, przed każdą oddzielną strefą sypialną i na każdej kondygnacji, także w piwnicy. Umieść ją na suficie lub wysoko na ścianie zgodnie z instrukcją producenta. Testuj co miesiąc, reaguj na sygnały ostrzegawcze i wymieniaj urządzenie w terminie; amerykańskie wytyczne wskazują 10 lat od produkcji.",
+      "keyTakeaways": [
+        "Przed zakupem rozrysuj sypialnie, strefy sypialne i wszystkie kondygnacje.",
+        "Według NFPA czujkę należy umieścić co najmniej 3 metry od urządzenia do gotowania; dokładne miejsce sprawdź w instrukcji.",
+        "Testuj każdą czujkę co miesiąc, czyść ją zgodnie z instrukcją i nie wyjmuj baterii, aby uciszyć fałszywy alarm.",
+        "Zapisz datę produkcji i termin wymiany; uszkodzone lub przeterminowane urządzenie niezwłocznie zastąp sprawnym.",
+        "Tam, gdzie to możliwe, stosuj czujki współpracujące ze sobą, przygotuj plan ewakuacji i sprawdź lokalne wymagania."
+      ],
+      "methodology": "Redakcja Security Mood przeanalizowała wskazaną stronę amerykańskiej US Fire Administration, zalecenia NFPA i amerykańskiej Komisji ds. Bezpieczeństwa Produktów Konsumenckich oraz materiały Państwowej Straży Pożarnej i MSWiA dostępne 8 grudnia 2026 r. Amerykańskie zalecenia rozmieszczenia oznaczamy jako takie; lokalne przepisy i instrukcja konkretnego urządzenia mogą się różnić. Jest to przegląd źródeł, a nie test produktów, oględziny domu ani zamiennik lokalnej porady przeciwpożarowej.",
+      "sections": [
+        {
+          "id": "room-by-room",
+          "heading": "Gdzie umieścić czujki w poszczególnych pomieszczeniach i na kondygnacjach?",
+          "answer": "Praktyczny punkt wyjścia według amerykańskich zaleceń to czujka w każdej sypialni, przed każdą oddzielną strefą sypialną i na każdej kondygnacji, również w piwnicy. Na piętrze bez sypialni NFPA zaleca urządzenie w pomieszczeniu dziennym lub przy schodach prowadzących wyżej, ewentualnie w obu miejscach.",
+          "paragraphs": [
+            "Zacznij od prostego planu domu. Zaznacz każdą sypialnię, grupy pomieszczeń do spania, wszystkie piętra i piwnicę. Uwzględnij czujkę wewnątrz każdej sypialni oraz kolejną poza każdą oddzielną strefą sypialną. Sama czujka w korytarzu nie spełnia zalecenia dotyczącego urządzenia w sypialni. Jeżeli sypialnie znajdują się w osobnych skrzydłach domu, może być potrzebnych kilka czujek w korytarzach.",
+            "Przykładowo w dwukondygnacyjnym domu z dwiema sypialniami przy jednym korytarzu na piętrze zaplanuj czujkę w każdej z nich oraz jedną przed nimi, a także ochronę na parterze i w piwnicy, jeśli istnieje. To przykład planowania, a nie uniwersalna liczba urządzeń. Większy dom, długie korytarze lub nietypowy układ mogą wymagać dodatkowych czujek.",
+            "W piwnicy NFPA wskazuje sufit przy dolnym końcu schodów prowadzących na wyższy poziom. Na kondygnacji bez sypialni rozważ salon albo miejsce w pobliżu schodów, a w razie potrzeby oba. Czujka powinna znajdować się w miejscu odpowiednim do wykrycia dymu i słyszalnym dla domowników. Zamknięte drzwi sypialni są jednym z powodów, dla których zaleca się urządzenia zarówno wewnątrz, jak i poza nią.",
+            "W Polsce Państwowa Straż Pożarna przypomina o montażu zgodnym z instrukcją producenta. Amerykański schemat można wykorzystać jako ostrożny punkt wyjścia, lecz sam w sobie nie określa polskiego minimum prawnego. W razie wątpliwości zapytaj lokalną jednostkę straży pożarnej lub zarządcę budynku o wymagania dotyczące konkretnego lokalu."
+          ],
+          "bullets": [
+            "Sypialnie: czujka w każdym pomieszczeniu używanym do spania.",
+            "Strefy sypialne: czujka przed każdą oddzielną grupą sypialni.",
+            "Kondygnacje: uwzględnij piwnicę i piętra bez sypialni.",
+            "Piwnica: rozważ sufit przy dolnym końcu schodów, zgodnie z instrukcją.",
+            "Duży lub nietypowy dom: sprawdź potrzebę dodatkowych urządzeń."
+          ],
+          "table": {
+            "headers": [
+              "Miejsce",
+              "Punkt planowania",
+              "Co sprawdzić przed montażem"
+            ],
+            "rows": [
+              [
+                "Sypialnia",
+                "Wewnątrz każdej sypialni",
+                "Dopuszczone położenie na suficie lub wysoko na ścianie."
+              ],
+              [
+                "Korytarz przy sypialniach",
+                "Przed każdą oddzielną strefą sypialną",
+                "Oddzielne skrzydła mogą wymagać osobnych czujek."
+              ],
+              [
+                "Piętro bez sypialni",
+                "Salon lub okolica schodów, ewentualnie oba miejsca",
+                "Uwzględnij każdą kondygnację w planie."
+              ],
+              [
+                "Piwnica",
+                "Sufit przy dolnym końcu schodów",
+                "Sprawdź dopuszczalne warunki pracy urządzenia."
+              ]
+            ]
+          },
+          "image": {
+            "src": "/images/blog/renter_security_upgrades.png",
+            "alt": "Ilustracja dotycząca ulepszeń bezpieczeństwa domu",
+            "caption": "Przegląd domu pomieszczenie po pomieszczeniu może obejmować zarówno czujki, jak i zabezpieczenie wejść."
+          },
+          "sourceIds": [
+            "usfa",
+            "nfpa",
+            "psp"
+          ]
+        },
+        {
+          "id": "mounting",
+          "heading": "Jak wybrać miejsce i ograniczyć fałszywe alarmy?",
+          "answer": "Zamontuj czujkę na suficie lub wysoko na ścianie, zgodnie z instrukcją danego modelu. NFPA zaleca co najmniej 3 metry odległości od urządzenia do gotowania, a przy montażu na ścianie umieszczenie górnej krawędzi czujki nie dalej niż 30 centymetrów od sufitu.",
+          "paragraphs": [
+            "Przed wierceniem przeczytaj instrukcję konkretnego modelu. Sprawdź przeszkody, ruch powietrza oraz dopuszczalną temperaturę i wilgotność. Unikaj miejsc, w których nawiew lub wentylator może zakłócać dopływ dymu do urządzenia. Para z łazienki i bliskość gotowania mogą powodować niepożądane alarmy. Celem jest zachowanie ochrony przy wyborze miejsca odpowiedniego dla czujki i mieszkania.",
+            "Przy suficie skośnym NFPA zaleca montaż w odległości do około 0,9 metra od szczytu, ale nie w najwyższych 10 centymetrach. Nadal obowiązują instrukcja producenta i właściwe lokalne zasady, zwłaszcza gdy belki, nietypowy strop albo długi korytarz utrudniają wybór miejsca. Jeśli trudno pogodzić wymagania z układem domu, skonsultuj rozmieszczenie ze specjalistą ochrony przeciwpożarowej.",
+            "Nie maluj czujki ani nie zasłaniaj jej otworów. Według US Fire Administration urządzenia podłączane na stałe do instalacji elektrycznej powinien montować wykwalifikowany elektryk. W wynajmowanym mieszkaniu uzgodnij montaż lub wymianę z właścicielem albo zarządcą i szybko zgłoś brakującą lub niesprawną czujkę.",
+            "Jeśli urządzenie uruchamia się podczas gotowania, najpierw upewnij się, że nie ma pożaru. Przy rozpoznanym fałszywym alarmie użyj funkcji wyciszenia, jeśli jest dostępna, i przewietrz pomieszczenie zgodnie z instrukcją. Gdy problem się powtarza, rozważ dopuszczalne miejsce dalej od gotowania lub pary. Nigdy nie usuwaj baterii i nie pozostawiaj wyłączonej czujki."
+          ],
+          "bullets": [
+            "Przed montażem sprawdź podłoże i instrukcję urządzenia.",
+            "Zmierz odległość od urządzeń do gotowania; unikaj pary i silnego nawiewu.",
+            "Zapewnij dostęp do przycisku testowego oraz możliwość czyszczenia i wymiany.",
+            "Montaż przewodowy powierz wykwalifikowanemu elektrykowi."
+          ],
+          "image": {
+            "src": "/images/blog/smart_home_security.svg",
+            "alt": "Ilustracja inteligentnych zabezpieczeń domu",
+            "caption": "Planując urządzenia domowe, uwzględnij dostęp do czujek potrzebny do regularnych testów."
+          },
+          "sourceIds": [
+            "usfa",
+            "nfpa",
+            "psp"
+          ]
+        },
+        {
+          "id": "maintenance",
+          "heading": "Jak wygląda miesięczna kontrola czujek dymu?",
+          "answer": "Co najmniej raz w miesiącu naciśnij przycisk testowy każdej czujki zgodnie z jej instrukcją. Niezwłocznie sprawdź brak sygnału lub ostrzegawcze piknięcia, czyść urządzenie metodą wskazaną przez producenta i zapisz termin wymiany baterii oraz całej czujki.",
+          "paragraphs": [
+            "Wybierz stały dzień miesiąca i uprzedź domowników o teście. Naciśnij lub przytrzymaj przycisk tak, jak przewiduje instrukcja, i potwierdź, że syrena działa. W systemie połączonych czujek sprawdź według instrukcji producenta, czy reagują również pozostałe urządzenia. Upewnij się, że ostrzeżenie można zauważyć w sypialniach; osobie niesłyszącej standardowego alarmu zapewnij odpowiednią sygnalizację świetlną lub wibracyjną.",
+            "Przycisk testowy służy do rutynowego sprawdzenia działania. Nie oznacza to, że należy wystawiać czujkę na działanie płomienia, dymu papierosowego lub innych improwizowanych środków. MSWiA przestrzega przed metodami testowania niezalecanymi w instrukcji, ponieważ mogą uszkodzić urządzenie. Jeśli czujka nie reaguje, sprawdź jej zamocowanie i zasilanie, wykonaj czynności opisane w instrukcji i wymień ją niezwłocznie, jeżeli nadal nie działa.",
+            "Czyść urządzenie w terminach i w sposób wskazany dla danego modelu. Kurz i pył remontowy mogą zakłócać pracę lub powodować niepożądane alarmy. Nie używaj płynów, sprężonego powietrza ani innej metody, jeśli producent jej nie dopuszcza. Jeżeli podczas pylących prac instrukcja przewiduje tymczasową osłonę, zdejmij ją zaraz po zakończeniu prac i przetestuj czujkę. Zasłoniętego urządzenia nie można traktować jak normalnie działającej ochrony.",
+            "Prowadź prostą listę: miejsce montażu, model, data produkcji, rodzaj zasilania, termin wymiany i wynik ostatniego testu. To szczególnie przydatne, gdy urządzenia mają różny wiek lub różne baterie. Zaktualizuj wykaz po przeprowadzce, remoncie albo zmianie pomieszczenia w sypialnię. Brak lub awarię czujki zgłoś osobie odpowiedzialnej za lokal i przywróć ochronę możliwie szybko."
+          ],
+          "bullets": [
+            "Co miesiąc: przetestuj wszystkie czujki i usuń stwierdzone problemy.",
+            "Zgodnie z instrukcją: czyść obudowę i sprawdzaj uszkodzenia oraz przeszkody.",
+            "Po pylącym remoncie: zdejmij tymczasową osłonę i wykonaj test.",
+            "Zapisuj sygnały ostrzegawcze, wymiany baterii i terminy wymiany urządzeń."
+          ],
+          "sourceIds": [
+            "usfa",
+            "nfpa",
+            "cpsc",
+            "mswia",
+            "psp"
+          ]
+        },
+        {
+          "id": "replacement",
+          "heading": "Kiedy wymienić baterię, a kiedy całą czujkę?",
+          "answer": "Wymień całą czujkę najpóźniej w terminie podanym przez producenta, a wcześniej w razie awarii lub sygnału końca eksploatacji. US Fire Administration wskazuje wymianę po 10 latach od produkcji. Dla wymiennych baterii 9 V i wymiennych baterii podtrzymujących podaje ogólną zasadę wymiany co najmniej raz w roku.",
+          "paragraphs": [
+            "Odszukaj datę produkcji na urządzeniu i licz termin od niej, a nie od dnia wprowadzenia się do mieszkania. Jeśli data jest nieczytelna albo jej brakuje, wiek czujki pozostaje niepewny: zaplanuj wymianę zamiast zakładać, że urządzenie jest nowe. Producent może przewidzieć wcześniejszą wymianę lub inny sposób obsługi konkretnego modelu. Przestrzegaj instrukcji mającej zastosowanie do posiadanej czujki.",
+            "Zapieczętowanej baterii długoterminowej nie należy samodzielnie wyjmować. Postępuj według instrukcji: NFPA zaleca niezwłoczną wymianę całej czujki z taką baterią, jeśli sygnalizuje ona niski poziom energii. W urządzeniu z baterią wymienną użyj modelu wskazanego przez producenta, zamontuj go prawidłowo i wykonaj test. Nie przekładaj baterii do innego sprzętu kosztem ochrony.",
+            "Krótkie, powtarzające się piknięcia mogą oznaczać niski poziom energii, usterkę albo koniec żywotności, zależnie od modelu. Sprawdź znaczenie sygnału w instrukcji, ale nie ignoruj go. Jeśli po wykonaniu zalecanych czynności ostrzeżenie nie ustaje, wymień urządzenie lub skontaktuj się z producentem. Pełny alarm pożarowy wymaga innej reakcji niż piknięcie serwisowe: gdy możliwy jest pożar lub dym, wyjdź i wezwij pomoc.",
+            "Przy czujce podłączonej na stałe nie wykonuj samodzielnie prac przy instalacji, jeśli nie masz odpowiednich kwalifikacji. Umów elektryka, zadbaj o ochronę na czas organizowania wymiany i przetestuj nowe urządzenie po montażu. Zużyte czujki oraz baterie oddaj zgodnie z lokalnymi zasadami zbiórki i wskazówkami producenta."
+          ],
+          "table": {
+            "headers": [
+              "Rodzaj zasilania",
+              "Rutynowe działanie",
+              "Reakcja na ostrzeżenie"
+            ],
+            "rows": [
+              [
+                "Bateria wymienna",
+                "Test co miesiąc; wymiana według instrukcji, a w amerykańskim przykładzie baterii 9 V co najmniej raz w roku.",
+                "Rozpoznaj sygnał, wymień właściwą baterię przy niskim poziomie energii i wykonaj test."
+              ],
+              [
+                "Zapieczętowana bateria długoterminowa",
+                "Test co miesiąc; zapisz termin wymiany czujki.",
+                "Przy sygnale niskiego poziomu energii wymień całe urządzenie."
+              ],
+              [
+                "Zasilanie przewodowe z wymienną baterią podtrzymującą",
+                "Test co miesiąc; obsługa baterii według instrukcji.",
+                "Postępuj według instrukcji; prace przy okablowaniu powierz elektrykowi."
+              ]
+            ]
+          },
+          "sourceIds": [
+            "usfa",
+            "nfpa",
+            "cpsc",
+            "mswia"
+          ]
+        },
+        {
+          "id": "response",
+          "heading": "Jak połączyć czujki z planem ewakuacji?",
+          "answer": "Uruchomienie czujki dymu wymaga natychmiastowej reakcji: wyprowadź wszystkich na zewnątrz, z bezpiecznego miejsca wezwij służby i nie wracaj do środka, dopóki strażacy nie uznają tego za bezpieczne. Plan wyjścia i miejsce spotkania ustal przed zagrożeniem.",
+          "paragraphs": [
+            "Połączone czujki mogą ułatwić usłyszenie ostrzeżenia w całym domu: uruchomienie jednej powoduje alarm pozostałych. Sprawdź zgodność wybranych urządzeń i przestrzegaj instrukcji montażu oraz testowania. Powiadomienie internetowe ani inne urządzenie zabezpieczające dom nie zastępuje miejscowego alarmu dźwiękowego czujki dymu.",
+            "Przejdź z domownikami planowane drogi wyjścia, uwzględniając dzieci i osoby potrzebujące pomocy. Ustalcie, kto komu pomaga, gdzie wszyscy spotkają się na zewnątrz i jak wezwiecie służby. Sprawdź, czy wyjścia można szybko otworzyć. Jeżeli osoba śpiąca może nie usłyszeć zwykłego alarmu, zaplanuj i przetestuj odpowiedni sposób ostrzegania zamiast zakładać, że syrena ją obudzi.",
+            "Czujka dymu wykrywa dym; do ostrzegania przed tlenkiem węgla potrzebna jest odpowiednia czujka czadu albo urządzenie zespolone wyraźnie przeznaczone do obu zagrożeń. Stosuj osobne instrukcje dla każdego rodzaju detekcji, ponieważ właściwe miejsca montażu mogą się różnić. Aktualizuj plan, gdy zmieniają się domownicy, sypialnie lub układ mieszkania. W razie potrzeby poproś lokalną straż pożarną o praktyczne wskazówki."
+          ],
+          "bullets": [
+            "Wyznacz miejsce zbiórki na zewnątrz i sprawdź tam obecność domowników.",
+            "Zaplanuj pomoc dzieciom i osobom, które mogą jej potrzebować podczas ewakuacji.",
+            "Sprawdź słyszalność oraz działanie urządzeń dostępnościowych.",
+            "Dobierz ochronę przed dymem i tlenkiem węgla do każdego z tych zagrożeń."
+          ],
+          "sourceIds": [
+            "usfa",
+            "cpsc",
+            "psp-fire"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Czy jedna czujka dymu w korytarzu wystarczy?",
+          "answer": "Zwykle nie według podstawowych zaleceń US Fire Administration. Zaleca ona czujkę w każdej sypialni, przed każdą oddzielną strefą sypialną i na każdej kondygnacji, również w piwnicy. Duży lub podzielony dom może wymagać większej liczby urządzeń."
+        },
+        {
+          "question": "Czy mogę sprawdzić czujkę świecą lub papierosem?",
+          "answer": "Stosuj metodę podaną w instrukcji producenta, zwykle przycisk testowy. MSWiA przestrzega przed innymi sposobami, ponieważ nieprawidłowy test może uszkodzić urządzenie."
+        },
+        {
+          "question": "Co zrobić, gdy czujka często uruchamia się podczas gotowania?",
+          "answer": "Najpierw sprawdź, czy nie ma pożaru. Jeśli to rozpoznany fałszywy alarm, użyj funkcji wyciszenia, o ile jest dostępna, i przewietrz pomieszczenie zgodnie z instrukcją. Przy powtarzającym się problemie sprawdź miejsce montażu; nie wyjmuj baterii."
+        },
+        {
+          "question": "Czy czujka dymu wykryje także czad?",
+          "answer": "Tylko wtedy, gdy jest wyraźnie przeznaczona i oznaczona do wykrywania obu zagrożeń. W przeciwnym razie użyj osobnej czujki tlenku węgla i przestrzegaj jej instrukcji montażu oraz konserwacji."
+        }
+      ],
+      "sources": [
+        {
+          "id": "usfa",
+          "title": "Smoke Alarms",
+          "publisher": "U.S. Fire Administration",
+          "url": "https://www.usfa.fema.gov/prevention/home-fires/prepare-for-fire/smoke-alarms/",
+          "accessedAt": "2026-12-08"
+        },
+        {
+          "id": "nfpa",
+          "title": "Installing and maintaining smoke alarms",
+          "publisher": "National Fire Protection Association",
+          "url": "https://www.nfpa.org/education-and-research/home-fire-safety/smoke-alarms/installing-and-maintaining-smoke-alarms",
+          "accessedAt": "2026-12-08"
+        },
+        {
+          "id": "cpsc",
+          "title": "Keep Warm and Safe This Winter: Tips for Using Generators, Furnaces and Space Heaters",
+          "publisher": "U.S. Consumer Product Safety Commission",
+          "url": "https://www.cpsc.gov/Newsroom/News-Releases/2026/Keep-Warm-and-Safe-This-Winter-Tips-for-Using-Generators-Furnaces-and-Space-Heaters",
+          "accessedAt": "2026-12-08"
+        },
+        {
+          "id": "psp",
+          "title": "Czy muszę konserwować autonomiczną czujkę dymu lub tlenku węgla?",
+          "publisher": "Komenda Główna Państwowej Straży Pożarnej",
+          "url": "https://www.gov.pl/web/kgpsp/czy-musze-konserwowac-autonomiczna-czujke-dymu-lub-tlenku-wegla",
+          "accessedAt": "2026-12-08"
+        },
+        {
+          "id": "mswia",
+          "title": "Bezpieczny sen z certyfikowaną ochroną",
+          "publisher": "Ministerstwo Spraw Wewnętrznych i Administracji",
+          "url": "https://www.gov.pl/web/mswia/bezpieczny-sen-z-certyfikowana-ochrona--dementujemy-nieprawdziwe-informacje-o-czujkach-dymu-i-tlenku-wegla",
+          "accessedAt": "2026-12-08"
+        },
+        {
+          "id": "psp-fire",
+          "title": "Jak działa czujka dymu?",
+          "publisher": "Komenda Powiatowa Państwowej Straży Pożarnej w Sierpcu",
+          "url": "https://www.gov.pl/web/kppsp-sierpc/jak-dziala-czujka-dymu-",
+          "accessedAt": "2026-12-08"
+        }
+      ]
+    }
+  }
+}
