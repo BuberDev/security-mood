@@ -1,0 +1,474 @@
+{
+  "version": 1,
+  "topicKey": "medical-device-power-outage-plan",
+  "slug": "medical-device-power-outage-plan",
+  "status": "published",
+  "categoryId": "emergency-prep",
+  "publishedAt": "2026-12-11",
+  "updatedAt": "2026-12-11",
+  "heroImage": "/images/blog/portable_power_station_guide.png",
+  "author": {
+    "name": "Security Mood Research Desk",
+    "role": {
+      "en": "Security and resilience editorial team",
+      "pl": "Redakcja bezpieczeństwa i odporności"
+    },
+    "credentials": {
+      "en": "Guidance reviewed against public-agency sources; no professional certification or product testing is implied.",
+      "pl": "Wskazówki zweryfikowane na podstawie źródeł instytucji publicznych; nie oznacza to posiadania certyfikatów zawodowych ani przeprowadzenia testów produktów."
+    }
+  },
+  "internalLinks": [
+    {
+      "href": "/blog",
+      "label": {
+        "en": "More preparedness guides",
+        "pl": "Więcej poradników o przygotowaniu"
+      }
+    },
+    {
+      "href": "/favorites",
+      "label": {
+        "en": "Your saved resources",
+        "pl": "Zapisane materiały"
+      }
+    },
+    {
+      "href": "/landing",
+      "label": {
+        "en": "Explore Security Mood",
+        "pl": "Poznaj Security Mood"
+      }
+    }
+  ],
+  "productIds": [
+    "portable-power-station",
+    "emergency-car-kit"
+  ],
+  "locales": {
+    "en": {
+      "title": "A power outage plan for home medical devices",
+      "excerpt": "Build a practical plan for backup electricity, clinician contact and relocation when a home medical device depends on power.",
+      "heroAlt": "Portable power station for emergency electricity",
+      "quickAnswer": "List every device that needs electricity, ask your clinician and equipment supplier for an approved backup and an action threshold, and keep contacts and instructions on paper. Confirm a powered destination and transport before an outage. If a life-sustaining device cannot operate or an emergency develops, contact emergency services immediately; do not wait for electricity to return.",
+      "keyTakeaways": [
+        "Make a separate plan for each device, including its power needs, supplies, alarms and approved alternatives.",
+        "Confirm compatibility and realistic runtime with the device manufacturer or supplier; a battery’s advertised capacity alone is not proof of safe operation.",
+        "Agree with a clinician on when to call, when to leave and what to do if the usual contact cannot be reached.",
+        "Arrange an accessible destination and transport before the outage, and leave with enough time to arrive safely.",
+        "Use fuel-powered generators outdoors only, away from buildings and openings, and check device settings after power returns."
+      ],
+      "methodology": "Security Mood reviewed the linked CDC, FDA, FEMA and U.S. Consumer Product Safety Commission materials available on 2026-12-11. The article translates their general preparedness guidance into an operational household checklist; relocation triggers and device settings must be agreed with the relevant clinician and supplier. Agency guidance is primarily U.S.-based, so local emergency numbers, services and electrical rules may differ. No device or backup-power product was tested.",
+      "sections": [
+        {
+          "id": "make-a-device-plan",
+          "heading": "Make a written plan for each device",
+          "answer": "Create a separate, accessible record for each electricity-dependent medical device and review it with your clinician and equipment supplier. Record what the device needs, how its backup works, whom to call and what to do if normal power cannot be restored. Keep a paper copy with the equipment and another with a trusted supporter.",
+          "paragraphs": [
+            "Begin with the device name, model, serial number, supplier and manufacturer contact details. Add its normal power source, approved accessories, charging instructions, consumables, alarm meanings and the location of the user manual. Include equipment that supports mobility or communication as well as treatment. FDA provides a dedicated outage-planning booklet and recommends completing one for each device.",
+            "Ask your care team which interruptions require immediate action and what alternatives are appropriate for your own circumstances. Write down their instructions in plain language, including any care that depends on water, connectivity or a caregiver. Record the date of the discussion and a way to reach the team outside normal hours. Do not invent a safe waiting period or change treatment settings yourself.",
+            "Keep a short medication and supply list, relevant prescriptions and essential contact numbers with the plan. Ask a pharmacist or clinician how to protect medicines that require controlled temperatures during an outage and during travel. Review the plan when equipment, treatment, contacts or living arrangements change; practice finding the instructions with anyone who may need to help."
+          ],
+          "bullets": [
+            "Identify the primary user, a backup helper and a contact outside the affected area.",
+            "Store a paper copy where it can be found without a phone or internet connection.",
+            "Ask the supplier what replacement supplies and service arrangements are available during an outage."
+          ],
+          "image": {
+            "src": "/images/blog/survival_kit_checklist.svg",
+            "alt": "Illustration of an emergency supplies checklist",
+            "caption": "Keep written device instructions and contact details with your emergency supplies."
+          },
+          "sourceIds": [
+            "fda-booklet",
+            "fda-tips",
+            "fema"
+          ]
+        },
+        {
+          "id": "backup-power",
+          "heading": "Choose and verify backup power",
+          "answer": "Use a backup power source only after the device manufacturer or supplier confirms that the specific device and accessories are compatible. Establish an expected operating time for your actual setup, keep the backup charged and maintained, and agree on a fallback if it fails or cannot be recharged.",
+          "paragraphs": [
+            "A built-in battery, manufacturer-approved external battery, portable power station and generator have different operating and maintenance requirements. Ask about the correct connector, electrical output, starting demand, alarms, charging and any restrictions on switching between sources. A household power bank or a socket that physically fits is not, by itself, evidence that the arrangement is suitable.",
+            "Ask the supplier how to determine runtime at your prescribed device settings and with any necessary accessories connected. Capacity labels do not account for every loss or operating condition, and batteries age. Record a conservative planning time agreed with the supplier, a recharge method and the point at which you must activate the next step. Do not rely on an unverified runtime calculation for a life-sustaining device.",
+            "Follow manufacturer instructions for charging, storage, inspection and any permitted practice. If an exercise could interrupt care, ask the clinical team how to conduct it safely. A portable power station can be useful for compatible equipment, but its presence does not guarantee uninterrupted operation, automatic switchover or medical-device compatibility."
+          ],
+          "bullets": [
+            "Label approved cables and adapters and keep the instructions together.",
+            "Check charge and condition on the schedule recommended by the manufacturer.",
+            "Keep a second plan for equipment failure, a longer outage or an inaccessible charging point."
+          ],
+          "table": {
+            "headers": [
+              "Option",
+              "What to confirm",
+              "Main limitation"
+            ],
+            "rows": [
+              [
+                "Device battery",
+                "Approved operating time, charging and alarm behavior",
+                "Runtime and condition depend on the specific battery and device."
+              ],
+              [
+                "Portable power station",
+                "Manufacturer or supplier approval, output, connectors and runtime",
+                "Compatibility and automatic switchover cannot be assumed."
+              ],
+              [
+                "Fuel-powered generator",
+                "Device compatibility, safe outdoor placement and electrical installation",
+                "Exhaust, fire and electrical hazards require careful management."
+              ],
+              [
+                "Powered destination",
+                "Access, suitable outlets, care support and transport",
+                "Availability can change during a widespread emergency."
+              ]
+            ]
+          },
+          "sourceIds": [
+            "cdc-power",
+            "fda-booklet",
+            "fda-tips"
+          ],
+          "productId": "portable-power-station"
+        },
+        {
+          "id": "communication-and-timing",
+          "heading": "Set communication and relocation triggers",
+          "answer": "Agree on specific call and departure triggers before an outage, using your clinician’s advice and the verified backup time. Contact the equipment supplier and utility about their emergency arrangements, but do not assume that registration guarantees priority restoration. If a life-sustaining device cannot operate, seek emergency help immediately.",
+          "paragraphs": [
+            "Ask your clinician what signs, device alarms or loss of support require an emergency call, and what to do if the usual clinician cannot be reached. Put those answers beside the relevant phone numbers. If an emergency is occurring, call your local emergency number—112 in Poland and much of Europe, or 911 in the United States—and say that an electricity-dependent medical device is involved.",
+            "Tell your electricity provider about the equipment and ask how to receive outage information, whether a medical-needs register exists and what it does and does not provide. Also ask local emergency management or the fire service about assistance and evacuation arrangements. These conversations are part of planning, not a promise of rapid restoration or transport.",
+            "Choose a departure trigger that leaves time for packing, assistance and travel before the clinician-approved margin is exhausted. An uncertain restoration estimate, inaccessible home, unsafe indoor temperature, unavailable caregiver or failed backup may require the next step sooner. Call your destination to confirm that it is open and can accommodate the person and equipment; if the plan cannot be carried out safely, contact emergency services."
+          ],
+          "bullets": [
+            "Keep a charged phone, a suitable charger and a paper contact list.",
+            "Assign one supporter to check in and another to arrange transport if the first is unavailable.",
+            "Record the time power failed, the backup status, calls made and the next decision time."
+          ],
+          "sourceIds": [
+            "fda-tips",
+            "fda-booklet",
+            "fema"
+          ]
+        },
+        {
+          "id": "relocation",
+          "heading": "Prepare an accessible destination and journey",
+          "answer": "Identify a powered destination and a backup location before an outage, then confirm that each can accommodate the person, the device and any required support. Plan accessible transport, pack essential equipment and leave according to the agreed trigger rather than waiting until the backup is exhausted.",
+          "paragraphs": [
+            "A relative’s home, care facility or emergency shelter may be an option only if it can meet the person’s needs. Ask about accessibility, a suitable electrical supply, space for equipment, assistance, pets or service animals where relevant, and the ability to remain there if the outage lasts. A public shelter should not be assumed to provide medical care or appropriate power for every device; verify its arrangements with the operator.",
+            "Prepare a compact travel set with the device, approved power accessories, instructions, medicines and supplies, identification, a contact list and any items needed for safe mobility or communication. Keep the list with the bag if some items must remain in daily use. Ask the clinician or supplier about transport and storage requirements for the actual equipment.",
+            "Name a driver and an alternate, establish how to transfer equipment and check routes and local emergency instructions before departure. If roads, weather or the person’s condition make the journey unsafe, seek help from emergency services rather than attempting an unsafe trip. Once there, tell a supporter where you are and confirm that the approved equipment is operating as directed."
+          ],
+          "bullets": [
+            "Destination and backup destination: addresses, contacts and accessibility details.",
+            "Transport: primary driver, alternate, vehicle access and equipment-loading assistance.",
+            "Departure: agreed trigger, estimated travel time and who confirms arrival."
+          ],
+          "image": {
+            "src": "/images/blog/emergency_vehicle_kit.svg",
+            "alt": "Illustration of an emergency vehicle kit",
+            "caption": "Include transport arrangements and essential supplies in the relocation plan."
+          },
+          "sourceIds": [
+            "fda-booklet",
+            "fema"
+          ],
+          "productId": "emergency-car-kit"
+        },
+        {
+          "id": "safe-operation-recovery",
+          "heading": "Operate safely and recover after power returns",
+          "answer": "Keep fuel-powered generators outdoors and away from buildings, use working carbon monoxide alarms, and keep electrical equipment dry. After power returns, check the device and its settings against the instructions and your care plan, recharge approved backups and resolve any damage or uncertainty with the supplier or clinician.",
+          "paragraphs": [
+            "CPSC advises operating portable generators outdoors at least 20 feet, or about 6 metres, from homes and buildings, with exhaust directed away from doors, windows and vents. Never operate one in a home, garage or other enclosed space. Follow the generator’s instructions and local electrical requirements; have a qualified electrician handle any connection to household wiring. Use battery-backed carbon monoxide alarms and follow their instructions.",
+            "If a carbon monoxide alarm sounds or poisoning is suspected, leave for fresh air immediately and call emergency services from outside. When oxygen is in use, FDA advises battery-powered lights rather than flames. Do not plug in a wet device or cord, and contact the supplier about equipment that is damaged or has been exposed to water.",
+            "When electricity returns, FDA advises checking whether device settings have changed. Follow the device instructions and contact the clinical team if the correct settings or operation are uncertain; do not independently alter prescribed therapy. Recharge and inspect backup equipment as directed, replace used supplies, record problems and update the plan. Ask the pharmacist or clinician about medicines exposed to temperatures outside their storage requirements."
+          ],
+          "bullets": [
+            "Confirm normal operation and alarms using the device instructions.",
+            "Replenish charged batteries, medicines and consumables as appropriate.",
+            "Review what delayed communication, transport or access and assign an owner to each improvement."
+          ],
+          "sourceIds": [
+            "cpsc",
+            "fda-tips",
+            "fema"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Can any portable power station run a medical device?",
+          "answer": "No. Ask the device manufacturer or supplier to confirm the exact power source, connections, operating time and switching behavior. Do not infer compatibility from a matching plug or a capacity label."
+        },
+        {
+          "question": "Will the electricity provider restore power to my home first?",
+          "answer": "Do not assume it will. Ask the provider whether it maintains a medical-needs register and what assistance or notification it offers, while keeping an independent backup and relocation plan."
+        },
+        {
+          "question": "When should I leave home?",
+          "answer": "Agree on a departure trigger with your clinician in advance. Allow for the verified backup time, packing, help and travel, and act sooner if the backup fails, the environment becomes unsafe or the destination may become inaccessible."
+        },
+        {
+          "question": "What if the device is needed to keep someone alive?",
+          "answer": "If a life-sustaining device cannot operate, seek emergency services immediately. Explain the device and power situation, follow the dispatcher’s instructions and use only the individualized alternatives already approved by the care team."
+        }
+      ],
+      "sources": [
+        {
+          "id": "cdc-power",
+          "title": "Power Sources",
+          "publisher": "Centers for Disease Control and Prevention",
+          "url": "https://www.cdc.gov/prepare-your-health/take-action/power-sources.html",
+          "publishedAt": "2024-04-18",
+          "accessedAt": "2026-12-11"
+        },
+        {
+          "id": "fda-booklet",
+          "title": "Home Use Devices: How to Prepare for and Handle Power Outages for Medical Devices that Require Electricity",
+          "publisher": "U.S. Food and Drug Administration",
+          "url": "https://www.fda.gov/media/80782/download",
+          "accessedAt": "2026-12-11"
+        },
+        {
+          "id": "fda-tips",
+          "title": "FDA Offers Tips about Medical Devices and Natural Disasters",
+          "publisher": "U.S. Food and Drug Administration",
+          "url": "https://www.fda.gov/medical-devices/emergency-situations-medical-devices/fda-offers-tips-about-medical-devices-and-natural-disasters",
+          "accessedAt": "2026-12-11"
+        },
+        {
+          "id": "fema",
+          "title": "Be Prepared for Any: Hazard Information Sheets",
+          "publisher": "Federal Emergency Management Agency",
+          "url": "https://www.ready.gov/sites/default/files/2025-02/fema_full-suite-hazard-info-sheets.pdf",
+          "accessedAt": "2026-12-11"
+        },
+        {
+          "id": "cpsc",
+          "title": "Carbon Monoxide Information Center",
+          "publisher": "U.S. Consumer Product Safety Commission",
+          "url": "https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Carbon-Monoxide-Information-Center",
+          "accessedAt": "2026-12-11"
+        }
+      ]
+    },
+    "pl": {
+      "title": "Plan na awarię prądu dla domowych urządzeń medycznych",
+      "excerpt": "Przygotuj plan zasilania awaryjnego, kontaktu z personelem medycznym i bezpiecznego przeniesienia się w inne miejsce.",
+      "heroAlt": "Przenośna stacja zasilania do wykorzystania podczas awarii prądu",
+      "quickAnswer": "Spisz urządzenia wymagające prądu i ustal z personelem medycznym oraz dostawcą sprzętu dopuszczalne zasilanie awaryjne i moment podjęcia działań. Zachowaj numery telefonów i instrukcje na papierze. Wcześniej wybierz miejsce z zasilaniem i transport. Jeśli urządzenie podtrzymujące życie nie może działać albo wystąpi nagły stan zagrożenia, natychmiast wezwij pomoc.",
+      "keyTakeaways": [
+        "Przygotuj osobny plan dla każdego urządzenia: uwzględnij zasilanie, materiały, alarmy i zatwierdzone rozwiązania zastępcze.",
+        "Zgodność oraz realny czas pracy potwierdź u producenta lub dostawcy; sama pojemność baterii nie dowodzi bezpiecznego działania.",
+        "Ustal z personelem medycznym, kiedy zadzwonić, kiedy wyjechać i co zrobić, gdy nie można uzyskać zwykłej pomocy.",
+        "Wcześniej zorganizuj dostępne miejsce docelowe i transport, tak aby wyjechać z odpowiednim zapasem czasu.",
+        "Agregat spalinowy uruchamiaj wyłącznie na zewnątrz, z dala od budynków i otworów, a po powrocie prądu sprawdź ustawienia urządzenia."
+      ],
+      "methodology": "Redakcja Security Mood przeanalizowała materiały CDC, FDA, FEMA i amerykańskiej Komisji ds. Bezpieczeństwa Produktów Konsumenckich dostępne 11 grudnia 2026 r. Ogólne zalecenia instytucji przełożono na praktyczną listę działań; progi przeniesienia i ustawienia sprzętu należy ustalić indywidualnie z personelem medycznym oraz dostawcą. Źródła dotyczą głównie USA, dlatego lokalne numery alarmowe, usługi i przepisy elektryczne mogą się różnić. Nie przeprowadzono testów urządzeń ani produktów zasilających.",
+      "sections": [
+        {
+          "id": "make-a-device-plan",
+          "heading": "Przygotuj pisemny plan dla każdego urządzenia",
+          "answer": "Dla każdego urządzenia medycznego zależnego od prądu przygotuj osobną, łatwo dostępną kartę i omów ją z personelem medycznym oraz dostawcą sprzętu. Zapisz wymagania urządzenia, sposób działania zasilania awaryjnego, kontakty i kolejne kroki na wypadek długiej przerwy. Papierową kopię umieść przy sprzęcie, a drugą przekaż zaufanej osobie.",
+          "paragraphs": [
+            "Zacznij od nazwy, modelu i numeru seryjnego oraz danych kontaktowych dostawcy i producenta. Dopisz zwykłe źródło zasilania, zatwierdzone akcesoria, sposób ładowania, materiały eksploatacyjne, znaczenie alarmów i miejsce przechowywania instrukcji. Uwzględnij również sprzęt wspierający poruszanie się lub komunikację. FDA udostępnia formularz planowania na wypadek awarii i zaleca osobny egzemplarz dla każdego urządzenia.",
+            "Zapytaj zespół prowadzący, jakie przerwy wymagają natychmiastowego działania i jakie rozwiązania zastępcze są odpowiednie w danej sytuacji. Zapisz odpowiedzi prostym językiem, uwzględniając opiekę zależną od wody, łączności lub pomocy opiekuna. Zanotuj datę rozmowy i sposób kontaktu poza zwykłymi godzinami pracy. Nie ustalaj samodzielnie bezpiecznego czasu oczekiwania ani nie zmieniaj ustawień terapii.",
+            "Do planu dołącz krótką listę leków i materiałów, istotne recepty oraz najważniejsze numery telefonów. Zapytaj farmaceutę lub personel medyczny, jak chronić leki wymagające określonej temperatury podczas awarii i podróży. Aktualizuj plan po zmianie sprzętu, leczenia, kontaktów lub warunków mieszkaniowych. Przećwicz odnalezienie instrukcji z osobami, które mogą pomagać."
+          ],
+          "bullets": [
+            "Wskaż główną osobę wspierającą, jej zastępcę i kontakt poza obszarem potencjalnej awarii.",
+            "Papierową kopię przechowuj w miejscu dostępnym bez telefonu i internetu.",
+            "Zapytaj dostawcę o dostępność zapasowych materiałów i serwisu podczas awarii."
+          ],
+          "image": {
+            "src": "/images/blog/survival_kit_checklist.svg",
+            "alt": "Ilustracja listy wyposażenia awaryjnego",
+            "caption": "Pisemne instrukcje urządzeń i numery kontaktowe przechowuj razem z wyposażeniem awaryjnym."
+          },
+          "sourceIds": [
+            "fda-booklet",
+            "fda-tips",
+            "fema"
+          ]
+        },
+        {
+          "id": "backup-power",
+          "heading": "Dobierz i sprawdź zasilanie awaryjne",
+          "answer": "Korzystaj ze źródła zasilania awaryjnego po potwierdzeniu przez producenta lub dostawcę zgodności konkretnego urządzenia i akcesoriów. Ustal przewidywany czas działania rzeczywistego zestawu, dbaj o naładowanie i stan baterii oraz przygotuj kolejny wariant na wypadek awarii lub braku możliwości ładowania.",
+          "paragraphs": [
+            "Bateria wbudowana, zatwierdzona bateria zewnętrzna, przenośna stacja zasilania i agregat mają różne wymagania dotyczące użytkowania i konserwacji. Zapytaj o właściwe złącze, parametry wyjściowe, zapotrzebowanie przy uruchomieniu, alarmy, ładowanie i ograniczenia przy przełączaniu źródeł. Zwykły powerbank lub pasująca wtyczka same w sobie nie potwierdzają, że połączenie jest odpowiednie.",
+            "Poproś dostawcę o sposób określenia czasu pracy przy zaleconych ustawieniach i z podłączonymi niezbędnymi akcesoriami. Pojemność na etykiecie nie uwzględnia wszystkich strat ani warunków pracy, a baterie się zużywają. Zapisz ostrożny czas planistyczny ustalony z dostawcą, sposób ponownego ładowania i moment uruchomienia kolejnego etapu planu. W przypadku sprzętu podtrzymującego życie nie opieraj decyzji na niezweryfikowanym obliczeniu.",
+            "Przestrzegaj instrukcji producenta dotyczących ładowania, przechowywania, kontroli i dozwolonych ćwiczeń. Jeśli próba mogłaby przerwać opiekę, zapytaj zespół medyczny, jak przeprowadzić ją bezpiecznie. Przenośna stacja zasilania może być przydatna przy zgodnym sprzęcie, lecz jej posiadanie nie gwarantuje ciągłej pracy, automatycznego przełączenia ani zgodności z urządzeniem medycznym."
+          ],
+          "bullets": [
+            "Oznacz zatwierdzone przewody i adaptery oraz przechowuj je z instrukcją.",
+            "Sprawdzaj stan i poziom naładowania zgodnie z harmonogramem producenta.",
+            "Przygotuj drugi wariant na wypadek awarii sprzętu, dłuższej przerwy lub niedostępnego punktu ładowania."
+          ],
+          "table": {
+            "headers": [
+              "Rozwiązanie",
+              "Co potwierdzić",
+              "Główne ograniczenie"
+            ],
+            "rows": [
+              [
+                "Bateria urządzenia",
+                "Dopuszczalny czas pracy, ładowanie i działanie alarmów",
+                "Czas pracy i stan zależą od konkretnej baterii i urządzenia."
+              ],
+              [
+                "Przenośna stacja zasilania",
+                "Akceptację producenta lub dostawcy, parametry, złącza i czas pracy",
+                "Nie można zakładać zgodności ani automatycznego przełączenia."
+              ],
+              [
+                "Agregat spalinowy",
+                "Zgodność sprzętu, bezpieczne ustawienie na zewnątrz i instalację elektryczną",
+                "Spaliny oraz zagrożenia pożarowe i elektryczne wymagają szczególnej ostrożności."
+              ],
+              [
+                "Miejsce z zasilaniem",
+                "Dostępność, odpowiednie gniazda, wsparcie i transport",
+                "Dostępność może się zmienić podczas rozległej awarii."
+              ]
+            ]
+          },
+          "sourceIds": [
+            "cdc-power",
+            "fda-booklet",
+            "fda-tips"
+          ],
+          "productId": "portable-power-station"
+        },
+        {
+          "id": "communication-and-timing",
+          "heading": "Ustal zasady kontaktu i moment wyjazdu",
+          "answer": "Przed awarią uzgodnij konkretne sygnały do wykonania telefonu i wyjazdu, korzystając z zaleceń personelu medycznego oraz potwierdzonego czasu pracy baterii. Zapytaj dostawcę sprzętu i operatora sieci o procedury awaryjne, ale nie zakładaj, że zgłoszenie gwarantuje pierwszeństwo przywrócenia prądu. Jeśli sprzęt podtrzymujący życie nie może działać, natychmiast wezwij pomoc.",
+          "paragraphs": [
+            "Zapytaj personel medyczny, jakie objawy, alarmy lub utrata wsparcia wymagają pilnego wezwania pomocy oraz co zrobić, gdy zwykły kontakt jest niedostępny. Zapisz odpowiedzi obok właściwych numerów. W nagłym zagrożeniu zadzwoń pod lokalny numer alarmowy — 112 w Polsce i dużej części Europy albo 911 w USA — i powiedz o urządzeniu medycznym zależnym od prądu.",
+            "Poinformuj operatora sieci o sprzęcie i zapytaj, jak otrzymywać informacje o awarii, czy istnieje rejestr osób wymagających zasilania oraz co faktycznie zapewnia. Zapytaj również lokalne służby zarządzania kryzysowego lub straż pożarną o dostępne formy wsparcia i ewakuacji. Takie ustalenia pomagają planować, lecz nie są obietnicą szybkiej naprawy ani transportu.",
+            "Ustal moment wyjazdu z zapasem na spakowanie sprzętu, przyjazd osoby pomagającej i podróż, zanim wyczerpie się margines uzgodniony z personelem medycznym. Niepewny termin naprawy, niedostępne mieszkanie, niebezpieczna temperatura, brak opiekuna lub awaria baterii mogą wymagać wcześniejszego działania. Zadzwoń do miejsca docelowego i potwierdź, że przyjmie osobę oraz sprzęt. Jeśli planu nie da się bezpiecznie wykonać, skontaktuj się ze służbami ratunkowymi."
+          ],
+          "bullets": [
+            "Miej naładowany telefon, odpowiednią ładowarkę i papierową listę kontaktów.",
+            "Wyznacz osobę do regularnego kontaktu oraz zastępcę do zorganizowania transportu.",
+            "Zapisuj godzinę zaniku prądu, stan zasilania awaryjnego, wykonane telefony i porę kolejnej decyzji."
+          ],
+          "sourceIds": [
+            "fda-tips",
+            "fda-booklet",
+            "fema"
+          ]
+        },
+        {
+          "id": "relocation",
+          "heading": "Przygotuj dostępne miejsce i podróż",
+          "answer": "Przed awarią wybierz miejsce z zasilaniem oraz lokalizację zapasową i potwierdź, że każda z nich może przyjąć daną osobę, urządzenie i potrzebne wsparcie. Zaplanuj dostępny transport, przygotuj niezbędny sprzęt i wyjedź zgodnie z ustalonym progiem, zanim wyczerpie się zasilanie awaryjne.",
+          "paragraphs": [
+            "Dom bliskiej osoby, placówka opiekuńcza lub miejsce schronienia mogą być rozwiązaniem tylko wtedy, gdy odpowiadają potrzebom danej osoby. Zapytaj o dostępność architektoniczną, odpowiednie zasilanie, miejsce na sprzęt, pomoc, zwierzęta domowe lub asystujące, jeśli ma to znaczenie, oraz możliwość dłuższego pobytu. Nie zakładaj, że każde publiczne schronienie zapewni opiekę medyczną i odpowiednie zasilanie dla każdego urządzenia; sprawdź to u organizatora.",
+            "Przygotuj zestaw podróżny obejmujący urządzenie, zatwierdzone akcesoria zasilające, instrukcje, leki i materiały, dokument tożsamości, kontakty oraz potrzebne środki wspierające poruszanie się lub komunikację. Jeśli część rzeczy jest stale używana, przechowuj przy torbie listę tego, co trzeba dopakować. Zapytaj personel medyczny lub dostawcę o wymagania transportu i przechowywania konkretnego sprzętu.",
+            "Wyznacz kierowcę i zastępcę, ustal sposób przeniesienia urządzeń oraz przed wyjazdem sprawdź trasy i lokalne komunikaty. Jeżeli drogi, pogoda lub stan osoby uniemożliwiają bezpieczną podróż, zwróć się o pomoc do służb ratunkowych zamiast podejmować ryzykowną próbę. Po dotarciu poinformuj osobę wspierającą, gdzie jesteś, i potwierdź prawidłowe działanie zatwierdzonego sprzętu."
+          ],
+          "bullets": [
+            "Miejsce docelowe i zapasowe: adresy, kontakty i informacje o dostępności.",
+            "Transport: kierowca, zastępca, dostęp do pojazdu i pomoc przy załadunku.",
+            "Wyjazd: ustalony sygnał, przewidywany czas podróży i osoba potwierdzająca przybycie."
+          ],
+          "image": {
+            "src": "/images/blog/emergency_vehicle_kit.svg",
+            "alt": "Ilustracja samochodowego zestawu awaryjnego",
+            "caption": "Plan przeniesienia powinien obejmować transport i najważniejsze zapasy."
+          },
+          "sourceIds": [
+            "fda-booklet",
+            "fema"
+          ],
+          "productId": "emergency-car-kit"
+        },
+        {
+          "id": "safe-operation-recovery",
+          "heading": "Korzystaj bezpiecznie ze sprzętu i odtwórz gotowość",
+          "answer": "Agregat spalinowy ustawiaj na zewnątrz i z dala od budynków, używaj sprawnych czujników tlenku węgla oraz chroń urządzenia elektryczne przed wilgocią. Po powrocie prądu sprawdź działanie i ustawienia zgodnie z instrukcją oraz planem opieki, naładuj zatwierdzone baterie i skonsultuj uszkodzenia lub wątpliwości z dostawcą albo personelem medycznym.",
+          "paragraphs": [
+            "Amerykańska CPSC zaleca ustawienie przenośnego agregatu na zewnątrz, co najmniej 20 stóp, czyli około 6 metrów, od domów i budynków, z wylotem spalin skierowanym z dala od drzwi, okien i wentylacji. Nigdy nie uruchamiaj go w domu, garażu ani innym zamkniętym miejscu. Przestrzegaj instrukcji i lokalnych wymagań elektrycznych; podłączenie do instalacji domowej powierz wykwalifikowanemu elektrykowi. Stosuj czujniki tlenku węgla z podtrzymaniem bateryjnym zgodnie z ich instrukcjami.",
+            "Jeśli uruchomi się czujnik tlenku węgla lub podejrzewasz zatrucie, natychmiast wyjdź na świeże powietrze i stamtąd wezwij pomoc. Gdy używany jest tlen, FDA zaleca oświetlenie bateryjne zamiast otwartego ognia. Nie podłączaj mokrego urządzenia ani przewodu. W sprawie sprzętu uszkodzonego lub zalanego skontaktuj się z dostawcą.",
+            "Po przywróceniu prądu FDA zaleca sprawdzenie, czy ustawienia urządzenia się nie zmieniły. Postępuj zgodnie z instrukcją, a jeśli prawidłowe ustawienia lub działanie budzą wątpliwości, skontaktuj się z zespołem medycznym; nie zmieniaj samodzielnie zaleconej terapii. Naładuj i sprawdź zasilanie awaryjne zgodnie z zaleceniami, uzupełnij zapasy, zapisz problemy i popraw plan. Zapytaj farmaceutę lub personel medyczny o leki przechowywane poza wymaganym zakresem temperatur."
+          ],
+          "bullets": [
+            "Sprawdź normalne działanie i alarmy zgodnie z instrukcją urządzenia.",
+            "Uzupełnij naładowane baterie, leki i materiały eksploatacyjne stosownie do potrzeb.",
+            "Oceń opóźnienia w kontakcie, transporcie i dostępie oraz przypisz każdemu usprawnieniu odpowiedzialną osobę."
+          ],
+          "sourceIds": [
+            "cpsc",
+            "fda-tips",
+            "fema"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Czy każda przenośna stacja zasilania obsłuży urządzenie medyczne?",
+          "answer": "Nie. Poproś producenta lub dostawcę urządzenia o potwierdzenie konkretnego źródła zasilania, połączeń, czasu pracy i sposobu przełączania. Pasująca wtyczka lub pojemność na etykiecie nie dowodzą zgodności."
+        },
+        {
+          "question": "Czy operator sieci przywróci prąd w moim domu w pierwszej kolejności?",
+          "answer": "Nie należy tego zakładać. Zapytaj operatora o ewentualny rejestr osób wymagających zasilania i zakres oferowanych informacji lub pomocy, a jednocześnie zachowaj niezależny plan zasilania i przeniesienia."
+        },
+        {
+          "question": "Kiedy należy wyjechać z domu?",
+          "answer": "Uzgodnij próg wyjazdu z personelem medycznym przed awarią. Uwzględnij potwierdzony czas pracy baterii, pakowanie, pomoc i podróż. Działaj wcześniej, jeśli zawiedzie zasilanie, warunki staną się niebezpieczne lub miejsce docelowe może być niedostępne."
+        },
+        {
+          "question": "Co zrobić, jeśli urządzenie jest potrzebne do podtrzymywania życia?",
+          "answer": "Jeśli urządzenie podtrzymujące życie nie może działać, natychmiast wezwij służby ratunkowe. Wyjaśnij, jakiego sprzętu dotyczy awaria, stosuj się do wskazówek dyspozytora i korzystaj wyłącznie z rozwiązań wcześniej zatwierdzonych dla danej osoby przez zespół prowadzący."
+        }
+      ],
+      "sources": [
+        {
+          "id": "cdc-power",
+          "title": "Power Sources",
+          "publisher": "Centers for Disease Control and Prevention",
+          "url": "https://www.cdc.gov/prepare-your-health/take-action/power-sources.html",
+          "publishedAt": "2024-04-18",
+          "accessedAt": "2026-12-11"
+        },
+        {
+          "id": "fda-booklet",
+          "title": "Home Use Devices: How to Prepare for and Handle Power Outages for Medical Devices that Require Electricity",
+          "publisher": "U.S. Food and Drug Administration",
+          "url": "https://www.fda.gov/media/80782/download",
+          "accessedAt": "2026-12-11"
+        },
+        {
+          "id": "fda-tips",
+          "title": "FDA Offers Tips about Medical Devices and Natural Disasters",
+          "publisher": "U.S. Food and Drug Administration",
+          "url": "https://www.fda.gov/medical-devices/emergency-situations-medical-devices/fda-offers-tips-about-medical-devices-and-natural-disasters",
+          "accessedAt": "2026-12-11"
+        },
+        {
+          "id": "fema",
+          "title": "Be Prepared for Any: Hazard Information Sheets",
+          "publisher": "Federal Emergency Management Agency",
+          "url": "https://www.ready.gov/sites/default/files/2025-02/fema_full-suite-hazard-info-sheets.pdf",
+          "accessedAt": "2026-12-11"
+        },
+        {
+          "id": "cpsc",
+          "title": "Carbon Monoxide Information Center",
+          "publisher": "U.S. Consumer Product Safety Commission",
+          "url": "https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Carbon-Monoxide-Information-Center",
+          "accessedAt": "2026-12-11"
+        }
+      ]
+    }
+  }
+}
