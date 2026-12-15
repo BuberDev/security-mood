@@ -1,0 +1,531 @@
+{
+  "version": 1,
+  "topicKey": "lithium-ion-battery-charging-home-safety",
+  "slug": "lithium-ion-battery-charging-home-safety",
+  "status": "published",
+  "categoryId": "home-security",
+  "publishedAt": "2026-12-15",
+  "updatedAt": "2026-12-15",
+  "heroImage": "/images/blog/editorial/home-security-audit-hero.webp",
+  "author": {
+    "name": "Security Mood Research Desk",
+    "role": {
+      "en": "Security and resilience editorial team",
+      "pl": "Redakcja bezpieczeństwa i odporności"
+    },
+    "credentials": {
+      "en": "Guidance reviewed against public-agency sources; no product testing or professional certification is claimed.",
+      "pl": "Zalecenia zweryfikowane na podstawie źródeł instytucji publicznych; redakcja nie deklaruje przeprowadzenia testów produktów ani posiadania certyfikatów zawodowych."
+    }
+  },
+  "internalLinks": [
+    {
+      "href": "/blog",
+      "label": {
+        "en": "Explore home safety guides",
+        "pl": "Poznaj poradniki bezpieczeństwa domowego"
+      }
+    },
+    {
+      "href": "/favorites",
+      "label": {
+        "en": "View saved items",
+        "pl": "Zobacz zapisane produkty"
+      }
+    },
+    {
+      "href": "/landing",
+      "label": {
+        "en": "Explore Security Mood",
+        "pl": "Poznaj Security Mood"
+      }
+    }
+  ],
+  "productIds": [
+    "outdoor-security-camera"
+  ],
+  "locales": {
+    "en": {
+      "title": "Safer lithium-ion battery charging and storage at home",
+      "excerpt": "Choose a safer charging spot, recognize battery damage, prepare for a fire and find an appropriate route for recycling devices and batteries.",
+      "heroAlt": "Home security audit illustration",
+      "quickAnswer": "Charge lithium-ion devices while you are awake and nearby, using the supplied or manufacturer-approved charger on a clear, hard surface away from exits and combustible items. Stop using a battery that swells, leaks, smells unusual or overheats. If it smokes or burns, leave immediately and call emergency services. Recycle batteries through a suitable collection program.",
+      "keyTakeaways": [
+        "Choose a visible, uncluttered charging location away from bedding, heat and escape routes; disconnect when charging is complete.",
+        "For e-bikes and e-scooters, use the supplied charger and an approved replacement battery; do not charge while sleeping.",
+        "Treat swelling, leakage, unusual heat, odor or noises as warning signs. Stop use and seek product-specific advice.",
+        "Keep intact spare batteries cool, dry and protected from damage and short circuits; follow the product’s storage instructions.",
+        "Keep batteries and devices containing them out of ordinary trash and mixed recycling. Ask the collection provider how to handle damaged batteries."
+      ],
+      "methodology": "Security Mood Research Desk reviewed the linked U.S. Fire Administration, U.S. Consumer Product Safety Commission, U.S. Environmental Protection Agency and UK fire-service guidance available on 2026-12-15. We compared advice on charging, storage, warning signs and disposal, distinguishing micromobility-specific guidance from general advice. This is a practical synthesis, not a laboratory assessment or a substitute for the device manual, local collection rules or emergency responders’ instructions. Images are contextual home-security illustrations, not demonstrations of battery handling.",
+      "sections": [
+        {
+          "id": "charging-location",
+          "heading": "Where and when should you charge a device?",
+          "answer": "Charge on a hard, stable, clear surface where you can notice a problem, while you are awake and nearby. Keep the device and charger uncovered, away from combustible materials and clear of exits. Unplug when charging is complete and follow the device maker’s instructions.",
+          "paragraphs": [
+            "Choose a location before plugging in: a clear worktop is a more practical choice than a bed, sofa or carpet. Leave air around both the charger and device, and keep paper, clothing and other things that can burn away from the charging area. Avoid charging in a hallway, doorway or stairwell where a fire could obstruct the way out. A designated location also makes it easier to notice unusual heat, odor or sound.",
+            "Do not put a phone under a pillow, cover a laptop with bedding or leave a charging pack in a tightly enclosed space. Charge at a time when someone is awake and nearby, then disconnect once full. This is especially important for an e-bike, e-scooter or hoverboard: the U.S. Consumer Product Safety Commission specifically says to remain present during charging and never charge these products while sleeping.",
+            "The U.S. Fire Administration recommends room-temperature storage when possible and says not to charge below 0°C or above 40°C. The manufacturer may specify a narrower range or additional conditions; follow those instructions. After a device has been exposed to cold or heat, allow it to return to an appropriate temperature before charging, following the manual. Do not use a hot car or direct sun as a storage location.",
+            "Check that smoke alarms are installed and maintained according to local fire-service guidance, including near relevant sleeping areas and charging spaces. An alarm supports an escape plan; it does not make an unsafe charging location safe. Agree on two ways out where possible, and keep doors and routes usable."
+          ],
+          "bullets": [
+            "Before charging: inspect the device and cable, clear the surface and identify the exit.",
+            "During charging: remain awake and nearby; leave the device and charger uncovered.",
+            "After charging: disconnect and put the device in its normal safe storage place."
+          ],
+          "image": {
+            "src": "/images/blog/editorial/home-security-audit-door-inspection.webp",
+            "alt": "Home entryway security inspection",
+            "caption": "Include clear exits in your home safety check when choosing a charging location."
+          },
+          "sourceIds": [
+            "usfa",
+            "wales",
+            "cpsc"
+          ]
+        },
+        {
+          "id": "charger-and-device",
+          "heading": "How do you choose a charger and battery?",
+          "answer": "Use the charger supplied with the device or a replacement the device manufacturer explicitly approves for that model. For micromobility products, CPSC advises using the supplied charger and approved replacement battery packs. A plug that fits or a seller’s claim that a charger is universal does not establish compatibility.",
+          "paragraphs": [
+            "Start with the exact device model and the manufacturer’s instructions. Buy replacement chargers and batteries from the manufacturer or a trustworthy supplier, and check that the replacement is intended for that product. For an e-bike or scooter, do not substitute a charger merely because its connector fits. CPSC has warned that chargers marketed as universal can be incompatible with some batteries and cause fires.",
+            "CPSC also recommends micromobility products designed, manufactured and certified to applicable consensus safety standards. Check the product and manufacturer information for the relevant independent certification and verify it with the certifier when practical. A mark or certification reduces uncertainty about the product assessed; it does not prove that a damaged battery, counterfeit item or incompatible combination is safe.",
+            "Do not use a pack modified by unqualified personnel or one assembled from repurposed or used cells in a micromobility device. If a cable is damaged, a connector is loose or the casing is cracked, stop using that component and ask the manufacturer or a qualified service provider about replacement. Do not improvise a repair or open a sealed pack.",
+            "Keep the model number and purchase information so that you can check manufacturer safety notices and follow an applicable recall. If a notice instructs you to stop using a product, follow the remedy and handling instructions rather than continuing to charge it while waiting for a replacement."
+          ],
+          "table": {
+            "headers": [
+              "Situation",
+              "Decision"
+            ],
+            "rows": [
+              [
+                "Original charger is available and undamaged",
+                "Use it according to the device instructions."
+              ],
+              [
+                "A replacement charger is needed",
+                "Confirm approval for the exact model with the manufacturer."
+              ],
+              [
+                "A universal charger has a matching plug",
+                "Do not assume compatibility; check the manufacturer’s instructions."
+              ],
+              [
+                "An e-bike battery has been modified or contains repurposed cells",
+                "Do not use it; seek an approved replacement or qualified assessment."
+              ]
+            ]
+          },
+          "sourceIds": [
+            "cpsc",
+            "cpsc-warning",
+            "lfb"
+          ]
+        },
+        {
+          "id": "storage",
+          "heading": "How should spare batteries and devices be stored?",
+          "answer": "Store intact lithium-ion batteries in a cool, dry place, preferably at room temperature, away from direct sun, heat and combustible materials. Protect them from crushing, puncture and moisture, and keep exposed contacts from touching metal or other battery terminals. Follow the manufacturer’s instructions for the particular device.",
+          "paragraphs": [
+            "A storage place should protect a battery from being knocked off a shelf or compressed under other items. Keep spare packs away from children and pets, and do not leave them in a hot vehicle. If a battery has removable protective covers, use them as directed. Place loose batteries separately so keys, coins, tools or other terminals cannot bridge their contacts.",
+            "Check the manufacturer’s instructions before putting a device away for a long period: recommended charge level, inspection interval and temperature can differ between products. Avoid inventing a universal percentage or charging schedule. If the battery is built in, do not force the case open to remove it. A device that has been stored for a long time should be inspected for swelling, leakage, damaged casing or other changes before it is put back into service.",
+            "Storage and charging are separate decisions. A cupboard convenient for storing an unplugged device may be unsuitable for charging if it is enclosed or full of combustible material. Likewise, a container sold as a safe or security box should not be assumed to provide battery-fire protection. Check the manufacturer’s instructions and any applicable fire-safety guidance before choosing specialized storage.",
+            "For a removable battery, use the maker’s procedure to disconnect and store it; do not pull on wires or expose internal cells. If you are unsure whether a pack is damaged, leave it unused and ask the manufacturer for advice. Keep the route out of the room clear even when devices are not charging."
+          ],
+          "bullets": [
+            "Protect contacts from metal and other battery contacts.",
+            "Keep batteries dry, out of direct sun and away from sources of heat.",
+            "Inspect stored devices before reuse and follow device-specific long-term storage instructions."
+          ],
+          "image": {
+            "src": "/images/blog/editorial/home-security-audit-window-camera.webp",
+            "alt": "Home window and camera security illustration",
+            "caption": "A broader home safety review can include where rechargeable devices are stored."
+          },
+          "sourceIds": [
+            "usfa",
+            "epa",
+            "lfb"
+          ]
+        },
+        {
+          "id": "damage-and-fire",
+          "heading": "What should you do if a battery is damaged or starts smoking?",
+          "answer": "Stop using and charging a battery that swells, leaks, becomes unusually hot, changes color, smells strange or makes unusual noises. If it is smoking, burning or presents an immediate fire threat, get everyone out, close the door behind you if possible, and call emergency services from outside. Do not return inside.",
+          "paragraphs": [
+            "A swollen case, a screen lifting away from a phone, a leaking pack, hissing, an unusual smell or excessive heat are reasons to stop. If there is no immediate danger and it is safe to do so, stop charging and turn the device off. Do not squeeze, puncture, dismantle or attempt to repair the battery. Contact the manufacturer, retailer or a qualified technician for product-specific instructions.",
+            "A battery may be damaged after a hard impact, crushing or water exposure even if you cannot see a fault. Do not assume it is safe to recharge simply because it still switches on. Ask the maker or a qualified service provider how to assess it, particularly for a large removable pack.",
+            "For a swollen battery without an imminent fire threat, EPA advises contacting the manufacturer, retailer or local waste program about safe management and keeping the device in a safe location away from combustible materials until the correct disposal route is known. Ask for instructions before moving or packaging a damaged item. Do not place it in an ordinary public battery collection bin without checking whether the operator accepts damaged batteries.",
+            "If smoke, flames or rapidly increasing heat create immediate danger, prioritize escape over unplugging, moving the device or fighting the fire. Call the local emergency number once outside: 911 in the United States or 112 in Poland and across the EU. Tell responders that a lithium-ion battery is involved if known. Follow their instructions, and do not re-enter until they say it is safe."
+          ],
+          "table": {
+            "headers": [
+              "Observed condition",
+              "Practical response"
+            ],
+            "rows": [
+              [
+                "Intact device, no warning signs",
+                "Charge and store according to the manufacturer’s instructions."
+              ],
+              [
+                "Swelling, leakage, unusual smell, noise or heat",
+                "Stop use; if safe, disconnect and switch off; seek specific handling advice."
+              ],
+              [
+                "Smoke, flames or immediate danger",
+                "Leave, call emergency services from outside and stay out."
+              ]
+            ]
+          },
+          "sourceIds": [
+            "usfa",
+            "epa",
+            "lfb"
+          ]
+        },
+        {
+          "id": "disposal",
+          "heading": "Where should used lithium-ion batteries go?",
+          "answer": "Take used lithium-ion batteries and devices containing them to a collection program that accepts that battery or device. Do not put them in household trash or ordinary mixed recycling. For a damaged, swollen or large battery, contact the collector or manufacturer first and follow its specific handling instructions.",
+          "paragraphs": [
+            "Batteries can be crushed during ordinary waste collection and sorting, creating a fire hazard. The recycling symbol on a battery does not mean it belongs in the household recycling bin. In the United States, EPA recommends a dedicated battery recycler or household hazardous-waste collection point. Local acceptance rules differ, so confirm the location, battery type, size limits and opening hours before traveling.",
+            "In Poland, check your municipality’s instructions for the local selective municipal waste collection point, known as a PSZOK, or an appropriate retailer take-back service. Ask whether it accepts the particular battery or complete device and whether damaged packs need a special arrangement. Rules and facilities differ by locality; the U.S. collection examples in the sources are not a promise of availability in Poland.",
+            "For an intact, easily removable battery, EPA recommends covering exposed terminals with nonconductive tape or placing each battery in a separate plastic bag to prevent contact with metal or another battery. Follow the receiving facility’s instructions as well. Protect the battery from being crushed during transport. If a battery is built into a device and is not designed for easy removal, take the complete device to an electronics collection service that accepts it; do not pry it out.",
+            "A damaged or swollen battery needs individual advice. Tell the collector what happened and describe any heat, leakage or swelling before you transport it. Do not mail it, put it in a shared drop box or cover signs of damage unless the responsible service has instructed you how to proceed. For a battery presenting an immediate fire threat, leave the area and call emergency services instead of arranging a routine drop-off."
+          ],
+          "bullets": [
+            "Identify the device and, if visible, the battery chemistry.",
+            "Confirm that the chosen collection point accepts the item and its condition.",
+            "For intact loose batteries, isolate terminals and protect each battery from damage in transit.",
+            "Ask for specialist instructions for swollen, leaking, hot or large packs."
+          ],
+          "sourceIds": [
+            "epa",
+            "epa-household",
+            "wales"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Can I charge my phone overnight?",
+          "answer": "A safer routine is to charge while awake and nearby, on a clear hard surface, and unplug when full. UK fire-service guidance advises against overnight charging. CPSC explicitly says never to charge micromobility devices while sleeping."
+        },
+        {
+          "question": "Is a battery safe if it only feels warm?",
+          "answer": "Some warmth can occur during normal operation, but excessive or unusual heat is a warning sign. Stop charging or using the device if its temperature concerns you, and consult the manufacturer. If there is smoke or an immediate fire threat, leave and call emergency services."
+        },
+        {
+          "question": "Can I use a charger from another device if the plug fits?",
+          "answer": "A matching connector alone does not establish compatibility. Use the supplied charger or a replacement explicitly approved for the exact device. This is particularly important for e-bike and scooter battery packs."
+        },
+        {
+          "question": "Should I remove a swollen battery from my laptop?",
+          "answer": "Do not open the case or attempt to remove a swollen built-in battery yourself. If safe, stop charging and turn the device off; contact the manufacturer or a qualified technician. If fire seems imminent, leave and call emergency services."
+        },
+        {
+          "question": "Can a battery go into the recycling bin if it has a recycling symbol?",
+          "answer": "No. EPA says the symbol does not mean a lithium-ion battery belongs in ordinary household recycling. Use a collection service that accepts the battery or device, and ask separately about damaged items."
+        }
+      ],
+      "sources": [
+        {
+          "id": "usfa",
+          "title": "Battery Fire Safety",
+          "publisher": "U.S. Fire Administration",
+          "url": "https://www.usfa.fema.gov/prevention/home-fires/prevent-fires/batteries/",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "id": "cpsc",
+          "title": "Micromobility Battery Charging Safety",
+          "publisher": "U.S. Consumer Product Safety Commission",
+          "url": "https://www.cpsc.gov/node/65775",
+          "publishedAt": "2025-09-04",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "id": "cpsc-warning",
+          "title": "CPSC Warns Consumers to Immediately Stop Using SafPow and AMPOWSURE Battery Chargers",
+          "publisher": "U.S. Consumer Product Safety Commission",
+          "url": "https://www.cpsc.gov/Warnings/2024/CPSC-Warns-Consumers-to-Immediately-Stop-Using-SafPow-and-AMPOWSURE-Battery-Chargers-Sold-on-Amazon-com-Due-to-Fire-and-Burn-Hazards-Risk-of-Serious-Injury-and-Death",
+          "publishedAt": "2024-09-05",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "id": "epa",
+          "title": "Frequent Questions on Lithium-Ion Batteries",
+          "publisher": "U.S. Environmental Protection Agency",
+          "url": "https://www.epa.gov/recycle/frequent-questions-lithium-ion-batteries",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "id": "epa-household",
+          "title": "Used Household Batteries",
+          "publisher": "U.S. Environmental Protection Agency",
+          "url": "https://www.epa.gov/recycle/used-household-batteries",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "id": "lfb",
+          "title": "Chargers, batteries and fire safety",
+          "publisher": "London Fire Brigade",
+          "url": "https://www.london-fire.gov.uk/safety/the-home/electrical-items/batteries-and-chargers/",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "id": "wales",
+          "title": "Lithium Battery Fire Safety",
+          "publisher": "Mid and West Wales Fire and Rescue Service",
+          "url": "https://mawwfire.gov.uk/eng/your-safety/in-your-home/lithium-battery-fire-safety/",
+          "accessedAt": "2026-12-15"
+        }
+      ]
+    },
+    "pl": {
+      "title": "Bezpieczniejsze ładowanie i przechowywanie urządzeń z akumulatorami litowo-jonowymi",
+      "excerpt": "Wybierz bezpieczniejsze miejsce ładowania, rozpoznaj uszkodzenie akumulatora, przygotuj plan ewakuacji i sprawdź, gdzie oddać zużyty sprzęt.",
+      "heroAlt": "Ilustracja przeglądu bezpieczeństwa domu",
+      "quickAnswer": "Ładuj urządzenia z akumulatorami litowo-jonowymi, gdy nie śpisz i jesteś w pobliżu. Używaj dołączonej lub zatwierdzonej ładowarki, a sprzęt ustaw na czystej, twardej powierzchni, z dala od materiałów palnych i wyjść. Przy spuchnięciu, wycieku lub nietypowym przegrzewaniu przerwij użytkowanie. Jeśli pojawi się dym albo ogień, wyjdź i wezwij pomoc. Zużyty akumulator oddaj do właściwego punktu zbiórki.",
+      "keyTakeaways": [
+        "Ładuj w widocznym, uporządkowanym miejscu, z dala od pościeli, źródeł ciepła i dróg ewakuacji; po zakończeniu odłącz ładowarkę.",
+        "Do roweru lub hulajnogi elektrycznej używaj dołączonej ładowarki i zatwierdzonego akumulatora zamiennego; nie ładuj ich podczas snu.",
+        "Spuchnięcie, wyciek, nadmierne ciepło, nietypowy zapach lub dźwięk to sygnały, by przerwać używanie i zasięgnąć porady.",
+        "Nieuszkodzone akumulatory przechowuj w chłodnym, suchym miejscu i chroń przed uszkodzeniem oraz zwarciem.",
+        "Nie wrzucaj akumulatorów ani urządzeń z akumulatorami do odpadów zmieszanych lub zwykłego pojemnika na surowce. Sposób oddania uszkodzonego egzemplarza uzgodnij z punktem zbiórki."
+      ],
+      "methodology": "Redakcja Security Mood Research Desk przeanalizowała dostępne 15 grudnia 2026 r. zalecenia amerykańskich instytucji USFA, CPSC i EPA oraz brytyjskich służb pożarniczych. Porównaliśmy wskazówki dotyczące ładowania, przechowywania, oznak uszkodzenia i zbiórki, rozróżniając zasady dla mikromobilności od porad ogólnych. Tekst jest praktycznym opracowaniem źródeł, a nie wynikiem badań laboratoryjnych; nie zastępuje instrukcji urządzenia, lokalnych zasad zbiórki ani poleceń służb. Ilustracje przedstawiają ogólne bezpieczeństwo domu, nie instrukcję obsługi akumulatora.",
+      "sections": [
+        {
+          "id": "charging-location",
+          "heading": "Gdzie i kiedy ładować urządzenie?",
+          "answer": "Ładuj urządzenie na twardej, stabilnej i uporządkowanej powierzchni, w miejscu, w którym zauważysz problem, gdy nie śpisz i jesteś w pobliżu. Nie przykrywaj urządzenia ani ładowarki. Trzymaj je z dala od materiałów palnych i wyjść. Po zakończeniu ładowania odłącz sprzęt i stosuj się do instrukcji producenta.",
+          "paragraphs": [
+            "Wybierz miejsce jeszcze przed podłączeniem przewodu. Czysty blat jest praktyczniejszy niż łóżko, kanapa czy dywan. Pozostaw przestrzeń wokół urządzenia i ładowarki, a papier, ubrania oraz inne łatwopalne przedmioty odsuń. Nie ładuj sprzętu w przejściu, przy drzwiach ani na klatce schodowej, gdzie pożar mógłby utrudnić wyjście. Stałe miejsce ułatwia też zauważenie nietypowego ciepła, zapachu lub dźwięku.",
+            "Nie wkładaj ładowanego telefonu pod poduszkę, nie przykrywaj laptopa pościelą i nie zostawiaj ładowanego pakietu w ciasnej, zamkniętej przestrzeni. Wybierz porę, gdy ktoś nie śpi i znajduje się w pobliżu, a po naładowaniu odłącz urządzenie. W przypadku roweru, hulajnogi elektrycznej lub hoverboardu amerykańska komisja CPSC zaleca obecność podczas ładowania i wyraźnie odradza ładowanie podczas snu.",
+            "Amerykańska straż pożarna USFA zaleca przechowywanie akumulatorów, jeśli to możliwe, w temperaturze pokojowej i podaje, by nie ładować ich poniżej 0°C ani powyżej 40°C. Producent może określić węższy zakres lub dodatkowe warunki; przestrzegaj instrukcji konkretnego urządzenia. Po przebywaniu sprzętu na mrozie lub w upale pozwól mu osiągnąć odpowiednią temperaturę zgodnie z instrukcją, zanim podłączysz ładowarkę. Unikaj pozostawiania go w nagrzanym samochodzie i bezpośrednim słońcu.",
+            "Zadbaj o czujki dymu i ich konserwację zgodnie z lokalnymi zaleceniami straży pożarnej, również w odniesieniu do sypialni i miejsc ładowania. Czujka pomaga zareagować, ale nie czyni niebezpiecznego miejsca odpowiednim. Ustal z domownikami plan wyjścia, w miarę możliwości z dwiema drogami ewakuacji, i utrzymuj przejścia drożne."
+          ],
+          "bullets": [
+            "Przed ładowaniem obejrzyj urządzenie i przewód, uporządkuj powierzchnię oraz sprawdź, czy wyjście jest drożne.",
+            "Podczas ładowania nie śpij, pozostań w pobliżu i nie przykrywaj sprzętu ani ładowarki.",
+            "Po zakończeniu odłącz urządzenie i odłóż je do właściwego miejsca przechowywania."
+          ],
+          "image": {
+            "src": "/images/blog/editorial/home-security-audit-door-inspection.webp",
+            "alt": "Kontrola zabezpieczeń wejścia do domu",
+            "caption": "Wybierając miejsce ładowania, sprawdź również drożność wyjść z domu."
+          },
+          "sourceIds": [
+            "usfa",
+            "wales",
+            "cpsc"
+          ]
+        },
+        {
+          "id": "charger-and-device",
+          "heading": "Jak dobrać ładowarkę i akumulator?",
+          "answer": "Używaj ładowarki dołączonej do urządzenia albo zamiennika wyraźnie zatwierdzonego przez producenta dla danego modelu. W przypadku urządzeń mikromobilności CPSC zaleca dołączoną ładowarkę i zatwierdzony akumulator zamienny. Pasująca wtyczka ani określenie ładowarki jako uniwersalnej nie potwierdzają zgodności.",
+          "paragraphs": [
+            "Zacznij od dokładnego modelu urządzenia i jego instrukcji. Zamienną ładowarkę lub akumulator kupuj u producenta albo wiarygodnego sprzedawcy i sprawdź, czy są przeznaczone do tego sprzętu. W rowerze czy hulajnodze elektrycznej nie zastępuj ładowarki inną tylko dlatego, że pasuje złącze. CPSC ostrzegała przed ładowarkami reklamowanymi jako uniwersalne, które mogą być niezgodne z niektórymi akumulatorami i spowodować pożar.",
+            "CPSC zaleca również wybór urządzeń mikromobilności zaprojektowanych, wyprodukowanych i certyfikowanych zgodnie z właściwymi normami bezpieczeństwa. Sprawdź informacje producenta i oznaczenia dotyczące odpowiedniej niezależnej certyfikacji; jeśli to możliwe, potwierdź je u jednostki certyfikującej. Certyfikacja zmniejsza niepewność dotyczącą ocenionego produktu, ale nie dowodzi bezpieczeństwa uszkodzonej baterii, podróbki ani niezgodnego zestawu.",
+            "W urządzeniu mikromobilności nie używaj pakietu przerobionego przez osoby bez odpowiednich kwalifikacji ani złożonego z odzyskanych lub używanych ogniw. Jeśli przewód jest uszkodzony, wtyczka luźna albo obudowa pęknięta, przestań korzystać z danego elementu i zapytaj producenta lub wykwalifikowany serwis o wymianę. Nie naprawiaj go prowizorycznie i nie otwieraj zamkniętego pakietu.",
+            "Zachowaj numer modelu oraz informacje o zakupie, aby sprawdzać komunikaty bezpieczeństwa producenta i stosować się do ewentualnej akcji wycofania. Jeśli komunikat nakazuje zaprzestanie używania sprzętu, postępuj zgodnie z podanym sposobem naprawy lub zwrotu. Nie kontynuuj ładowania na czas oczekiwania na zamiennik."
+          ],
+          "table": {
+            "headers": [
+              "Sytuacja",
+              "Decyzja"
+            ],
+            "rows": [
+              [
+                "Oryginalna ładowarka jest dostępna i nieuszkodzona",
+                "Używaj jej zgodnie z instrukcją urządzenia."
+              ],
+              [
+                "Potrzebna jest ładowarka zamienna",
+                "Potwierdź u producenta, że jest zatwierdzona dla danego modelu."
+              ],
+              [
+                "Wtyczka ładowarki uniwersalnej pasuje",
+                "Nie zakładaj zgodności; sprawdź instrukcję producenta."
+              ],
+              [
+                "Akumulator roweru był przerabiany lub zawiera odzyskane ogniwa",
+                "Nie używaj go; poszukaj zatwierdzonego zamiennika lub fachowej oceny."
+              ]
+            ]
+          },
+          "sourceIds": [
+            "cpsc",
+            "cpsc-warning",
+            "lfb"
+          ]
+        },
+        {
+          "id": "storage",
+          "heading": "Jak przechowywać zapasowe akumulatory i urządzenia?",
+          "answer": "Nieuszkodzone akumulatory litowo-jonowe przechowuj w chłodnym, suchym miejscu, najlepiej w temperaturze pokojowej, z dala od słońca, ciepła i materiałów palnych. Chroń je przed zgnieceniem, przebiciem oraz wilgocią. Odsłonięte styki nie powinny dotykać metalu ani styków innych akumulatorów. Stosuj instrukcję producenta.",
+          "paragraphs": [
+            "Miejsce przechowywania powinno chronić akumulator przed upadkiem z półki i przygnieceniem przez inne przedmioty. Trzymaj zapasowe pakiety poza zasięgiem dzieci i zwierząt; nie zostawiaj ich w nagrzanym samochodzie. Jeśli producent dostarczył osłony styków, używaj ich zgodnie z instrukcją. Luźne akumulatory przechowuj oddzielnie, aby klucze, monety, narzędzia lub styki innych baterii nie połączyły ich biegunów.",
+            "Przed dłuższym odłożeniem urządzenia sprawdź instrukcję: zalecany poziom naładowania, częstotliwość kontroli i temperatura mogą zależeć od modelu. Nie zakładaj jednego uniwersalnego poziomu naładowania dla każdego sprzętu. Jeśli akumulator jest wbudowany, nie otwieraj obudowy na siłę. Przed ponownym użyciem dawno przechowywanego urządzenia obejrzyj je pod kątem spuchnięcia, wycieku, uszkodzonej obudowy i innych zmian.",
+            "Przechowywanie i ładowanie to dwie różne decyzje. Szafka wygodna do odłożenia odłączonego urządzenia może nie nadawać się do ładowania, jeśli jest zamknięta lub wypełniona materiałami palnymi. Podobnie nie należy zakładać, że pojemnik sprzedawany jako sejf lub skrzynka ochronna zapewnia ochronę przed pożarem akumulatora. Przed wyborem specjalistycznego rozwiązania sprawdź instrukcję producenta i odpowiednie zalecenia przeciwpożarowe.",
+            "Wyjmowany akumulator odłączaj i przechowuj zgodnie z procedurą producenta. Nie ciągnij za przewody i nie odsłaniaj ogniw. Jeśli nie masz pewności, czy pakiet jest uszkodzony, nie używaj go do czasu uzyskania porady producenta. Nawet gdy sprzęt się nie ładuje, droga wyjścia z pomieszczenia powinna pozostać drożna."
+          ],
+          "bullets": [
+            "Zabezpiecz styki przed kontaktem z metalem i stykami innych akumulatorów.",
+            "Chroń akumulatory przed wilgocią, bezpośrednim słońcem i źródłami ciepła.",
+            "Przed ponownym użyciem obejrzyj przechowywane urządzenie i sprawdź zalecenia producenta."
+          ],
+          "image": {
+            "src": "/images/blog/editorial/home-security-audit-window-camera.webp",
+            "alt": "Ilustracja okna i kamery w kontekście zabezpieczenia domu",
+            "caption": "Podczas przeglądu bezpieczeństwa domu warto uwzględnić miejsca przechowywania urządzeń z akumulatorami."
+          },
+          "sourceIds": [
+            "usfa",
+            "epa",
+            "lfb"
+          ]
+        },
+        {
+          "id": "damage-and-fire",
+          "heading": "Co zrobić, gdy akumulator jest uszkodzony lub zaczyna dymić?",
+          "answer": "Przestań używać i ładować akumulator, który puchnie, przecieka, nadmiernie się nagrzewa, zmienia kolor, nietypowo pachnie lub wydaje niepokojące dźwięki. Jeśli pojawia się dym, ogień albo bezpośrednie zagrożenie pożarem, wyprowadź wszystkich, w miarę możliwości zamknij za sobą drzwi i z zewnątrz wezwij służby. Nie wracaj do środka.",
+          "paragraphs": [
+            "Spuchnięta obudowa, ekran odchodzący od telefonu, wyciek z pakietu, syczenie, nietypowy zapach lub nadmierne ciepło są powodem do przerwania użytkowania. Jeżeli nie ma bezpośredniego zagrożenia i można to zrobić bezpiecznie, przerwij ładowanie i wyłącz urządzenie. Nie ściskaj, nie przebijaj, nie rozbieraj i nie próbuj naprawiać akumulatora. Skontaktuj się z producentem, sprzedawcą lub wykwalifikowanym serwisem po wskazówki dla danego modelu.",
+            "Po silnym uderzeniu, zgnieceniu albo kontakcie z wodą akumulator może być uszkodzony, nawet jeśli nie widać usterki. Sam fakt, że urządzenie się włącza, nie potwierdza bezpieczeństwa ponownego ładowania. Zapytaj producenta lub wykwalifikowany serwis o sposób oceny, szczególnie w przypadku dużego, wyjmowanego pakietu.",
+            "Gdy akumulator jest spuchnięty, lecz nie ma bezpośredniego zagrożenia pożarem, amerykańska EPA zaleca kontakt z producentem, sprzedawcą lub lokalnym podmiotem zajmującym się odpadami oraz przechowywanie urządzenia w bezpiecznym miejscu, z dala od materiałów palnych, do czasu ustalenia sposobu oddania. Przed przenoszeniem lub pakowaniem uszkodzonego sprzętu poproś o konkretne instrukcje. Nie wkładaj go do ogólnodostępnego pojemnika na baterie bez potwierdzenia, że operator przyjmuje uszkodzone egzemplarze.",
+            "Jeśli dym, płomienie lub szybko narastające ciepło oznaczają bezpośrednie zagrożenie, najpierw się ewakuuj. Nie opóźniaj wyjścia po to, by odłączyć, przenieść lub gasić urządzenie. Z bezpiecznego miejsca zadzwoń pod numer alarmowy: 112 w Polsce i Unii Europejskiej albo 911 w USA. Jeśli wiesz, poinformuj dyspozytora o akumulatorze litowo-jonowym. Wykonuj polecenia służb i nie wracaj, dopóki nie uznasz tego za bezpieczne na podstawie ich decyzji."
+          ],
+          "table": {
+            "headers": [
+              "Zaobserwowany stan",
+              "Postępowanie"
+            ],
+            "rows": [
+              [
+                "Urządzenie nieuszkodzone, bez sygnałów ostrzegawczych",
+                "Ładuj i przechowuj zgodnie z instrukcją producenta."
+              ],
+              [
+                "Spuchnięcie, wyciek, nietypowy zapach, dźwięk lub ciepło",
+                "Przerwij używanie; jeśli to bezpieczne, odłącz i wyłącz sprzęt; poproś o instrukcje."
+              ],
+              [
+                "Dym, płomienie lub bezpośrednie zagrożenie",
+                "Wyjdź, wezwij służby z zewnątrz i nie wracaj do środka."
+              ]
+            ]
+          },
+          "sourceIds": [
+            "usfa",
+            "epa",
+            "lfb"
+          ]
+        },
+        {
+          "id": "disposal",
+          "heading": "Gdzie oddać zużyte akumulatory litowo-jonowe?",
+          "answer": "Oddaj zużyty akumulator lub urządzenie, które go zawiera, do punktu przyjmującego dany rodzaj sprzętu. Nie wrzucaj ich do odpadów zmieszanych ani zwykłego pojemnika na surowce. W przypadku dużego, spuchniętego lub uszkodzonego akumulatora najpierw skontaktuj się z punktem zbiórki albo producentem i zastosuj otrzymane instrukcje.",
+          "paragraphs": [
+            "Podczas zwykłej zbiórki i sortowania odpady mogą zostać zgniecione, a uszkodzony akumulator może wywołać pożar. Symbol recyklingu na baterii nie oznacza, że należy ją wrzucić do domowego pojemnika na surowce. W USA EPA zaleca wyspecjalizowany punkt zbiórki baterii lub odpadów niebezpiecznych z gospodarstw domowych. Zasady przyjmowania różnią się lokalnie, dlatego przed wyjazdem potwierdź adres, godziny, rodzaj i dopuszczalny rozmiar oddawanego sprzętu.",
+            "W Polsce sprawdź informacje swojej gminy o lokalnym Punkcie Selektywnego Zbierania Odpadów Komunalnych, czyli PSZOK-u, lub odpowiednim systemie odbioru u sprzedawcy. Zapytaj, czy dany punkt przyjmuje konkretny akumulator albo całe urządzenie oraz czy uszkodzony pakiet wymaga osobnego uzgodnienia. Dostępność i zasady zależą od miejsca; amerykańskie przykłady ze źródeł nie oznaczają, że identyczna usługa działa w każdej polskiej gminie.",
+            "W przypadku nieuszkodzonego, łatwo wyjmowanego akumulatora EPA zaleca zaklejenie odsłoniętych styków taśmą nieprzewodzącą albo umieszczenie każdego akumulatora w osobnej plastikowej torebce, aby zapobiec kontaktowi z metalem lub innymi bateriami. Uwzględnij też wskazówki punktu przyjmującego i zabezpiecz akumulator przed zgnieceniem w transporcie. Jeśli akumulator jest wbudowany i nie jest przeznaczony do łatwego wyjęcia, oddaj całe urządzenie do punktu przyjmującego elektroodpady; nie podważaj go samodzielnie.",
+            "Uszkodzony lub spuchnięty akumulator wymaga indywidualnych wskazówek. Zanim go przewieziesz, wyjaśnij pracownikom punktu, co się stało, i opisz nagrzewanie, wyciek albo spuchnięcie. Nie wysyłaj go pocztą, nie wkładaj do wspólnego pojemnika i nie ukrywaj oznak uszkodzenia bez uzgodnienia bezpiecznego sposobu postępowania z właściwą instytucją. Jeśli istnieje bezpośrednie zagrożenie pożarem, opuść miejsce i wezwij służby zamiast organizować zwykły odbiór."
+          ],
+          "bullets": [
+            "Ustal model urządzenia i, jeśli oznaczenie jest widoczne, rodzaj akumulatora.",
+            "Potwierdź, że wybrany punkt przyjmuje dany sprzęt w jego aktualnym stanie.",
+            "W przypadku nieuszkodzonych luźnych akumulatorów odizoluj styki i zabezpiecz każdy przed uszkodzeniem w transporcie.",
+            "Dla dużych, gorących, cieknących lub spuchniętych pakietów uzyskaj osobne wskazówki."
+          ],
+          "sourceIds": [
+            "epa",
+            "epa-household",
+            "wales"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Czy można ładować telefon przez całą noc?",
+          "answer": "Bezpieczniejszym nawykiem jest ładowanie w czasie czuwania, gdy jesteś w pobliżu, na uporządkowanej, twardej powierzchni, a następnie odłączenie urządzenia. Brytyjskie służby pożarnicze odradzają ładowanie przez noc. CPSC wyraźnie zaleca, by urządzeń mikromobilności nie ładować podczas snu."
+        },
+        {
+          "question": "Czy akumulator jest bezpieczny, jeśli jest tylko ciepły?",
+          "answer": "Podczas normalnej pracy może pojawić się pewne ciepło, ale nadmierne lub nietypowe nagrzewanie jest sygnałem ostrzegawczym. Jeśli temperatura budzi niepokój, przerwij ładowanie lub używanie i skontaktuj się z producentem. Przy dymie albo bezpośrednim zagrożeniu pożarem wyjdź i wezwij służby."
+        },
+        {
+          "question": "Czy mogę użyć ładowarki od innego urządzenia, jeśli pasuje wtyczka?",
+          "answer": "Sama zgodność wtyczki nie potwierdza zgodności ładowarki. Użyj dołączonego modelu lub zamiennika wyraźnie zatwierdzonego dla konkretnego urządzenia. Jest to szczególnie ważne w przypadku akumulatorów rowerów i hulajnóg elektrycznych."
+        },
+        {
+          "question": "Czy samodzielnie wyjąć spuchnięty akumulator z laptopa?",
+          "answer": "Nie otwieraj obudowy ani nie próbuj samodzielnie wyjmować spuchniętego, wbudowanego akumulatora. Jeśli jest to bezpieczne, przerwij ładowanie i wyłącz urządzenie, a następnie skontaktuj się z producentem lub wykwalifikowanym serwisem. Przy bezpośrednim zagrożeniu pożarem wyjdź i wezwij pomoc."
+        },
+        {
+          "question": "Czy symbol recyklingu oznacza, że baterię można wrzucić do pojemnika na surowce?",
+          "answer": "Nie. Według EPA symbol nie oznacza, że akumulator litowo-jonowy nadaje się do zwykłego domowego pojemnika na surowce. Oddaj go do punktu przyjmującego dany akumulator lub urządzenie, a sposób oddania uszkodzonego egzemplarza uzgodnij osobno."
+        }
+      ],
+      "sources": [
+        {
+          "id": "usfa",
+          "title": "Battery Fire Safety",
+          "publisher": "U.S. Fire Administration",
+          "url": "https://www.usfa.fema.gov/prevention/home-fires/prevent-fires/batteries/",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "id": "cpsc",
+          "title": "Micromobility Battery Charging Safety",
+          "publisher": "U.S. Consumer Product Safety Commission",
+          "url": "https://www.cpsc.gov/node/65775",
+          "publishedAt": "2025-09-04",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "id": "cpsc-warning",
+          "title": "CPSC Warns Consumers to Immediately Stop Using SafPow and AMPOWSURE Battery Chargers",
+          "publisher": "U.S. Consumer Product Safety Commission",
+          "url": "https://www.cpsc.gov/Warnings/2024/CPSC-Warns-Consumers-to-Immediately-Stop-Using-SafPow-and-AMPOWSURE-Battery-Chargers-Sold-on-Amazon-com-Due-to-Fire-and-Burn-Hazards-Risk-of-Serious-Injury-and-Death",
+          "publishedAt": "2024-09-05",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "id": "epa",
+          "title": "Frequent Questions on Lithium-Ion Batteries",
+          "publisher": "U.S. Environmental Protection Agency",
+          "url": "https://www.epa.gov/recycle/frequent-questions-lithium-ion-batteries",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "id": "epa-household",
+          "title": "Used Household Batteries",
+          "publisher": "U.S. Environmental Protection Agency",
+          "url": "https://www.epa.gov/recycle/used-household-batteries",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "id": "lfb",
+          "title": "Chargers, batteries and fire safety",
+          "publisher": "London Fire Brigade",
+          "url": "https://www.london-fire.gov.uk/safety/the-home/electrical-items/batteries-and-chargers/",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "id": "wales",
+          "title": "Lithium Battery Fire Safety",
+          "publisher": "Mid and West Wales Fire and Rescue Service",
+          "url": "https://mawwfire.gov.uk/eng/your-safety/in-your-home/lithium-battery-fire-safety/",
+          "accessedAt": "2026-12-15"
+        }
+      ]
+    }
+  }
+}
