@@ -1,0 +1,494 @@
+{
+  "version": 1,
+  "topicKey": "safe-water-after-emergency-advisory",
+  "slug": "safe-water-after-emergency-advisory",
+  "status": "published",
+  "categoryId": "emergency-prep",
+  "publishedAt": "2026-12-22",
+  "updatedAt": "2026-12-22",
+  "heroImage": "/images/blog/survival_kit_checklist.svg",
+  "author": {
+    "name": "Security Mood Research Desk",
+    "role": {
+      "en": "Security and resilience editorial team",
+      "pl": "Redakcja bezpieczeństwa i odporności"
+    },
+    "credentials": {
+      "en": "Guidance reviewed against public-agency sources; no certification or laboratory testing is claimed.",
+      "pl": "Porady zweryfikowane na podstawie źródeł instytucji publicznych; nie deklarujemy certyfikacji ani badań laboratoryjnych."
+    }
+  },
+  "internalLinks": [
+    {
+      "href": "/blog/emergency-water-storage-home",
+      "label": {
+        "en": "Emergency water storage at home",
+        "pl": "Awaryjne przechowywanie wody w domu"
+      }
+    },
+    {
+      "href": "/blog/household-communications-plan-outage",
+      "label": {
+        "en": "A household communication plan for mobile and internet outages",
+        "pl": "Plan łączności dla domu na wypadek awarii sieci komórkowej i internetu"
+      }
+    },
+    {
+      "href": "/blog/winter-storm-power-outage-home-safety",
+      "label": {
+        "en": "Home safety during a winter storm and power outage",
+        "pl": "Bezpieczeństwo w domu podczas zimowej burzy i awarii zasilania"
+      }
+    },
+    {
+      "href": "/blog/emergency-planning-accessibility",
+      "label": {
+        "en": "Making an emergency plan that works for older adults and people with disabilities",
+        "pl": "Plan awaryjny dla seniorów i osób z niepełnosprawnościami"
+      }
+    }
+  ],
+  "productIds": [
+    "water-filtration-straw",
+    "solar-emergency-radio"
+  ],
+  "locales": {
+    "en": {
+      "title": "How to use water safely during an emergency advisory",
+      "excerpt": "Learn the exact difference between boil water, do not drink, and do not use advisories, how to disinfect water when boiling is impossible, and how to flush household taps afterward.",
+      "heroAlt": "Emergency preparedness checklist illustration showing water containers, lighting, and household supplies",
+      "quickAnswer": "Match your response to the exact type of drinking water advisory. During a boil water advisory, bring clear tap water to a rolling boil for one minute (three minutes above 6,500 feet) or use bottled water for drinking, cooking, ice, and brushing teeth. During a do not drink or do not use advisory, do not boil tap water—boiling does not remove chemicals or toxins—and rely on commercially bottled water.",
+      "keyTakeaways": [
+        "Never use water or ice from refrigerator dispensers or automatic icemakers connected to your plumbing during any drinking water advisory.",
+        "Boiling kills disease-causing germs, but it does not remove fuel, toxic chemicals, or radioactive contaminants; during a do not drink or do not use notice, switch to bottled water.",
+        "Home pitcher and faucet filters do not replace boiling during a boil water advisory, because standard residential cartridges are not designed to eliminate all pathogens.",
+        "If boiling is impossible during a microbial advisory, filter cloudy water first and disinfect with unscented household liquid chlorine bleach, waiting at least 30 minutes before drinking.",
+        "After officials lift the advisory, flush cold-water faucets, discard all ice made during or before the notice, and replace point-of-use water filter cartridges."
+      ],
+      "methodology": "Security Mood Research Desk reviewed public drinking-water emergency guidance from the Centers for Disease Control and Prevention (CDC), the U.S. Environmental Protection Agency (EPA), Ready.gov (FEMA), and Poland’s Chief Sanitary Inspectorate (GIS) on 2026-12-22. We synthesized advisory classifications, household hygiene rules, boiling and chlorine disinfection steps, and post-advisory recovery into one reference. We did not laboratory-test filters or disinfectants. Always follow instructions from your local water utility or health department, which supersede general guidance.",
+      "sections": [
+        {
+          "id": "advisory-types",
+          "heading": "What are the three types of drinking water advisories?",
+          "answer": "Public health agencies and water utilities issue three distinct levels of drinking water advisories: boil water, do not drink, and do not use. Identifying which notice applies to your address determines whether boiling makes tap water safe or whether you must avoid tap water altogether.",
+          "paragraphs": [
+            "A boil water advisory is the most common notice and is typically issued after a water main break, pressure loss, flooding, or laboratory detection of harmful germs such as norovirus or Shigella. Because heat inactivates bacteria, viruses, and parasites, bringing tap water to a rolling boil makes it safe for drinking and food preparation when commercially bottled water is unavailable.",
+            "A do not drink advisory is issued when tap water is or may be contaminated with harmful chemicals, algal toxins, or heavy metals such as arsenic. Boiling water under a do not drink notice will not make it safe and can even concentrate certain chemical contaminants as water evaporates. You must use commercially bottled water for drinking, cooking, washing produce, mixing baby formula, brushing teeth, making ice, and giving water to pets.",
+            "A do not use advisory is rare and represents the highest level of risk, because even skin, eye, or inhalation contact with tap water could be dangerous due to severe chemical, biological, or radioactive contamination. Under a do not use notice, rely exclusively on commercially bottled water for every purpose and follow local health instructions closely. Regardless of the advisory level, immediately stop using water and ice from refrigerator dispensers and any other appliances plumbed into your water line."
+          ],
+          "table": {
+            "headers": [
+              "Advisory level",
+              "Typical hazard",
+              "Does boiling help?",
+              "Primary safe water source"
+            ],
+            "rows": [
+              [
+                "Boil water advisory",
+                "Harmful germs (bacteria, viruses, parasites)",
+                "Yes — rolling boil for 1 min (3 min > 6,500 ft)",
+                "Commercially bottled water or boiled tap water"
+              ],
+              [
+                "Do not drink advisory",
+                "Harmful chemicals or toxins",
+                "No — boiling does not remove chemicals",
+                "Commercially bottled water for all ingestion and teeth"
+              ],
+              [
+                "Do not use advisory",
+                "Severe chemical, toxic, biological, or radiological hazard",
+                "No — avoid all skin, eye, and lung contact",
+                "Commercially bottled water for every purpose"
+              ]
+            ]
+          },
+          "sourceIds": [
+            "cdc-advisories",
+            "cdc-make-safe"
+          ],
+          "productId": "solar-emergency-radio"
+        },
+        {
+          "id": "boiling-and-disinfection",
+          "heading": "How do you make tap water safe when bottled water runs low?",
+          "answer": "If you are under a boil water advisory and do not have enough bottled water, boiling is the most reliable method to kill germs. If power or fuel is unavailable, you can clarify cloudy water and disinfect it with unscented household liquid chlorine bleach, though chemical disinfection is less effective against hardy parasites such as Cryptosporidium.",
+          "paragraphs": [
+            "Before boiling or disinfecting cloudy tap water, filter it through a clean cloth, paper towel, or coffee filter, or let the sediment settle and pour off the clear water. Bring clear water to a full rolling boil for 1 minute—or 3 minutes if you live at an elevation above 6,500 feet (roughly 2,000 meters)—then let it cool naturally before storing it in clean, sanitized, tightly covered containers. Never skip boiling simply because your tap water passed through a pitcher filter or refrigerator cartridge.",
+            "When boiling is not possible and chemical contamination is not suspected, the CDC and EPA allow emergency disinfection with regular unscented liquid household bleach containing 5% to 9% sodium hypochlorite (never use scented, color-safe, or cleaner-added bleach). For clear water, add 2 drops (0.1 mL) per quart or liter, or 8 drops (0.5 mL, slightly less than 1/8 teaspoon) per gallon. Double the dose if the water is cloudy, murky, colored, or very cold. Stir well and let the water stand for at least 30 minutes; it should have a faint chlorine odor before you drink it.",
+            "If you use water from alternative sources inside the home during an outage, draw only from safe reserves such as sealed bottled water or properly stored food-grade containers. Never drink, cook with, or wash with water from home heating radiators or boilers. Likewise, Poland’s Chief Sanitary Inspectorate warns that flooded private wells are unsafe for drinking until floodwaters recede and the well is cleaned, disinfected, and cleared by laboratory testing."
+          ],
+          "bullets": [
+            "Clarify cloudy water with a coffee filter, paper towel, or clean cloth before boiling or chlorinating.",
+            "Boil clear water at a full rolling boil for 1 minute (3 minutes above 6,500 feet), then cool in covered sanitized containers.",
+            "Improve the flat taste of boiled water by pouring it between two clean containers or adding a pinch of salt per liter.",
+            "For bleach disinfection (5%–9% sodium hypochlorite), use 2 drops per liter or 8 drops per gallon, stir, and wait 30 minutes."
+          ],
+          "image": {
+            "src": "/images/blog/bug_out_bag.svg",
+            "alt": "Emergency go-bag gear layout including water storage and purification essentials",
+            "caption": "Keep a dedicated emergency water supply and backup purification supplies ready before an advisory interrupts tap water."
+          },
+          "sourceIds": [
+            "cdc-make-safe",
+            "epa-disinfection",
+            "ready-water",
+            "gis-komunikat",
+            "gis-studnie"
+          ],
+          "productId": "water-filtration-straw"
+        },
+        {
+          "id": "daily-tasks",
+          "heading": "Which daily tasks are safe during a boil water advisory?",
+          "answer": "During a boil water advisory, any water that enters your mouth—drinking, cooking, brushing teeth, making ice, washing raw produce, or mixing infant formula—must be commercially bottled or boiled. Activities such as laundry and watering gardens remain safe with tap water, while bathing and dishwashing require extra precautions.",
+          "paragraphs": [
+            "Infant feeding deserves special care. Public health guidance notes that breastfeeding remains the safest option during a water emergency; if you feed an infant formula, use ready-to-use liquid formula whenever possible, or prepare powdered formula strictly with commercially bottled water or boiled water that has cooled, and sanitize all baby bottles thoroughly.",
+            "In many cases, you can still wash your hands with tap water and soap during a boil water advisory unless local officials specifically advise otherwise. When showering or bathing, take care not to swallow any water, and consider giving babies and young children sponge baths to prevent accidental ingestion. Laundry is safe to run as usual, and tap water may still be used for houseplants and home gardens.",
+            "For dishwashing, disposable plates and utensils reduce cross-contamination while the notice lasts. A household dishwasher is generally safe only if it has a sanitizing cycle or reaches a final rinse temperature of at least 150°F (66°C). If you wash dishes by hand, wash and rinse them in hot water first, soak them for at least one minute in a separate basin containing 1 teaspoon of unscented liquid household bleach per gallon of warm water, and let them air dry completely. Give pets bottled or cooled boiled water, because animals can fall ill from the same waterborne germs."
+          ],
+          "bullets": [
+            "Use bottled or boiled water for drinking, cooking, brushing teeth, washing raw fruits and vegetables, ice, and pet bowls.",
+            "Switch to ready-to-use infant formula if available, and sanitize all feeding bottles and nipples.",
+            "Hand-wash dishes with a 1-minute bleach rinse (1 teaspoon unscented bleach per gallon of warm water) and air-dry completely.",
+            "Keep mouths closed while showering and use sponge baths for infants and toddlers."
+          ],
+          "sourceIds": [
+            "cdc-advisories",
+            "cdc-make-safe"
+          ]
+        },
+        {
+          "id": "hydration-and-mistakes",
+          "heading": "What common mistakes should households avoid during a water emergency?",
+          "answer": "Households most often make three preventable mistakes during a water advisory: trusting standard home water filters to remove pathogens, rationing drinking water to the point of dehydration, and forgetting connected appliances like ice makers and coffee machines.",
+          "paragraphs": [
+            "Many countertop pitchers, faucet attachments, and refrigerator cartridges improve taste and reduce chlorine or sediment, but they do not remove all bacteria, viruses, or parasites. CDC guidance is explicit: during a boil water advisory, you must still boil tap water even after it has passed through a home filter. Portable microfilters can reduce certain protozoa and bacteria when rated for that task, yet boiling remains the gold standard for killing viruses and hardy parasites alike.",
+            "Ready.gov advises households never to ration drinking water unless specifically ordered to do so by authorities. Instead, drink the amount your body needs today while working to secure safe water for tomorrow, and reduce physical exertion to stay cool. Avoid substituting caffeinated drinks, sugary sodas, or alcohol for drinking water, because caffeine and alcohol increase fluid loss and worsen dehydration.",
+            "Do not overlook appliances plumbed directly into your cold-water supply. Automatic ice makers, chilled refrigerator dispensers, plumbed espresso machines, and whole-house humidifiers can hold contaminated water from before or during the advisory. Turn off automatic ice makers immediately when an advisory is announced so you do not accidentally serve contaminated ice later."
+          ],
+          "image": {
+            "src": "/images/blog/emergency_vehicle_kit.svg",
+            "alt": "Emergency supply kit checklist showing bottled water and preparedness equipment",
+            "caption": "Storing sealed bottled water—at least one gallon per person per day—prevents risky shortcuts when an advisory strikes."
+          },
+          "sourceIds": [
+            "cdc-advisories",
+            "ready-water",
+            "epa-disinfection"
+          ],
+          "productId": "water-filtration-straw"
+        },
+        {
+          "id": "after-advisory-lifted",
+          "heading": "What should you do after officials lift a water advisory?",
+          "answer": "Wait for an official cancellation notice from your water utility or local sanitary authority before returning to normal tap use, then flush cold-water lines, discard all existing ice, clean water-using appliances, and replace point-of-use filter cartridges.",
+          "paragraphs": [
+            "Even after treatment is restored at the utility, stagnant water inside your home’s pipes can still carry contaminants or low disinfectant levels. Open cold-water faucets throughout the home and run them for several minutes (typically at least 5 minutes, starting from the highest floor downward) until the water runs clear and cool, following any specific flush duration given by your water provider.",
+            "Empty and discard all ice made before or during the advisory. For automatic refrigerator ice makers, flush the supply line, discard the first full bin of new ice as well, and wash and sanitize the ice container according to the manufacturer’s instructions before keeping new ice. Run water through plumbed coffee makers or beverage dispensers according to their cleaning cycles before drinking from them.",
+            "Finally, remove and replace point-of-use water filter cartridges—including refrigerator filters, under-sink cartridges, and pitcher filters—because contaminated water may have trapped germs inside the filter media. If your household relies on a private well affected by flooding, do not resume drinking the water simply because nearby municipal advisories have ended; follow sanitary authority instructions to pump, clean, disinfect, and lab-test the well first."
+          ],
+          "bullets": [
+            "Confirm the official all-clear notice from your water provider or local health department before stopping boiling.",
+            "Flush all cold-water taps for at least 5 minutes to clear stagnant water from household plumbing.",
+            "Discard existing ice plus the first fresh batch from automatic icemakers, then clean and sanitize the ice bin.",
+            "Replace refrigerator, under-sink, and pitcher filter cartridges after flushing the pipes."
+          ],
+          "sourceIds": [
+            "cdc-advisories",
+            "cdc-make-safe",
+            "gis-studnie"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Does boiling tap water make it safe during a do not drink advisory?",
+          "answer": "No. Do not drink advisories are typically issued for chemical contaminants, toxins, or heavy metals. Boiling does not remove chemicals and can make them more concentrated as water evaporates. Use commercially bottled water instead."
+        },
+        {
+          "question": "Can I use my Brita pitcher or refrigerator water filter instead of boiling?",
+          "answer": "No. Standard home pitcher and refrigerator filters are not designed to eliminate all disease-causing germs. During a boil water advisory, you must boil tap water even if it has passed through a home filter, and replace the cartridge after the advisory is lifted."
+        },
+        {
+          "question": "How long do I need to boil tap water to kill germs?",
+          "answer": "Bring clear water to a full rolling boil for 1 minute at elevations below 6,500 feet (about 2,000 meters), or for 3 minutes at elevations above 6,500 feet. Let the water cool before drinking or storing it in clean covered containers."
+        },
+        {
+          "question": "Is it safe to shower or wash hands during a boil water advisory?",
+          "answer": "In most boil water advisories, washing hands with soap and tap water and showering are safe as long as you do not swallow any water. For infants and young children, use sponge baths to prevent accidental swallowing, and always follow any stricter local instructions."
+        },
+        {
+          "question": "How much emergency water should a household store ahead of time?",
+          "answer": "Ready.gov recommends storing at least one gallon (about 3.8 liters) of water per person per day for several days for drinking and sanitation, with extra reserves for children, nursing mothers, sick household members, and hot weather."
+        }
+      ],
+      "sources": [
+        {
+          "id": "cdc-advisories",
+          "title": "Drinking Water Advisories: An Overview",
+          "publisher": "Centers for Disease Control and Prevention (CDC)",
+          "url": "https://www.cdc.gov/water-emergency/about/drinking-water-advisories-an-overview.html",
+          "publishedAt": "2024-09-16",
+          "accessedAt": "2026-12-22"
+        },
+        {
+          "id": "cdc-make-safe",
+          "title": "How to Make Water Safe in an Emergency",
+          "publisher": "Centers for Disease Control and Prevention (CDC)",
+          "url": "https://www.cdc.gov/water-emergency/about/",
+          "accessedAt": "2026-12-22"
+        },
+        {
+          "id": "epa-disinfection",
+          "title": "Emergency Disinfection of Drinking Water",
+          "publisher": "U.S. Environmental Protection Agency (EPA)",
+          "url": "https://www.epa.gov/ground-water-and-drinking-water/emergency-disinfection-drinking-water",
+          "accessedAt": "2026-12-22"
+        },
+        {
+          "id": "ready-water",
+          "title": "Water",
+          "publisher": "Ready.gov (FEMA)",
+          "url": "https://www.ready.gov/water",
+          "accessedAt": "2026-12-22"
+        },
+        {
+          "id": "gis-komunikat",
+          "title": "Komunikat ws. dostępu do wody pitnej na terenach objętych powodzią",
+          "publisher": "Główny Inspektorat Sanitarny (GIS)",
+          "url": "https://www.gov.pl/web/gis/komunikat-ws-dostepu-do-wody-pitnej-na-terenach-objetych-powodzia",
+          "publishedAt": "2024-09-15",
+          "accessedAt": "2026-12-22"
+        },
+        {
+          "id": "gis-studnie",
+          "title": "Informacja dla powodzian o wodzie przeznaczonej do spożycia",
+          "publisher": "Główny Inspektorat Sanitarny (GIS)",
+          "url": "https://www.gov.pl/web/gis/informacja-dla-powodzian-o-wodzie-przeznaczonej-do-spozycia",
+          "accessedAt": "2026-12-22"
+        }
+      ]
+    },
+    "pl": {
+      "title": "Jak bezpiecznie korzystać z wody podczas komunikatu kryzysowego",
+      "excerpt": "Sprawdź, czym różni się nakaz przegotowania wody od zakazu picia i całkowitego zakazu używania kranówki, jak awaryjnie dezynfekować wodę oraz jak przepłukać instalację po odwołaniu komunikatu.",
+      "heroAlt": "Ilustracja listy kontrolnej zestawu awaryjnego z pojemnikami na wodę, oświetleniem i zapasami domowymi",
+      "quickAnswer": "Dopasuj działania do dokładnej treści komunikatu sanepidu lub wodociągów. Przy nakazie przegotowania (warunkowej przydatności) gotuj klarowną wodę co najmniej 1 minutę (w zaleceniach krajowych często 2 minuty, a powyżej 2000 m n.p.m. 3 minuty) albo używaj wody butelkowanej do picia, gotowania, lodu i mycia zębów. Przy zakazie picia lub zakazie używania wody nie gotuj kranówki — gotowanie nie usuwa chemikaliów — i przejdź na wodę butelkowaną.",
+      "keyTakeaways": [
+        "Podczas każdego komunikatu o jakości wody natychmiast przestań używać wody i lodu z dystrybutorów oraz kostkarek w lodówce podłączonych do sieci wodociągowej.",
+        "Gotowanie zabija drobnoustroje, ale nie usuwa paliw, toksyn ani skażenia chemicznego — w razie zakazu picia lub zakazu używania korzystaj wyłącznie z wody butelkowanej.",
+        "Dzbanki filtrujące i filtry nakranowe nie zastępują gotowania, ponieważ typowe domowe wkłady nie zatrzymują wszystkich patogenów.",
+        "Gdy nie możesz zagotować wody podczas skażenia biologicznego, najpierw przefiltruj mętną wodę, a następnie zdezynfekuj ją bezzapachowym wybielaczem chlorowym i odczekaj co najmniej 30 minut.",
+        "Po odwołaniu komunikatu przepłucz zimną wodą wszystkie krany, wyrzuć stary lód i wymień wkłady we wszystkich domowych filtrach wody."
+      ],
+      "methodology": "Redakcja Security Mood przeanalizowała 2026-12-22 oficjalne wytyczne amerykańskiego CDC, agencji US EPA, portalu Ready.gov (FEMA) oraz polskiego Głównego Inspektoratu Sanitarnego (GIS). Zestawiliśmy w jednym przewodniku typy komunikatów o jakości wody, zasady higieny domowej, metody gotowania i dezynfekcji chlorowej oraz procedurę powrotu do normalnego korzystania z kranówki. Nie prowadziliśmy badań laboratoryjnych filtrów ani środków dezynfekcyjnych. Zawsze stosuj w pierwszej kolejności bieżące zalecenia lokalnej stacji sanitarno-epidemiologicznej i wodociągów.",
+      "sections": [
+        {
+          "id": "advisory-types",
+          "heading": "Jakie są trzy poziomy komunikatów o skażeniu wody pitnej?",
+          "answer": "Służby sanitarne i przedsiębiorstwa wodociągowe stosują trzy poziomy ostrzeżeń: nakaz przegotowania wody (warunkowa przydatność), zakaz picia oraz całkowity zakaz używania wody. Od dokładnego komunikatu zależy, czy gotowanie zabezpieczy wodę, czy też musisz całkowicie zrezygnować z kranówki.",
+          "paragraphs": [
+            "Nakaz przegotowania wody (w Polsce ogłaszany zwykle jako warunkowa przydatność wody do spożycia) pojawia się najczęściej po awarii magistrali, spadku ciśnienia, powodzi lub wykryciu drobnoustrojów, takich jak norowirusy czy bakterie jelitowe. Ponieważ wysoka temperatura unieszkodliwia bakterie, wirusy i pasożyty, zagotowanie wody z kranu pozwala bezpiecznie wykorzystać ją do picia i gotowania, gdy brakuje wody butelkowanej.",
+            "Zakaz picia wody wydaje się wtedy, gdy w sieci występują lub mogą występować szkodliwe związki chemiczne, toksyny sinicowe albo metale ciężkie. W takiej sytuacji gotowanie nie pomaga, a wręcz może zwiększyć stężenie części zanieczyszczeń chemicznych wskutek odparowania wody. Do picia, przygotowywania posiłków, mycia owoców i warzyw, mieszania mleka modyfikowanego, mycia zębów, robienia lodu oraz pojenia zwierząt należy używać wyłącznie wody butelkowanej.",
+            "Całkowity zakaz używania wody z kranu zdarza się rzadko i oznacza najwyższy poziom zagrożenia, przy którym niebezpieczny może być nawet kontakt wody ze skórą, oczami lub drogami oddechowymi (np. przy silnym skażeniu chemicznym, biologicznym lub radiologicznym). Wówczas do wszelkich celów stosuje się wyłącznie wodę butelkowaną lub dostarczoną z bezpiecznego źródła. Niezależnie od rodzaju ostrzeżenia natychmiast wyłącz i przestań używać kostkarek oraz dystrybutorów wody podłączonych do domowej instalacji."
+          ],
+          "table": {
+            "headers": [
+              "Typ komunikatu",
+              "Typowe zagrożenie",
+              "Czy gotowanie pomaga?",
+              "Podstawowe bezpieczne źródło"
+            ],
+            "rows": [
+              [
+                "Nakaz przegotowania (warunkowa przydatność)",
+                "Drobnoustroje (bakterie, wirusy, pasożyty)",
+                "Tak — wrzenie przez min. 1 min (zalecenia krajowe często 2 min; >2000 m n.p.m. 3 min)",
+                "Woda butelkowana lub przegotowana kranówka"
+              ],
+              [
+                "Zakaz picia wody",
+                "Zanieczyszczenia chemiczne lub toksyny",
+                "Nie — gotowanie nie usuwa chemikaliów",
+                "Woda butelkowana do picia, gotowania i mycia zębów"
+              ],
+              [
+                "Całkowity zakaz używania",
+                "Poważne skażenie chemiczne, biologiczne lub radiologiczne",
+                "Nie — unikaj także kontaktu ze skórą i oczami",
+                "Woda butelkowana do wszystkich zastosowań"
+              ]
+            ]
+          },
+          "sourceIds": [
+            "cdc-advisories",
+            "cdc-make-safe",
+            "gis-komunikat"
+          ],
+          "productId": "solar-emergency-radio"
+        },
+        {
+          "id": "boiling-and-disinfection",
+          "heading": "Jak uzdatnić wodę z kranu, gdy kończy się zapas wody butelkowanej?",
+          "answer": "Podczas komunikatu o skażeniu mikrobiologicznym najpewniejszą metodą uzdatniania wody jest jej zagotowanie. Jeśli brakuje prądu lub gazu, klarowną wodę można awaryjnie zdezynfekować bezzapachowym wybielaczem chlorowym, pamiętając jednak, że chlor słabiej działa na część odpornych pasożytów, takich jak Cryptosporidium.",
+          "paragraphs": [
+            "Jeśli woda z kranu jest mętna, przed gotowaniem lub dezynfekcją przefiltruj ją przez czystą ściereczkę, ręcznik papierowy lub filtr do kawy, albo poczekaj aż osad opadnie na dno i zlej klarowną warstwę. Doprowadź wodę do pełnego wrzenia i gotuj przez minimum 1 minutę według wytycznych CDC i EPA (lub przez 2 minuty, gdy lokalny komunikat sanepidu wskazuje taki czas, oraz 3 minuty na wysokości powyżej 2000 m n.p.m.). Po ostudzeniu przechowuj ją w czystych, szczelnie zamkniętych pojemnikach. Nie rezygnuj z gotowania tylko dlatego, że woda przeszła przez domowy dzbanek filtrujący.",
+            "Gdy gotowanie nie jest możliwe i nie ma podejrzenia skażenia chemicznego, CDC oraz EPA dopuszczają dezynfekcję zwykłym, bezzapachowym płynnym wybielaczem gospodarczym o stężeniu 5%–9% podchlorynu sodu (bez dodatków zapachowych, detergentów i wybielaczy do kolorów). Na 1 litr klarownej wody dodaj 2 krople (ok. 0,1 ml), a na 1 galon (3,8 l) 8 kropli (0,5 ml). Jeśli woda jest mętna, zabarwiona lub bardzo zimna, podwój dawkę. Dokładnie wymieszaj i odczekaj co najmniej 30 minut — przed wypiciem woda powinna mieć ledwie wyczuwalny zapach chloru.",
+            "Podczas awarii korzystaj wyłącznie z bezpiecznych rezerw wody, takich jak fabrycznie zamknięte butelki lub prawidłowo przechowywane pojemniki z atestem do żywności. Nigdy nie pij i nie używaj do higieny wody z kaloryferów ani kotłów centralnego ogrzewania. Główny Inspektorat Sanitarny przypomina też, że woda z zalanych prywatnych studni nie nadaje się do spożycia — po ustąpieniu wody studnię trzeba oczyścić, zdezynfekować i potwierdzić jej przydatność badaniem laboratoryjnym."
+          ],
+          "bullets": [
+            "Mętną wodę najpierw wyklaruj przez filtr do kawy, ręcznik papierowy lub czystą tkaninę.",
+            "Gotuj klarowną wodę wrzącą przez min. 1 minutę (lub 2 minuty zgodnie z lokalnym komunikatem PSSE; 3 minuty powyżej 2000 m n.p.m.).",
+            "Płaski smak przegotowanej wody poprawisz, przelewając ją między dwoma czystymi naczyniami lub dodając szczyptę soli na litr.",
+            "Przy dezynfekcji wybielaczem (5%–9% podchlorynu sodu) użyj 2 kropli na litr, wymieszaj i odczekaj co najmniej 30 minut."
+          ],
+          "image": {
+            "src": "/images/blog/bug_out_bag.svg",
+            "alt": "Układ wyposażenia plecaka ewakuacyjnego z zapasem wody i sprzętem do uzdatniania",
+            "caption": "Własny zapas wody butelkowanej i podstawowe środki uzdatniania pozwalają spokojnie przetrwać nagły komunikat kryzysowy."
+          },
+          "sourceIds": [
+            "cdc-make-safe",
+            "epa-disinfection",
+            "ready-water",
+            "gis-komunikat",
+            "gis-studnie"
+          ],
+          "productId": "water-filtration-straw"
+        },
+        {
+          "id": "daily-tasks",
+          "heading": "Jakie codzienne czynności są bezpieczne podczas nakazu przegotowania wody?",
+          "answer": "Podczas nakazu przegotowania cała woda mająca kontakt z ustami — do picia, gotowania, mycia zębów, lodu, płukania surowych warzyw i przygotowania mleka dla niemowląt — musi być butelkowana lub przegotowana. Pranie i podlewanie roślin pozostają bezpieczne, natomiast kąpiel i zmywanie wymagają ostrożności.",
+          "paragraphs": [
+            "Szczególnej uwagi wymaga żywienie niemowląt. Wytyczne zdrowia publicznego podkreślają, że w sytuacji kryzysowej najbezpieczniejsze pozostaje karmienie piersią. Jeśli podajesz mleko modyfikowane, w miarę możliwości wybieraj gotowe mleko w płynie albo przygotowuj mieszankę wyłącznie na bazie wody butelkowanej lub ostudzonej wody przegotowanej, a wszystkie butelki i smoczki dokładnie dezynfekuj.",
+            "W większości przypadków podczas nakazu przegotowania można myć ręce wodą z kranu i mydłem, chyba że lokalny komunikat zaleca inaczej. Podczas prysznica lub kąpieli uważaj, aby nie połykać wody, a u niemowląt i małych dzieci rozważ mycie gąbką lub kąpiel w przegotowanej wodzie, aby ograniczyć ryzyko przypadkowego zachłyśnięcia. Pranie ubrań i podlewanie roślin doniczkowych oraz ogrodowych można wykonywać bez zmian.",
+            "Przy zmywaniu naczyń najprościej sięgnąć po naczynia jednorazowe. Zmywarka jest zwykle bezpieczna tylko wtedy, gdy ma program dezynfekcji lub osiąga w końcowym płukaniu temperaturę co najmniej 66°C (150°F). Jeśli zmywasz ręcznie, umyj i opłucz naczynia w gorącej wodzie, następnie zanurz je na minimum minutę w osobnej misce z roztworem 1 łyżeczki bezzapachowego wybielacza na ok. 3,8 litra (1 galon) ciepłej wody i pozwól im całkowicie wyschnąć na powietrzu. Zwierzętom domowym podawaj wodę butelkowaną lub ostudzoną przegotowaną, bo mogą zakazić się tymi samymi drobnoustrojami."
+          ],
+          "bullets": [
+            "Używaj wody butelkowanej lub przegotowanej do picia, gotowania, mycia zębów, płukania surowych owoców i warzyw, lodu oraz misek zwierząt.",
+            "Dla niemowląt wybieraj gotowe mleko w płynie, a butelki i smoczki dokładnie dezynfekuj.",
+            "Naczynia zmywane ręcznie odkażaj przez minutę w roztworze wybielacza (1 łyżeczka na ok. 3,8 l ciepłej wody) i susz na powietrzu.",
+            "Podczas prysznica nie połykaj wody, a małe dzieci myj z zachowaniem szczególnej ostrożności."
+          ],
+          "sourceIds": [
+            "cdc-advisories",
+            "cdc-make-safe"
+          ]
+        },
+        {
+          "id": "hydration-and-mistakes",
+          "heading": "Jakich najczęstszych błędów unikać podczas awarii lub skażenia wody?",
+          "answer": "Domownicy najczęściej popełniają trzy błędy: polegają na zwykłych filtrach dzbankowych zamiast gotowania, racjonują wodę pitną kosztem odwodnienia oraz zapominają o urządzeniach podłączonych bezpośrednio do instalacji wodnej.",
+          "paragraphs": [
+            "Popularne dzbanki filtrujące, filtry nakranowe i wkłady w lodówkach poprawiają smak oraz ograniczają chlor lub osady, ale nie usuwają wszystkich bakterii, wirusów i pasożytów. Wytyczne CDC mówią jasno: podczas nakazu przegotowania wodę trzeba zagotować nawet po przefiltrowaniu jej w domowym filtrze. Turystyczne filtry mechaniczne mogą ograniczać część pierwotniaków i bakterii, jeśli mają odpowiednie parametry, lecz gotowanie pozostaje najskuteczniejszą metodą wobec pełnego spektrum drobnoustrojów.",
+            "Portal Ready.gov podkreśla, aby nie racjonować wody pitnej na własną rękę, dopóki służby nie wydadzą takiego zalecenia. Wypij tyle, ile potrzebujesz dziś, i równolegle organizuj bezpieczny zapas na jutro, ograniczając wysiłek fizyczny w upale. Nie zastępuj wody pitnej napojami z kofeiną ani alkoholem, ponieważ przyspieszają one utratę płynów i sprzyjają odwodnieniu.",
+            "Nie zapominaj o sprzętach podłączonych na stałe do zimnej wody: automatycznych kostkarkach, dystrybutorach w drzwiach lodówki, ekspresach podłączonych do sieci czy nawilżaczach. W ich przewodach i zbiornikach może zalegać skażona woda sprzed lub z czasu trwania komunikatu. Od razu wyłącz automatyczne wytwarzanie lodu, aby przypadkiem nie podać skażonych kostek domownikom."
+          ],
+          "image": {
+            "src": "/images/blog/emergency_vehicle_kit.svg",
+            "alt": "Zestaw kryzysowy z wodą butelkowaną i wyposażeniem awaryjnym",
+            "caption": "Zapas co najmniej 3,8 litra (1 galona) wody na osobę dziennie chroni przed ryzykownymi skrótami w trakcie awarii."
+          },
+          "sourceIds": [
+            "cdc-advisories",
+            "ready-water",
+            "epa-disinfection"
+          ],
+          "productId": "water-filtration-straw"
+        },
+        {
+          "id": "after-advisory-lifted",
+          "heading": "Co zrobić po oficjalnym odwołaniu komunikatu o skażeniu wody?",
+          "answer": "Poczekaj na oficjalny komunikat wodociągów lub powiatowej stacji sanitarno-epidemiologicznej o przywróceniu przydatności wody, a następnie przepłucz instalację zimnej wody, wyrzuć cały dotychczasowy lód, wyczyść urządzenia i wymień wkłady filtrujące.",
+          "paragraphs": [
+            "Nawet gdy woda w sieci miejskiej spełnia już normy, w domowych rurach wciąż może zalegać wcześniejsza, gorsza partia wody lub woda o obniżonym poziomie środka dezynfekującego. Odkręć zimną wodę we wszystkich kranach i przepłukuj instalację przez kilka minut (zwykle minimum 5 minut, zaczynając od najwyższej kondygnacji), aż woda będzie klarowna i chłodna, stosując się do czasu płukania podanego w komunikacie lokalnym.",
+            "Wyrzuć cały lód wyprodukowany przed komunikatem i w jego trakcie. W przypadku automatycznych kostkarek w lodówce przepłucz przewód doprowadzający, wyrzuć również pierwszą nową porcję lodu, a następnie umyj i zdezynfekuj pojemnik na lód zgodnie z instrukcją producenta. Urządzenia podłączone na stałe do wody, takie jak ekspresy, przepłucz według zaleceń serwisowych przed ponownym użyciem.",
+            "Na koniec wyjmij i wymień wszystkie punktowe wkłady filtrujące — w lodówce, pod zlewem i w dzbankach — ponieważ w materiale filtracyjnym mogły zatrzymać się drobnoustroje. Jeśli korzystasz z prywatnej studni dotkniętej podtopieniem lub powodzią, odwołanie komunikatu dla sieci wodociągowej nie oznacza, że woda ze studni jest bezpieczna; zgodnie z wytycznymi GIS konieczne jest oczyszczenie, odkażenie i przebadanie studni."
+          ],
+          "bullets": [
+            "Sprawdź oficjalny komunikat lokalnej stacji sanitarno-epidemiologicznej lub wodociągów przed rezygnacją z gotowania.",
+            "Przepłucz zimną wodą wszystkie krany przez co najmniej 5 minut, aby usunąć wodę zalegającą w rurach.",
+            "Wyrzuć stary lód oraz pierwszą świeżą partię z automatycznej kostkarki, a następnie umyj i zdezynfekuj pojemnik.",
+            "Wymień wkłady filtrujące w lodówce, filtrach podzlewowych i dzbankach po zakończeniu płukania instalacji."
+          ],
+          "sourceIds": [
+            "cdc-advisories",
+            "cdc-make-safe",
+            "gis-studnie"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Czy zagotowanie wody z kranu pomaga przy zakazie picia wody?",
+          "answer": "Nie. Zakaz picia wody ogłasza się najczęściej przy skażeniu chemicznym, toksynami lub metalami ciężkimi. Gotowanie nie usuwa chemikaliów, a odparowanie wody może wręcz zwiększyć ich stężenie. W takiej sytuacji używaj wyłącznie wody butelkowanej."
+        },
+        {
+          "question": "Czy dzbanek filtrujący lub filtr w lodówce zastępują gotowanie wody?",
+          "answer": "Nie. Standardowe domowe filtry nie eliminują wszystkich bakterii, wirusów i pasożytów. Podczas nakazu przegotowania wodę trzeba zagotować nawet po przefiltrowaniu, a po odwołaniu komunikatu wymienić wkład na nowy."
+        },
+        {
+          "question": "Jak długo gotować wodę z kranu, aby zabić drobnoustroje?",
+          "answer": "Wytyczne CDC i EPA wskazują co najmniej 1 minutę pełnego wrzenia (3 minuty powyżej 2000 m n.p.m.), natomiast komunikaty krajowych służb sanitarnych często zalecają minimum 2 minuty gotowania. Zawsze stosuj dłuższy czas wskazany w lokalnym komunikacie."
+        },
+        {
+          "question": "Czy podczas nakazu przegotowania wody można brać prysznic i myć ręce?",
+          "answer": "W większości przypadków mycie rąk wodą z mydłem i branie prysznica są bezpieczne, pod warunkiem że nie połykasz wody. U niemowląt i małych dzieci lepiej zastosować mycie gąbką lub wodę przegotowaną, chyba że lokalny komunikat nakazuje surowsze środki."
+        },
+        {
+          "question": "Ile wody pitnej warto przechowywać w domu na wypadek komunikatu kryzysowego?",
+          "answer": "Ready.gov zaleca zapas co najmniej 1 galona (ok. 3,8 litra) wody na osobę dziennie na kilka dni do picia i celów sanitarnych, z dodatkową rezerwą dla dzieci, kobiet karmiących, osób chorych oraz na czas upałów."
+        }
+      ],
+      "sources": [
+        {
+          "id": "cdc-advisories",
+          "title": "Drinking Water Advisories: An Overview",
+          "publisher": "Centers for Disease Control and Prevention (CDC)",
+          "url": "https://www.cdc.gov/water-emergency/about/drinking-water-advisories-an-overview.html",
+          "publishedAt": "2024-09-16",
+          "accessedAt": "2026-12-22"
+        },
+        {
+          "id": "cdc-make-safe",
+          "title": "How to Make Water Safe in an Emergency",
+          "publisher": "Centers for Disease Control and Prevention (CDC)",
+          "url": "https://www.cdc.gov/water-emergency/about/",
+          "accessedAt": "2026-12-22"
+        },
+        {
+          "id": "epa-disinfection",
+          "title": "Emergency Disinfection of Drinking Water",
+          "publisher": "U.S. Environmental Protection Agency (EPA)",
+          "url": "https://www.epa.gov/ground-water-and-drinking-water/emergency-disinfection-drinking-water",
+          "accessedAt": "2026-12-22"
+        },
+        {
+          "id": "ready-water",
+          "title": "Water",
+          "publisher": "Ready.gov (FEMA)",
+          "url": "https://www.ready.gov/water",
+          "accessedAt": "2026-12-22"
+        },
+        {
+          "id": "gis-komunikat",
+          "title": "Komunikat ws. dostępu do wody pitnej na terenach objętych powodzią",
+          "publisher": "Główny Inspektorat Sanitarny (GIS)",
+          "url": "https://www.gov.pl/web/gis/komunikat-ws-dostepu-do-wody-pitnej-na-terenach-objetych-powodzia",
+          "publishedAt": "2024-09-15",
+          "accessedAt": "2026-12-22"
+        },
+        {
+          "id": "gis-studnie",
+          "title": "Informacja dla powodzian o wodzie przeznaczonej do spożycia",
+          "publisher": "Główny Inspektorat Sanitarny (GIS)",
+          "url": "https://www.gov.pl/web/gis/informacja-dla-powodzian-o-wodzie-przeznaczonej-do-spozycia",
+          "accessedAt": "2026-12-22"
+        }
+      ]
+    }
+  }
+}
