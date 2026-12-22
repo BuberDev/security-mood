@@ -1,0 +1,546 @@
+{
+  "version": 1,
+  "topicKey": "business-email-compromise-first-response",
+  "slug": "business-email-compromise-first-response",
+  "status": "published",
+  "categoryId": "cyber-shield",
+  "publishedAt": "2026-12-18",
+  "updatedAt": "2026-12-22",
+  "heroImage": "/images/blog/editorial/passkeys-hardware-keys-hero.webp",
+  "author": {
+    "name": "Security Mood Research Desk",
+    "role": {
+      "en": "Security and resilience editorial team",
+      "pl": "Redakcja bezpieczeństwa i odporności"
+    },
+    "credentials": {
+      "en": "Guidance reviewed against public-agency sources; no certification or laboratory testing is claimed.",
+      "pl": "Porady zweryfikowane na podstawie źródeł instytucji publicznych; nie deklarujemy certyfikacji ani badań laboratoryjnych."
+    }
+  },
+  "internalLinks": [
+    {
+      "href": "/blog/hacked-email-account-recovery",
+      "label": {
+        "en": "How to recover a hacked email account",
+        "pl": "Jak odzyskać przejęte konto e-mail"
+      }
+    },
+    {
+      "href": "/blog/phishing-resistant-mfa-small-business",
+      "label": {
+        "en": "Phishing-resistant MFA for a small business",
+        "pl": "MFA odporne na phishing w małej firmie"
+      }
+    },
+    {
+      "href": "/blog/online-scam-payment-recovery",
+      "label": {
+        "en": "What to do after sending money to a scammer",
+        "pl": "Co zrobić po wysłaniu pieniędzy oszustowi"
+      }
+    },
+    {
+      "href": "/blog/small-business-ransomware-response-plan",
+      "label": {
+        "en": "A small business ransomware response plan",
+        "pl": "Plan działania małej firmy po ataku ransomware"
+      }
+    }
+  ],
+  "productIds": [
+    "hardware-security-key"
+  ],
+  "locales": {
+    "en": {
+      "title": "Business email compromise: what to do first after a fraudulent transfer",
+      "excerpt": "Call the bank before you investigate. Then cut off the intruder’s mailbox access, preserve the evidence and report the fraud. A practical first-response plan for small businesses.",
+      "heroAlt": "Phone showing a fingerprint login screen beside a hardware security key and a laptop on a dark desk",
+      "quickAnswer": "Call your bank immediately on a verified number, report the transfer as fraud and request a recall. At the same time, have someone block sign-in to the affected mailbox, reset its password, end active sessions and check forwarding rules. Keep the emails and payment records, then report the crime. Acting quickly may limit the loss, but recovery is never guaranteed.",
+      "keyTakeaways": [
+        "The bank call comes first. Ask for a recall or reversal, and do not wait until you know how the fraud happened.",
+        "Changing the password is not enough: end sessions, check sign-in methods and look for forwarding rules, including hidden ones.",
+        "Record suspicious rules and keep original messages before deleting anything, because investigators and the bank may need them.",
+        "Warn customers and suppliers by phone or another trusted channel, not by replying in the compromised email thread.",
+        "Verify every change of bank details using a phone number you already had, however genuine the email looks."
+      ],
+      "methodology": "Security Mood Research Desk reviewed public guidance from the FBI Internet Crime Complaint Center, CISA, CERT Polska, the UK Department for Education, Polish police and the Polish data protection authority on 2026-12-22. We combined payment, mailbox and reporting steps into one sequence; the order of parallel tasks is our editorial judgment. We did not test any product or service. This is general information, not legal advice, and bank procedures and reporting duties vary by country and contract.",
+      "sections": [
+        {
+          "id": "first-hour",
+          "heading": "What should you do in the first hour after a fraudulent transfer?",
+          "answer": "Contact the bank that sent the money as soon as you recognize the fraud and ask for a recall or reversal. Use a verified phone number, not one from the suspicious email. While one person handles the bank, another should stop pending payments and a third should contain the mailbox.",
+          "paragraphs": [
+            "The FBI’s Internet Crime Complaint Center (IC3) advises victims to request a recall or reversal together with a Hold Harmless Letter or Letter of Indemnity. These are documents in which one party agrees to cover certain losses if the returned payment is later disputed. Terms and availability differ, so ask your bank which documents it needs, who must sign them and how to send them safely.",
+            "Give the bank the facts you have: amount, currency, date, transfer reference, recipient name and account number. Say that the instruction came from a compromised or impersonated business email. Ask for a case number, the name of the team handling it and the time of the next update. If more than one bank was involved, contact each one.",
+            "Pause other payments to the same recipient, and hold any recent change of supplier bank details until it has been confirmed by phone. A second request may follow the first. Polish police described a case in which a company’s mailbox was broken into again after a customer had paid 5,000 euros, and a further message then asked the same customer for 28,000 euros."
+          ],
+          "bullets": [
+            "Call the sending bank and request an urgent recall or reversal.",
+            "Ask which indemnification documents are required, and get them signed quickly.",
+            "Freeze scheduled payments and recent changes to supplier account details.",
+            "Start a simple log with times, names, decisions and case numbers."
+          ],
+          "sourceIds": [
+            "ic3-bec",
+            "ic3-psa",
+            "policja-invoices"
+          ]
+        },
+        {
+          "id": "contain-mailbox",
+          "heading": "How do you remove an intruder from a business mailbox?",
+          "answer": "Block sign-in to the affected account, reset the password, revoke active sessions and then inspect mailbox rules, forwarding addresses and sign-in methods. If you only change the password, an existing session or a hidden forwarding rule may still give the attacker access to your correspondence.",
+          "paragraphs": [
+            "CISA explains that attackers may add automatic forwarding to collect information, watch communications or keep their access after credentials are reset. It advises administrators to block login, reset passwords, revoke session tokens and write down the forwarding address before removing a rule. Both visible and hidden rules need to be checked, so ask your administrator or IT provider to do this in the admin tools rather than relying on the normal mailbox view.",
+            "Check the settings that apply to the whole organization too, because mail flow rules can affect more than one inbox. Review recently added multi-factor methods, delegated access and administrator accounts. Then check payroll and finance systems for altered bank details or amounts. If a password was reused elsewhere, change it there as well.",
+            "Consider how the attacker got in. CERT Polska lists phishing, reused leaked passwords and information-stealing malware as common causes of mailbox takeover. If malware is possible, change passwords from a different, clean device and have the suspect computer examined. Otherwise the new password could be stolen as well."
+          ],
+          "bullets": [
+            "Block sign-in, reset the password and end every active session.",
+            "Record suspicious rules and forwarding addresses, then disable and remove them.",
+            "Remove unknown sign-in methods, delegates and connected applications.",
+            "Check administrator, payroll and finance accounts for unexpected changes."
+          ],
+          "image": {
+            "src": "/images/blog/editorial/passkeys-hardware-keys-setup.webp",
+            "alt": "Hands holding a phone with a fingerprint prompt and connecting a hardware security key to a laptop",
+            "caption": "After containment, re-enroll sign-in methods from a clean device and remove any you do not recognize."
+          },
+          "sourceIds": [
+            "cisa-rules",
+            "cert-mailbox",
+            "dfe-playbook"
+          ],
+          "productId": "hardware-security-key"
+        },
+        {
+          "id": "whose-mailbox",
+          "heading": "Was your mailbox compromised, or was a partner impersonated?",
+          "answer": "You may not know at first, and you do not need the answer before calling the bank. The fraudulent message could come from your own account, a supplier’s real account or a lookalike address. Each case needs different containment, but the payment response is the same.",
+          "paragraphs": [
+            "Compare the full sender address, including the domain, with earlier genuine messages. A small spelling difference suggests impersonation. A correct address does not prove that the message is safe: Polish police warn that criminals who take over a business mailbox study the correspondence and send altered invoices from the company’s real address at the right moment.",
+            "Call the partner using a number from a contract or an older verified record. Ask whether they sent the message, whether their bank details changed and whether they see unusual sign-ins. Avoid blaming anyone at this stage. Who bears the loss can depend on the contract, the facts and the applicable law, so involve a lawyer and your insurer before accepting or denying responsibility."
+          ],
+          "table": {
+            "headers": [
+              "What you find",
+              "Likely situation",
+              "Next step"
+            ],
+            "rows": [
+              [
+                "Unknown rules or sign-ins in your account",
+                "Your mailbox was accessed",
+                "Contain the account and assess exposed data"
+              ],
+              [
+                "Correct partner address, but they deny sending it",
+                "Their mailbox may be compromised, or the sender was forged",
+                "Tell them by phone and keep the full headers"
+              ],
+              [
+                "Address differs by a character or domain",
+                "Lookalike impersonation",
+                "Block the domain and warn staff and partners"
+              ],
+              [
+                "The request came by phone or chat only",
+                "Impersonation outside email",
+                "Save call details and messages, and verify independently"
+              ]
+            ]
+          },
+          "sourceIds": [
+            "policja-invoices",
+            "ic3-psa",
+            "cisa-rules"
+          ]
+        },
+        {
+          "id": "evidence-reporting",
+          "heading": "What evidence should you keep, and where should you report the fraud?",
+          "answer": "Keep the original emails with headers, invoices, payment confirmations, sign-in logs and your incident log. Report the crime to police and to the cybercrime channel for your country. File promptly even if some details are missing, and give the bank your report number.",
+          "paragraphs": [
+            "In the United States, file a detailed complaint at ic3.gov regardless of the amount, and include the banking information. IC3 says its Recovery Asset Team can contact the recipient bank when a case meets its criteria. For 2025, its domestic process reported 3,574 incidents, losses of about $833 million and about $507 million frozen, a rate of 61%. That figure covers only the cases handled through this process, so it is not a forecast for yours.",
+            "In Poland, contact the bank urgently and notify any police unit. The Central Bureau for Combating Cybercrime recommends bringing unaltered copies of correspondence, the recipient account number and transfer confirmations. Report the mailbox incident to the appropriate CSIRT too; CERT Polska accepts reports at incydent.cert.pl, but it cannot recover an email account for you.",
+            "Check whether personal data was exposed. A mailbox can contain contracts, identity documents or payroll files. Under Article 33 of the GDPR, a controller must notify the supervisory authority without undue delay and, where feasible, within 72 hours of becoming aware of a breach, unless a risk to individuals is unlikely. If facts are missing, the Polish authority allows a preliminary notification."
+          ],
+          "bullets": [
+            "Export original messages rather than keeping only screenshots.",
+            "Save sign-in and audit logs before they expire.",
+            "Record the recipient account, transfer reference and exact time.",
+            "Document your data breach assessment, even if you decide not to notify."
+          ],
+          "image": {
+            "src": "/images/blog/editorial/passkeys-hardware-keys-recovery.webp",
+            "alt": "Open desk drawer with a sealed envelope, a notebook and two hardware security keys beside a phone",
+            "caption": "Keep case numbers, payment records and the incident log together, outside the affected mailbox."
+          },
+          "sourceIds": [
+            "ic3-psa",
+            "ic3-ffkc",
+            "cbzc-report",
+            "cert-mailbox",
+            "uodo-72h"
+          ]
+        },
+        {
+          "id": "prevent-repeat",
+          "heading": "How can a small business prevent a second fraudulent payment?",
+          "answer": "Make payment verification a rule that no email can override. Confirm every new or changed bank account through a second channel, require two people to approve larger transfers and protect mailboxes with multi-factor authentication. Tell staff that delaying an urgent request to verify it is always acceptable.",
+          "paragraphs": [
+            "Use the phone number already in your records and speak to a known person. Do not use the number printed on the new invoice, and do not verify by replying to the email. Apply the rule to long-standing suppliers and to requests from the owner or director. Write down who confirmed the change, when and how.",
+            "Turn on multi-factor authentication for every mailbox, starting with finance, management and administrators. Where your provider supports them, passkeys or hardware security keys offer better resistance to phishing than codes that a user can be tricked into entering on a fake page. They do not replace payment checks: a supplier’s compromised mailbox can still send you a convincing invoice.",
+            "Consider blocking automatic forwarding outside your domain, and review existing exceptions. After the incident, hold a short review: which check was missing, how long did it take to reach the bank, and who can act when the main contact is away? Print the bank’s fraud number and your IT provider’s contact details, because email may be unavailable next time."
+          ],
+          "bullets": [
+            "Verify changed bank details by calling a number you already hold.",
+            "Require a second approver above a limit that suits your business.",
+            "Enable multi-factor authentication and disable unneeded external forwarding.",
+            "Practice the first-hour call list at least once a year."
+          ],
+          "sourceIds": [
+            "ic3-bec",
+            "cert-mailbox",
+            "cisa-rules",
+            "policja-invoices"
+          ],
+          "productId": "hardware-security-key"
+        }
+      ],
+      "faq": [
+        {
+          "question": "Can the bank reverse a business transfer sent to a fraudster?",
+          "answer": "Sometimes, but there is no guarantee. The result depends on timing, the banks involved, the payment type and whether money remains in the account. Request a recall at once and ask what documents are needed."
+        },
+        {
+          "question": "Should we shut down the whole email system?",
+          "answer": "Usually start with the affected accounts: block sign-in, revoke sessions and check the rules. If administrator accounts or several mailboxes are involved, ask your IT provider whether wider restrictions are needed."
+        },
+        {
+          "question": "How should we warn customers and suppliers?",
+          "answer": "Call the contacts at greatest risk or use another verified channel. Say which messages or bank details to distrust, ask them to hold payments and give them a known number for confirmation. Do not speculate about the cause."
+        },
+        {
+          "question": "Do we need to report an attempt if no money was lost?",
+          "answer": "Reporting an attempt can still help authorities warn others. If someone accessed your mailbox, you also need to contain the account and assess whether personal data was exposed, even when no payment was made."
+        }
+      ],
+      "sources": [
+        {
+          "id": "ic3-bec",
+          "title": "Business Email Compromise (BEC)",
+          "publisher": "FBI Internet Crime Complaint Center",
+          "url": "https://www.ic3.gov/CrimeInfo/BEC",
+          "accessedAt": "2026-12-22"
+        },
+        {
+          "id": "ic3-psa",
+          "title": "Business Email Compromise: The $55 Billion Scam",
+          "publisher": "FBI Internet Crime Complaint Center",
+          "url": "https://www.ic3.gov/PSA/2024/PSA240911",
+          "publishedAt": "2024-09-11",
+          "accessedAt": "2026-12-22"
+        },
+        {
+          "id": "ic3-ffkc",
+          "title": "Domestic Financial Fraud Kill Chain (D-FFKC) Process",
+          "publisher": "FBI Internet Crime Complaint Center",
+          "url": "https://www.ic3.gov/Outreach/Brochures/IC3-FFKC_Domestic.pdf",
+          "accessedAt": "2026-12-22"
+        },
+        {
+          "id": "cisa-rules",
+          "title": "Identify and Remove Suspicious Email Forwarding Rules (CM0082)",
+          "publisher": "CISA",
+          "url": "https://www.cisa.gov/eviction-strategies-tool/info-countermeasures/CM0082",
+          "publishedAt": "2025-03-14",
+          "accessedAt": "2026-12-22"
+        },
+        {
+          "id": "cert-mailbox",
+          "title": "Przejęta skrzynka pocztowa",
+          "publisher": "CERT Polska",
+          "url": "https://wiedza.cert.pl/sciezki-postepowania/przejeta-skrzynka-pocztowa/",
+          "accessedAt": "2026-12-22"
+        },
+        {
+          "id": "dfe-playbook",
+          "title": "Business email compromise (BEC) playbook",
+          "publisher": "UK Department for Education",
+          "url": "https://cyber-security-hub.education.gov.uk/business-email-compromise-playbook",
+          "accessedAt": "2026-12-22"
+        },
+        {
+          "id": "cbzc-report",
+          "title": "Zgłoś cyberoszustwo",
+          "publisher": "Centralne Biuro Zwalczania Cyberprzestępczości",
+          "url": "https://cbzc.policja.gov.pl/bzc/zglos-cyberprzestepstwo/464%2CZglos-cyberoszustwo.html",
+          "accessedAt": "2026-12-22"
+        },
+        {
+          "id": "policja-invoices",
+          "title": "Fałszywe faktury z podmienionym numerem konta! Firmy na celowniku cyberprzestępców",
+          "publisher": "Policja Mazowiecka",
+          "url": "https://mazowiecka.policja.gov.pl/ra/aktualnosci/aktualnosci/131942,Falszywe-faktury-z-podmienionym-numerem-konta-Firmy-na-celowniku-cyberprzestepco.html",
+          "publishedAt": "2026-04-16",
+          "accessedAt": "2026-12-22"
+        },
+        {
+          "id": "uodo-72h",
+          "title": "W jakim terminie należy zgłosić naruszenie Prezesowi UODO?",
+          "publisher": "Urząd Ochrony Danych Osobowych",
+          "url": "https://uodo.gov.pl/pl/525/2584",
+          "publishedAt": "2022-12-20",
+          "accessedAt": "2026-12-22"
+        }
+      ]
+    },
+    "pl": {
+      "title": "Przejęta poczta firmowa i fałszywy przelew: co zrobić najpierw",
+      "excerpt": "Zadzwoń do banku, zanim zaczniesz szukać przyczyny. Potem odetnij intruza od skrzynki, zabezpiecz dowody i zgłoś oszustwo. Praktyczny plan pierwszych działań dla małej firmy.",
+      "heroAlt": "Telefon z ekranem logowania odciskiem palca obok sprzętowego klucza bezpieczeństwa i laptopa na ciemnym biurku",
+      "quickAnswer": "Natychmiast zadzwoń do banku pod sprawdzony numer, zgłoś oszustwo i poproś o odwołanie przelewu. W tym samym czasie druga osoba powinna zablokować logowanie do skrzynki, zmienić hasło, zakończyć aktywne sesje i sprawdzić reguły przekazywania poczty. Zachowaj wiadomości oraz potwierdzenia płatności, a potem zawiadom policję. Szybka reakcja może ograniczyć stratę, ale nie gwarantuje odzyskania pieniędzy.",
+      "keyTakeaways": [
+        "Najpierw telefon do banku. Poproś o odwołanie lub cofnięcie przelewu i nie czekaj, aż ustalisz przebieg oszustwa.",
+        "Sama zmiana hasła nie wystarczy: zakończ sesje, sprawdź metody logowania i poszukaj reguł przekazywania, także ukrytych.",
+        "Zanim cokolwiek usuniesz, zapisz podejrzane reguły i zachowaj oryginalne wiadomości. Mogą być potrzebne policji i bankowi.",
+        "Ostrzeż klientów i dostawców telefonicznie lub innym zaufanym kanałem, a nie w przejętym wątku e-mail.",
+        "Każdą zmianę numeru rachunku potwierdzaj pod znanym wcześniej numerem telefonu, nawet jeśli wiadomość wygląda wiarygodnie."
+      ],
+      "methodology": "Redakcja Security Mood przeanalizowała 22 grudnia 2026 r. publiczne wskazówki FBI Internet Crime Complaint Center, CISA, CERT Polska, brytyjskiego Departamentu Edukacji, polskiej policji oraz Urzędu Ochrony Danych Osobowych. Połączyliśmy działania dotyczące płatności, skrzynki i zgłoszeń w jeden plan; kolejność zadań wykonywanych równolegle jest naszą oceną redakcyjną. Nie testowaliśmy produktów ani usług. To informacje ogólne, a nie porada prawna. Procedury banków i obowiązki zgłoszeniowe zależą od kraju oraz umowy.",
+      "sections": [
+        {
+          "id": "first-hour",
+          "heading": "Co zrobić w pierwszej godzinie po fałszywym przelewie?",
+          "answer": "Gdy tylko rozpoznasz oszustwo, skontaktuj się z bankiem, z którego wyszły pieniądze, i poproś o odwołanie lub cofnięcie przelewu. Użyj sprawdzonego numeru, a nie numeru z podejrzanej wiadomości. Gdy jedna osoba rozmawia z bankiem, druga powinna wstrzymać kolejne płatności, a trzecia zabezpieczyć skrzynkę.",
+          "paragraphs": [
+            "Działające przy FBI centrum IC3 zaleca, aby wraz z odwołaniem przelewu poprosić o dokument typu Hold Harmless Letter lub Letter of Indemnity. To zobowiązanie do pokrycia określonych strat, jeśli zwrot płatności zostanie później zakwestionowany. Takie dokumenty mogą mieć znaczenie zwłaszcza przy przelewach zagranicznych. Zapytaj swój bank, czego wymaga, kto musi podpisać dokumenty i jak bezpiecznie je przesłać.",
+            "Podaj bankowi informacje, które już masz: kwotę, walutę, datę, numer referencyjny przelewu, nazwę odbiorcy i numer rachunku. Wyjaśnij, że polecenie zapłaty przyszło z przejętej poczty lub od osoby podszywającej się pod firmę. Poproś o numer sprawy, nazwę zespołu, który ją prowadzi, i termin kolejnej informacji. Jeśli w sprawie uczestniczy kilka banków, skontaktuj się z każdym z nich.",
+            "Wstrzymaj inne płatności do tego samego odbiorcy. Nie realizuj też przelewów na niedawno zmienione rachunki dostawców, dopóki nie potwierdzisz ich telefonicznie. Po pierwszej próbie może przyjść następna. Policja opisała przypadek firmy, której kontrahent przelał oszustom 5 tysięcy euro. Później ktoś ponownie włamał się na skrzynkę tej firmy i zażądał od tego samego kontrahenta kolejnych 28 tysięcy euro."
+          ],
+          "bullets": [
+            "Zadzwoń do banku nadawcy i poproś o pilne odwołanie lub cofnięcie przelewu.",
+            "Zapytaj o wymagane dokumenty i zadbaj o ich szybkie podpisanie.",
+            "Wstrzymaj zaplanowane płatności i sprawdź ostatnie zmiany rachunków dostawców.",
+            "Zacznij prosty dziennik: godziny, nazwiska, decyzje i numery spraw."
+          ],
+          "sourceIds": [
+            "ic3-bec",
+            "ic3-psa",
+            "policja-invoices"
+          ]
+        },
+        {
+          "id": "contain-mailbox",
+          "heading": "Jak usunąć intruza z firmowej skrzynki e-mail?",
+          "answer": "Zablokuj logowanie do przejętego konta, zmień hasło i unieważnij aktywne sesje. Następnie sprawdź reguły skrzynki, adresy przekazywania i metody logowania. Jeśli zmienisz tylko hasło, otwarta sesja lub ukryta reguła może nadal dawać przestępcy wgląd w korespondencję.",
+          "paragraphs": [
+            "CISA wyjaśnia, że przestępcy dodają automatyczne przekazywanie poczty, aby zbierać informacje, śledzić korespondencję lub zachować dostęp po zmianie hasła. Zaleca administratorom zablokowanie logowania, zmianę haseł, unieważnienie tokenów sesji oraz zapisanie adresu przekazywania przed usunięciem reguły. Trzeba sprawdzić zarówno widoczne, jak i ukryte reguły. Poproś więc administratora lub dostawcę IT o kontrolę w narzędziach administracyjnych, a nie tylko w zwykłym widoku skrzynki.",
+            "Sprawdź także ustawienia całej organizacji, ponieważ reguły przepływu poczty mogą obejmować więcej niż jedną skrzynkę. Przejrzyj ostatnio dodane metody uwierzytelniania, dostęp pełnomocników i konta administratorów. Potem skontroluj systemy płacowe i finansowe pod kątem zmienionych rachunków lub kwot. Jeśli to samo hasło działało w innym miejscu, zmień je również tam.",
+            "Zastanów się, jak doszło do włamania. CERT Polska wśród najczęstszych przyczyn wymienia phishing, używanie tych samych haseł, które wcześniej wyciekły, oraz szkodliwe oprogramowanie kradnące dane. Jeśli podejrzewasz infekcję, zmień hasła na innym, czystym urządzeniu, a podejrzany komputer oddaj do sprawdzenia. W przeciwnym razie nowe hasło także może zostać skradzione."
+          ],
+          "bullets": [
+            "Zablokuj logowanie, zmień hasło i zakończ wszystkie aktywne sesje.",
+            "Zapisz podejrzane reguły i adresy przekazywania, a potem je wyłącz i usuń.",
+            "Usuń nieznane metody logowania, pełnomocników i połączone aplikacje.",
+            "Sprawdź konta administratorów oraz systemy płacowe i finansowe."
+          ],
+          "image": {
+            "src": "/images/blog/editorial/passkeys-hardware-keys-setup.webp",
+            "alt": "Dłonie trzymające telefon z ekranem odcisku palca i podłączające sprzętowy klucz bezpieczeństwa do laptopa",
+            "caption": "Po zabezpieczeniu konta skonfiguruj metody logowania na czystym urządzeniu i usuń te, których nie rozpoznajesz."
+          },
+          "sourceIds": [
+            "cisa-rules",
+            "cert-mailbox",
+            "dfe-playbook"
+          ],
+          "productId": "hardware-security-key"
+        },
+        {
+          "id": "whose-mailbox",
+          "heading": "Przejęto Twoją skrzynkę czy ktoś podszył się pod kontrahenta?",
+          "answer": "Na początku możesz tego nie wiedzieć i nie musisz tego ustalać przed telefonem do banku. Fałszywa wiadomość mogła wyjść z Twojego konta, z prawdziwego konta dostawcy albo z łudząco podobnego adresu. Sposób zabezpieczenia będzie inny, ale reakcja dotycząca płatności pozostaje taka sama.",
+          "paragraphs": [
+            "Porównaj pełny adres nadawcy, razem z domeną, z wcześniejszymi prawdziwymi wiadomościami. Drobna różnica w pisowni wskazuje na podszywanie się. Zgodny adres nie dowodzi jednak, że wiadomość jest bezpieczna. Policja ostrzega, że przestępcy po przejęciu firmowej poczty analizują korespondencję i w odpowiednim momencie wysyłają zmienione faktury z prawdziwego adresu firmy.",
+            "Zadzwoń do kontrahenta pod numer z umowy lub starszych, sprawdzonych dokumentów. Zapytaj, czy wysłał wiadomość, czy zmienił rachunek i czy widzi nietypowe logowania. Na tym etapie nie szukaj winnych. To, kto poniesie stratę, może zależeć od umowy, okoliczności i właściwego prawa. Zanim uznasz lub odrzucisz odpowiedzialność, porozmawiaj z prawnikiem i ubezpieczycielem."
+          ],
+          "table": {
+            "headers": [
+              "Co widzisz",
+              "Prawdopodobna sytuacja",
+              "Następny krok"
+            ],
+            "rows": [
+              [
+                "Nieznane reguły lub logowania na Twoim koncie",
+                "Ktoś miał dostęp do Twojej skrzynki",
+                "Zabezpiecz konto i oceń, jakie dane ujawniono"
+              ],
+              [
+                "Adres kontrahenta się zgadza, ale on zaprzecza wysłaniu",
+                "Jego skrzynkę mógł przejąć przestępca albo sfałszowano nadawcę",
+                "Powiadom go telefonicznie i zachowaj pełne nagłówki"
+              ],
+              [
+                "Adres różni się znakiem lub domeną",
+                "Podszywanie się z podobnego adresu",
+                "Zablokuj domenę, ostrzeż pracowników i partnerów"
+              ],
+              [
+                "Prośba przyszła tylko telefonicznie lub na czacie",
+                "Podszywanie się poza pocztą e-mail",
+                "Zapisz dane połączenia i wiadomości, sprawdź prośbę niezależnie"
+              ]
+            ]
+          },
+          "sourceIds": [
+            "policja-invoices",
+            "ic3-psa",
+            "cisa-rules"
+          ]
+        },
+        {
+          "id": "evidence-reporting",
+          "heading": "Jakie dowody zachować i gdzie zgłosić oszustwo?",
+          "answer": "Zachowaj oryginalne wiadomości z nagłówkami, faktury, potwierdzenia przelewów, logi logowania i dziennik incydentu. Zgłoś przestępstwo policji oraz zespołowi reagowania właściwemu dla Twojego kraju. Nie zwlekaj, nawet jeśli brakuje części informacji, i przekaż bankowi numer zgłoszenia.",
+          "paragraphs": [
+            "W Polsce pilnie skontaktuj się z bankiem i złóż zawiadomienie w dowolnej jednostce policji. Centralne Biuro Zwalczania Cyberprzestępczości radzi przygotować niezmienioną kopię korespondencji, numer rachunku odbiorcy i potwierdzenia przelewów. Przejęcie skrzynki zgłoś też do właściwego CSIRT-u. CERT Polska przyjmuje zgłoszenia na stronie incydent.cert.pl, ale nie może odzyskać za Ciebie konta pocztowego.",
+            "Jeśli sprawa dotyczy Stanów Zjednoczonych, złóż szczegółowe zgłoszenie na ic3.gov, niezależnie od kwoty, i podaj dane bankowe. Zespół IC3 może skontaktować się z bankiem odbiorcy, gdy sprawa spełnia jego kryteria. W 2025 r. w procedurze krajowej odnotowano 3574 incydenty, około 833 mln dolarów strat i około 507 mln dolarów zablokowanych środków, czyli 61%. Ten wynik dotyczy wyłącznie spraw objętych procedurą w USA i nie jest prognozą dla Twojej firmy.",
+            "Oceń, czy ujawniono dane osobowe. W skrzynce mogą być umowy, skany dokumentów lub listy płac. Zgodnie z art. 33 RODO administrator zgłasza naruszenie organowi nadzorczemu bez zbędnej zwłoki, w miarę możliwości w ciągu 72 godzin od jego stwierdzenia, chyba że ryzyko dla osób jest mało prawdopodobne. Gdy nie masz jeszcze wszystkich informacji, możesz wysłać do UODO zgłoszenie wstępne."
+          ],
+          "bullets": [
+            "Wyeksportuj oryginalne wiadomości, nie poprzestawaj na zrzutach ekranu.",
+            "Zapisz logi logowania i audytu, zanim zostaną automatycznie usunięte.",
+            "Zanotuj rachunek odbiorcy, numer referencyjny i dokładny czas przelewu.",
+            "Udokumentuj ocenę naruszenia danych, nawet jeśli uznasz, że zgłoszenie nie jest potrzebne."
+          ],
+          "image": {
+            "src": "/images/blog/editorial/passkeys-hardware-keys-recovery.webp",
+            "alt": "Otwarta szuflada biurka z zaklejoną kopertą, notesem i dwoma kluczami bezpieczeństwa obok telefonu",
+            "caption": "Numery spraw, potwierdzenia płatności i dziennik incydentu przechowuj razem, poza przejętą skrzynką."
+          },
+          "sourceIds": [
+            "ic3-psa",
+            "ic3-ffkc",
+            "cbzc-report",
+            "cert-mailbox",
+            "uodo-72h"
+          ]
+        },
+        {
+          "id": "prevent-repeat",
+          "heading": "Jak mała firma może zapobiec kolejnemu fałszywemu przelewowi?",
+          "answer": "Wprowadź zasadę weryfikacji płatności, której nie może uchylić żaden e-mail. Każdy nowy lub zmieniony rachunek potwierdzaj innym kanałem, przy większych kwotach wymagaj zgody dwóch osób, a skrzynki chroń uwierzytelnianiem wieloskładnikowym. Pracownicy muszą wiedzieć, że zawsze mogą opóźnić pilną płatność, aby ją sprawdzić.",
+          "paragraphs": [
+            "Użyj numeru telefonu, który masz już w dokumentach, i porozmawiaj ze znaną osobą. Nie dzwoń pod numer z nowej faktury i nie potwierdzaj zmiany odpowiedzią na e-mail. Stosuj tę zasadę także wobec stałych dostawców oraz poleceń właściciela lub prezesa. Zapisz, kto potwierdził zmianę, kiedy i w jaki sposób.",
+            "Włącz uwierzytelnianie wieloskładnikowe na każdej skrzynce, zaczynając od księgowości, kierownictwa i administratorów. Jeśli dostawca poczty je obsługuje, klucze dostępu (passkeys) lub sprzętowe klucze bezpieczeństwa lepiej chronią przed phishingiem niż kody, które można podać na fałszywej stronie. Nie zastępują jednak kontroli płatności. Przejęta skrzynka dostawcy nadal może wysłać Ci przekonującą fakturę.",
+            "Rozważ zablokowanie automatycznego przekazywania poczty poza domenę firmy i przejrzyj istniejące wyjątki. Po incydencie zorganizuj krótkie podsumowanie. Której kontroli zabrakło? Ile czasu minęło do rozmowy z bankiem? Kto działa, gdy główna osoba jest nieobecna? Wydrukuj numer banku do zgłaszania oszustw i kontakt do dostawcy IT, ponieważ następnym razem poczta może nie działać."
+          ],
+          "bullets": [
+            "Zmianę rachunku potwierdzaj telefonicznie pod numerem, który już masz.",
+            "Wymagaj drugiej akceptacji powyżej kwoty dopasowanej do skali firmy.",
+            "Włącz uwierzytelnianie wieloskładnikowe i ogranicz przekazywanie poczty na zewnątrz.",
+            "Przynajmniej raz w roku przećwicz listę telefonów na pierwszą godzinę."
+          ],
+          "sourceIds": [
+            "ic3-bec",
+            "cert-mailbox",
+            "cisa-rules",
+            "policja-invoices"
+          ],
+          "productId": "hardware-security-key"
+        }
+      ],
+      "faq": [
+        {
+          "question": "Czy bank może cofnąć firmowy przelew wysłany oszustowi?",
+          "answer": "Czasami tak, ale nie ma gwarancji. Wynik zależy od czasu reakcji, uczestniczących banków, rodzaju płatności i tego, czy pieniądze są jeszcze na rachunku. Od razu poproś o odwołanie przelewu i zapytaj o potrzebne dokumenty."
+        },
+        {
+          "question": "Czy trzeba wyłączyć całą pocztę firmową?",
+          "answer": "Zwykle zacznij od przejętych kont: zablokuj logowanie, unieważnij sesje i sprawdź reguły. Jeśli problem obejmuje konta administratorów lub kilka skrzynek, zapytaj dostawcę IT, czy potrzebne są szersze ograniczenia."
+        },
+        {
+          "question": "Jak ostrzec klientów i dostawców?",
+          "answer": "Zadzwoń do najbardziej zagrożonych kontaktów lub użyj innego sprawdzonego kanału. Powiedz, którym wiadomościom lub rachunkom nie ufać, poproś o wstrzymanie płatności i podaj znany numer do potwierdzenia. Nie spekuluj o przyczynie."
+        },
+        {
+          "question": "Czy zgłaszać próbę oszustwa, jeśli nie straciliśmy pieniędzy?",
+          "answer": "Zgłoszenie próby może pomóc służbom ostrzec innych. Jeśli ktoś uzyskał dostęp do skrzynki, musisz też zabezpieczyć konto i ocenić, czy ujawniono dane osobowe, nawet gdy nie wykonano żadnej płatności."
+        }
+      ],
+      "sources": [
+        {
+          "id": "ic3-bec",
+          "title": "Business Email Compromise (BEC)",
+          "publisher": "FBI Internet Crime Complaint Center",
+          "url": "https://www.ic3.gov/CrimeInfo/BEC",
+          "accessedAt": "2026-12-22"
+        },
+        {
+          "id": "ic3-psa",
+          "title": "Business Email Compromise: The $55 Billion Scam",
+          "publisher": "FBI Internet Crime Complaint Center",
+          "url": "https://www.ic3.gov/PSA/2024/PSA240911",
+          "publishedAt": "2024-09-11",
+          "accessedAt": "2026-12-22"
+        },
+        {
+          "id": "ic3-ffkc",
+          "title": "Domestic Financial Fraud Kill Chain (D-FFKC) Process",
+          "publisher": "FBI Internet Crime Complaint Center",
+          "url": "https://www.ic3.gov/Outreach/Brochures/IC3-FFKC_Domestic.pdf",
+          "accessedAt": "2026-12-22"
+        },
+        {
+          "id": "cisa-rules",
+          "title": "Identify and Remove Suspicious Email Forwarding Rules (CM0082)",
+          "publisher": "CISA",
+          "url": "https://www.cisa.gov/eviction-strategies-tool/info-countermeasures/CM0082",
+          "publishedAt": "2025-03-14",
+          "accessedAt": "2026-12-22"
+        },
+        {
+          "id": "cert-mailbox",
+          "title": "Przejęta skrzynka pocztowa",
+          "publisher": "CERT Polska",
+          "url": "https://wiedza.cert.pl/sciezki-postepowania/przejeta-skrzynka-pocztowa/",
+          "accessedAt": "2026-12-22"
+        },
+        {
+          "id": "dfe-playbook",
+          "title": "Business email compromise (BEC) playbook",
+          "publisher": "UK Department for Education",
+          "url": "https://cyber-security-hub.education.gov.uk/business-email-compromise-playbook",
+          "accessedAt": "2026-12-22"
+        },
+        {
+          "id": "cbzc-report",
+          "title": "Zgłoś cyberoszustwo",
+          "publisher": "Centralne Biuro Zwalczania Cyberprzestępczości",
+          "url": "https://cbzc.policja.gov.pl/bzc/zglos-cyberprzestepstwo/464%2CZglos-cyberoszustwo.html",
+          "accessedAt": "2026-12-22"
+        },
+        {
+          "id": "policja-invoices",
+          "title": "Fałszywe faktury z podmienionym numerem konta! Firmy na celowniku cyberprzestępców",
+          "publisher": "Policja Mazowiecka",
+          "url": "https://mazowiecka.policja.gov.pl/ra/aktualnosci/aktualnosci/131942,Falszywe-faktury-z-podmienionym-numerem-konta-Firmy-na-celowniku-cyberprzestepco.html",
+          "publishedAt": "2026-04-16",
+          "accessedAt": "2026-12-22"
+        },
+        {
+          "id": "uodo-72h",
+          "title": "W jakim terminie należy zgłosić naruszenie Prezesowi UODO?",
+          "publisher": "Urząd Ochrony Danych Osobowych",
+          "url": "https://uodo.gov.pl/pl/525/2584",
+          "publishedAt": "2022-12-20",
+          "accessedAt": "2026-12-22"
+        }
+      ]
+    }
+  }
+}
