@@ -4,6 +4,7 @@ import {
   buildAmazonAffiliateUrl,
   getTrafficContextFromSearchParams,
 } from "@/lib/affiliate";
+import { defaultLocale, isLocale, localeCookieName } from "@/lib/i18n/config";
 import { TRACKING_COOKIES, sanitizeTrackingValue } from "@/lib/tracking";
 
 type GoRouteContext = {
@@ -33,7 +34,9 @@ export async function GET(request: NextRequest, context: GoRouteContext) {
   const destination = buildAmazonAffiliateUrl(productId, { source, campaign, pinId }, quantity);
 
   if (!destination) {
-    return NextResponse.redirect(new URL("/favorites", request.url), 307);
+    const cookieLocale = request.cookies.get(localeCookieName)?.value;
+    const locale = isLocale(cookieLocale) ? cookieLocale : defaultLocale;
+    return NextResponse.redirect(new URL("/" + locale + "/favorites", request.url), 307);
   }
 
   return NextResponse.redirect(destination, 307);

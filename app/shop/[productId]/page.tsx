@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { notFound, redirect } from "next/navigation";
+import { notFound, permanentRedirect } from "next/navigation";
 
 import { ShopProductSales } from "@/components/shop/shop-product-sales";
 import { ShopPageIntro } from "@/components/shop/shop-page-intro";
@@ -39,12 +39,12 @@ export default async function ShopProductPage({ params }: Props) {
   const product = getShopProductById(productId);
   if (!product) notFound();
 
+  const locale = await getRequestLocale();
+
   // Canonical page for these lives at /favorites/[productId] instead.
   if (product.hideFromShopCatalog) {
-    redirect(`/favorites/${productId}`);
+    permanentRedirect(localizePathname(`/favorites/${productId}`, locale));
   }
-
-  const locale = await getRequestLocale();
   const seo = shopPageSeo[product.id];
   const related = getCatalogShopProducts().filter((p) => p.id !== product.id).slice(0, 2);
   const pageUrl = toAbsoluteUrl(localizePathname(`/shop/${product.id}`, locale));
