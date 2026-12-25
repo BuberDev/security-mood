@@ -78,9 +78,11 @@ export async function generateMetadata(): Promise<Metadata> {
       },
     },
     alternates: getLocalizedAlternates("/", locale),
-    verification: process.env.GOOGLE_SITE_VERIFICATION
-      ? { google: process.env.GOOGLE_SITE_VERIFICATION }
-      : undefined,
+    verification: {
+      google:
+        process.env.GOOGLE_SITE_VERIFICATION ??
+        "4JzTK_YFSP_AjN3gG8iRqid8Pb10-lYGl0KM5EVoh4k",
+    },
   };
 }
 
