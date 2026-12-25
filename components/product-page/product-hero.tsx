@@ -1,3 +1,5 @@
+import { getRequestLocale } from "@/lib/i18n/request";
+import { translateText } from "@/lib/i18n/messages";
 import Image from "next/image";
 import { Check, Star } from "lucide-react";
 
@@ -18,7 +20,8 @@ type ProductHeroProps = {
   keyBenefits: string[];
 };
 
-export function ProductHero({ product, proof, emotionalHook, bestFor, keyBenefits }: ProductHeroProps) {
+export async function ProductHero({ product, proof, emotionalHook, bestFor, keyBenefits }: ProductHeroProps) {
+  const locale = await getRequestLocale();
   return (
     <section className="border-b border-white/10 pb-14 pt-14 md:pb-20 md:pt-20">
       <Container>
@@ -26,10 +29,11 @@ export function ProductHero({ product, proof, emotionalHook, bestFor, keyBenefit
           <div className="relative aspect-[4/5] overflow-hidden rounded-[2rem] border border-white/12 bg-white/[0.02]">
             <Image
               src={product.image}
-              alt={product.imageAlt}
+              alt={translateText(locale, product.imageAlt)}
               fill
               priority
-              sizes="(max-width: 1024px) 100vw, 52vw"
+              fetchPriority="high"
+              sizes="(max-width: 1024px) 92vw, 52vw"
               className="object-top object-cover"
             />
             <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/20 via-transparent to-transparent" />

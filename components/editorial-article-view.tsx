@@ -1,3 +1,4 @@
+import { translateText } from "@/lib/i18n/messages";
 import Image from "next/image";
 import { CheckCircle2, ExternalLink, ShieldCheck } from "lucide-react";
 
@@ -23,14 +24,14 @@ function ProductCallout({ productId, locale }: { productId: string; locale: Loca
   return (
     <aside className="my-10 grid gap-5 rounded-3xl border border-accent-gold/30 bg-accent-gold/[0.05] p-6 sm:grid-cols-[120px_1fr] sm:items-center">
       <div className="relative aspect-square overflow-hidden rounded-2xl border border-white/10">
-        <Image src={product.image} alt={product.imageAlt} fill sizes="120px" className="object-cover" />
+        <Image src={product.image} alt={translateText(locale, product.imageAlt)} fill sizes="120px" className="object-cover" />
       </div>
       <div>
         <p className="text-xs uppercase tracking-[0.17em] text-accent-gold">
           {locale === "pl" ? "Powiązane rozwiązanie" : "Related solution"}
         </p>
-        <h3 className="mt-2 font-heading text-2xl text-text-primary">{product.name}</h3>
-        <p className="mt-2 text-sm leading-relaxed text-text-secondary">{product.benefit}</p>
+        <h3 className="mt-2 font-heading text-2xl text-text-primary">{translateText(locale, product.name)}</h3>
+        <p className="mt-2 text-sm leading-relaxed text-text-secondary">{translateText(locale, product.benefit)}</p>
         <LocalizedLink
           href={`/favorites/${product.id}`}
           className="mt-4 inline-flex items-center gap-2 text-sm font-semibold text-accent-gold hover:text-text-primary"
@@ -104,7 +105,7 @@ export function EditorialArticleView({ article, locale }: EditorialArticleViewPr
       <article>
         <header className="relative isolate overflow-hidden border-b border-white/10">
           <div className="relative h-[58vh] min-h-[440px]">
-            <Image src={article.heroImage} alt={content.heroAlt} fill priority sizes="100vw" className="object-cover" />
+            <Image src={article.heroImage} alt={content.heroAlt} fill priority fetchPriority="high" sizes="100vw" className="object-cover" />
             <div className="absolute inset-0 bg-gradient-to-t from-black via-black/55 to-black/10" />
           </div>
           <Container className="relative -mt-56 pb-14">

@@ -1,3 +1,5 @@
+import { getRequestLocale } from "@/lib/i18n/request";
+import { translateText } from "@/lib/i18n/messages";
 import Image from "next/image";
 import { Clock3 } from "lucide-react";
 
@@ -11,7 +13,8 @@ import { getAffiliateRoute } from "@/lib/affiliate";
 import { getCommerceCtaLabel } from "@/lib/commerce";
 import { getGlowRoutineSteps, getProductProof } from "@/lib/site-data";
 
-export function RoutineSection() {
+export async function RoutineSection() {
+  const locale = await getRequestLocale();
   const steps = getGlowRoutineSteps();
 
   return (
@@ -33,7 +36,7 @@ export function RoutineSection() {
                   <div className="relative aspect-square overflow-hidden rounded-2xl">
                     <Image
                       src={step.product.image}
-                      alt={step.product.imageAlt}
+                      alt={translateText(locale, step.product.imageAlt)}
                       fill
                       sizes="(max-width: 768px) 100vw, 120px"
                       className="object-top object-cover"

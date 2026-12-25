@@ -15,8 +15,8 @@
   --color-text-primary: var(--text-primary);
   --color-text-secondary: var(--text-secondary);
 
-  --font-body: "Inter", "Helvetica Neue", sans-serif;
-  --font-heading: "Playfair Display", Georgia, serif;
+  --font-body: var(--font-inter), "Inter Fallback", "Helvetica Neue", sans-serif;
+  --font-heading: var(--font-playfair), "Playfair Fallback", Georgia, serif;
   --font-sans: var(--font-body);
   --font-serif: var(--font-heading);
 }
@@ -34,7 +34,7 @@ body {
 body {
   background: var(--background-primary);
   color: var(--text-primary);
-  font-family: "Inter", "Helvetica Neue", sans-serif;
+  font-family: var(--font-inter), "Inter Fallback", "Helvetica Neue", sans-serif;
   text-rendering: optimizeLegibility;
 }
 
@@ -44,7 +44,7 @@ h3,
 h4,
 h5,
 h6 {
-  font-family: "Playfair Display", Georgia, serif;
+  font-family: var(--font-playfair), "Playfair Fallback", Georgia, serif;
   letter-spacing: 0.01em;
 }
 
@@ -67,4 +67,23 @@ a {
     radial-gradient(circle at 18% 18%, rgb(201 169 110 / 18%), transparent 42%),
     radial-gradient(circle at 75% 20%, rgb(245 241 235 / 10%), transparent 40%),
     rgb(255 255 255 / 1%);
+}
+
+
+/* Keep the fallback font metrics close to the web fonts so the swap doesn't shift the hero heading. */
+@font-face {
+  font-family: "Playfair Fallback";
+  src: local("Georgia"), local("Times New Roman");
+  size-adjust: 108%;
+  ascent-override: 100%;
+  descent-override: 25%;
+  line-gap-override: 0%;
+}
+@font-face {
+  font-family: "Inter Fallback";
+  src: local("Arial");
+  size-adjust: 107%;
+  ascent-override: 90%;
+  descent-override: 22%;
+  line-gap-override: 0%;
 }

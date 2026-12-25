@@ -7,6 +7,7 @@ type HeadingProps = {
   description?: string;
   align?: "left" | "center";
   className?: string;
+  as?: "h1" | "h2";
 };
 
 export function Heading({
@@ -15,6 +16,7 @@ export function Heading({
   description,
   align = "left",
   className,
+  as: Tag = "h2",
 }: HeadingProps) {
   return (
     <div className={cn(align === "center" && "text-center", className)}>
@@ -23,9 +25,9 @@ export function Heading({
           <T text={eyebrow} />
         </p>
       ) : null}
-      <h2 className="max-w-4xl font-heading text-3xl leading-[1.15] text-text-primary sm:text-4xl md:text-5xl">
+      <Tag className="max-w-4xl font-heading text-3xl leading-[1.15] text-text-primary sm:text-4xl md:text-5xl">
         <T text={title} />
-      </h2>
+      </Tag>
       {description ? (
         <p className="mt-5 max-w-3xl text-base leading-relaxed text-text-secondary md:text-lg">
           <T text={description} />

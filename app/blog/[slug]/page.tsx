@@ -13,12 +13,15 @@ import { T } from "@/components/translated-text";
 import { Badge } from "@/components/ui/badge";
 import { EditorialArticleView } from "@/components/editorial-article-view";
 import { getAffiliateRoute } from "@/lib/affiliate";
+import { legacyExpansions } from "@/lib/legacy-article-expansion";
+import { LocalizedLink } from "@/components/localized-link";
 import { getCommerceCtaLabel } from "@/lib/commerce";
 import { getEditorialArticle, getEditorialArticles } from "@/lib/editorial-articles";
-import { getLocalizedAlternates } from "@/lib/i18n/path";
+import { buildPageMetadata } from "@/lib/page-metadata";
+import { localizePathname } from "@/lib/i18n/path";
 import { getRequestLocale } from "@/lib/i18n/request";
 import { translateText } from "@/lib/i18n/messages";
-import { generateBreadcrumbsJsonLd, toAbsoluteUrl, toJsonLd } from "@/lib/seo";
+import { breadcrumbLabels, generateBreadcrumbsJsonLd, localizedAbsoluteUrl, toAbsoluteUrl, toJsonLd } from "@/lib/seo";
 import {
   articles,
   getArticleBySlug,
@@ -27,7 +30,6 @@ import {
   getProductProof,
   getProductsByIds,
   getRelatedArticles,
-  siteMeta,
 } from "@/lib/site-data";
 
 type ArticlePageProps = {
@@ -49,28 +51,18 @@ export async function generateMetadata({ params }: ArticlePageProps): Promise<Me
 
   if (editorialArticle) {
     const content = editorialArticle.locales[locale];
-    return {
-      title: { absolute: `${content.title} | Security Mood` },
+    return buildPageMetadata({
+      locale,
+      path: `/blog/${editorialArticle.slug}`,
+      title: content.title,
       description: content.excerpt,
-      alternates: getLocalizedAlternates(`/blog/${editorialArticle.slug}`, locale),
-      keywords: [editorialArticle.categoryId, "FIDO", "passkeys", "phishing-resistant MFA", ...siteMeta.keywords],
-      openGraph: {
-        title: content.title,
-        description: content.excerpt,
-        url: `/blog/${editorialArticle.slug}`,
-        images: [{ url: editorialArticle.heroImage, width: 1200, height: 630, alt: content.heroAlt }],
-        type: "article",
-        publishedTime: editorialArticle.publishedAt,
-        modifiedTime: editorialArticle.updatedAt,
-        authors: [editorialArticle.author.name],
-      },
-      twitter: {
-        card: "summary_large_image",
-        title: content.title,
-        description: content.excerpt,
-        images: [editorialArticle.heroImage],
-      },
-    };
+      image: editorialArticle.heroImage,
+      imageAlt: content.heroAlt,
+      type: "article",
+      publishedTime: editorialArticle.publishedAt,
+      modifiedTime: editorialArticle.updatedAt,
+      authors: [editorialArticle.author.name],
+    });
   }
 
   if (!article) {
@@ -79,33 +71,24 @@ export async function generateMetadata({ params }: ArticlePageProps): Promise<Me
     };
   }
 
-  const title = translateText(locale, article.title);
-  const description = translateText(locale, article.excerpt);
+  const title = translateText(locale, article.title).replace(/\s+Guide$/, "");
 
-  return {
-    title: { absolute: `${title} | Security Mood Guide` },
-    description,
-    alternates: getLocalizedAlternates(`/blog/${article.slug}`, locale),
-    keywords: [article.categoryId, "buying guide", "security guide", ...siteMeta.keywords],
-    openGraph: {
-      title,
-      description,
-      url: `/blog/${article.slug}`,
-      images: [{ url: article.heroImage, width: 1200, height: 630, alt: article.heroAlt }],
-      type: "article",
-      publishedTime: article.publishedAt,
-      authors: ["Security Mood Editorial"],
-    },
-    twitter: {
-      card: "summary_large_image",
-      title,
-      description,
-      images: [article.heroImage],
-    },
-  };
+  return buildPageMetadata({
+    locale,
+    path: `/blog/${article.slug}`,
+    title,
+    description: translateText(locale, article.excerpt),
+    image: article.heroImage,
+    imageAlt: translateText(locale, article.heroAlt),
+    type: "article",
+    publishedTime: article.publishedAt,
+    authors: ["Security Mood Editorial"],
+  });
+
 }
 
-function ArticleProductBlock({ productId }: { productId: string }) {
+async function ArticleProductBlock({ productId }: { productId: string }) {
+  const locale = await getRequestLocale();
   const product = getProductById(productId);
 
   if (!product) {
@@ -120,7 +103,7 @@ function ArticleProductBlock({ productId }: { productId: string }) {
         <div className="relative aspect-[2/3] overflow-hidden rounded-2xl border border-white/10">
           <Image
             src={product.image}
-            alt={product.imageAlt}
+            alt={translateText(locale, product.imageAlt)}
             fill
             sizes="(max-width: 768px) 100vw, 220px"
             className="object-top object-cover"
@@ -220,25 +203,23 @@ export default async function ArticlePage({ params }: ArticlePageProps) {
 
   const category = getCategoryById(article.categoryId);
   const relatedArticles = getRelatedArticles(article.slug, article.categoryId);
-  const stickyProducts = getProductsByIds([
-    "silk-sleep-mask",
-    "retinol-serum",
-    "body-oil",
-    "bath-salts",
-  ]);
+  const stickyProducts = getProductsByIds([...new Set(article.sections.map((section) => section.productId))]);
   const recommendedLanding = getRecommendedLanding(article.slug, article.categoryId);
 
+  const expansion = legacyExpansions[article.slug];
   const breadcrumbsJsonLd = generateBreadcrumbsJsonLd([
-    { name: "Home", item: "/" },
-    { name: "Journal", item: "/blog" },
-    ...(category ? [{ name: category.name, item: `/blog?category=${category.id}` }] : []),
-    { name: article.title, item: `/blog/${article.slug}` },
-  ]);
+    { name: breadcrumbLabels.home[locale], item: "/" },
+    { name: breadcrumbLabels.blog[locale], item: "/blog" },
+    ...(category ? [{ name: translateText(locale, category.name), item: `/blog?category=${category.id}` }] : []),
+    { name: translateText(locale, article.title), item: `/blog/${article.slug}` },
+  ], locale);
 
-  const faqs = article.sections.map((section) => ({
-    question: section.title,
-    answer: section.copy,
-  }));
+  const faqs = expansion
+    ? expansion.faq.map((item) => ({ question: item.q[locale], answer: item.a[locale] }))
+    : article.sections.map((section) => ({
+        question: translateText(locale, section.title),
+        answer: translateText(locale, section.copy),
+      }));
 
   const faqJsonLd = {
     "@context": "https://schema.org",
@@ -261,19 +242,20 @@ export default async function ArticlePage({ params }: ArticlePageProps) {
     "@graph": [
       {
         "@type": "BlogPosting",
-        "@id": toAbsoluteUrl(`/blog/${article.slug}#article`),
-        headline: article.title,
-        description: article.excerpt,
+        "@id": `${toAbsoluteUrl(localizePathname(`/blog/${article.slug}`, locale))}#article`,
+        headline: translateText(locale, article.title),
+        description: translateText(locale, article.excerpt),
+        inLanguage: locale,
         datePublished: article.publishedAt,
         author: {
           "@type": "Organization",
           "@id": toAbsoluteUrl("/#organization"),
           name: "Security Mood Editorial",
-          url: toAbsoluteUrl("/"),
+          url: localizedAbsoluteUrl("/", locale),
         },
         image: [toAbsoluteUrl(article.heroImage)],
-        mainEntityOfPage: toAbsoluteUrl(`/blog/${article.slug}`),
-        articleSection: category?.name ?? article.categoryId,
+        mainEntityOfPage: toAbsoluteUrl(localizePathname(`/blog/${article.slug}`, locale)),
+        articleSection: category ? translateText(locale, category.name) : article.categoryId,
         publisher: {
           "@type": "Organization",
           "@id": toAbsoluteUrl("/#organization"),
@@ -312,6 +294,7 @@ export default async function ArticlePage({ params }: ArticlePageProps) {
             alt={article.heroAlt}
             fill
             priority
+            fetchPriority="high"
             sizes="100vw"
             className="object-cover"
           />
@@ -394,6 +377,58 @@ export default async function ArticlePage({ params }: ArticlePageProps) {
                 </div>
               ))}
 
+              {expansion ? (
+                <>
+                  {expansion.sections.map((section) => (
+                    <div key={section.id} className="mb-8 scroll-mt-28 rounded-3xl border border-white/10 bg-white/[0.02] p-6 md:p-8" id={section.id}>
+                      <h2 className="font-heading text-3xl leading-tight">{section.title[locale]}</h2>
+                      {section.paragraphs.map((paragraph) => (
+                        <p key={paragraph.en} className="mt-4 text-base leading-relaxed text-text-secondary">{paragraph[locale]}</p>
+                      ))}
+                      {section.bullets ? (
+                        <ul className="mt-4 list-disc space-y-2 pl-5 text-base leading-relaxed text-text-secondary">
+                          {section.bullets.map((bullet) => (
+                            <li key={bullet.en}>{bullet[locale]}</li>
+                          ))}
+                        </ul>
+                      ) : null}
+                      {section.productId ? (
+                        <p className="mt-5">
+                          <LocalizedLink href={`/favorites/${section.productId}`} className="text-sm font-semibold text-accent-gold hover:text-text-primary">
+                            {locale === "pl" ? "Zobacz powiązany produkt →" : "See the related product →"}
+                          </LocalizedLink>
+                        </p>
+                      ) : null}
+                    </div>
+                  ))}
+
+                  <div className="mb-8 rounded-3xl border border-white/10 bg-white/[0.02] p-6 md:p-8">
+                    <h2 className="font-heading text-3xl leading-tight">{locale === "pl" ? "Najczęstsze pytania" : "Frequently asked questions"}</h2>
+                    <dl className="mt-4 space-y-5">
+                      {expansion.faq.map((item) => (
+                        <div key={item.q.en}>
+                          <dt className="font-semibold text-text-primary">{item.q[locale]}</dt>
+                          <dd className="mt-2 text-base leading-relaxed text-text-secondary">{item.a[locale]}</dd>
+                        </div>
+                      ))}
+                    </dl>
+                  </div>
+
+                  <div className="mb-8 rounded-3xl border border-white/10 bg-white/[0.02] p-6 md:p-8">
+                    <h2 className="font-heading text-2xl leading-tight">{locale === "pl" ? "Źródła" : "Sources"}</h2>
+                    <ul className="mt-4 space-y-2 text-sm text-text-secondary">
+                      {expansion.sources.map((source) => (
+                        <li key={source.url}>
+                          <a href={source.url} target="_blank" rel="noreferrer" className="underline decoration-accent-gold/60 underline-offset-4 hover:text-text-primary">
+                            {source.publisher}: {source.title}
+                          </a>
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                </>
+              ) : null}
+
               {article.sections.length % 2 !== 0 ? (
                 <ArticleProductBlock productId={article.sections[article.sections.length - 1].productId} />
               ) : null}
@@ -430,10 +465,8 @@ export default async function ArticlePage({ params }: ArticlePageProps) {
 
                       return (
                         <li key={product.id}>
-                          <a
-                            href={getAffiliateRoute(product.id, "article-sidebar")}
-                            target="_blank"
-                            rel="noopener noreferrer sponsored"
+                          <LocalizedLink
+                            href={`/favorites/${product.id}`}
                             className="group block rounded-lg border border-transparent px-2 py-2 text-sm text-text-secondary transition-colors hover:border-white/10 hover:text-text-primary"
                           >
                             <span className="flex items-center justify-between gap-2">
@@ -443,7 +476,7 @@ export default async function ArticlePage({ params }: ArticlePageProps) {
                             <span className="mt-1 block text-xs uppercase tracking-[0.14em] text-accent-gold">
                               <T text={proof.reviews} />
                             </span>
-                          </a>
+                          </LocalizedLink>
                         </li>
                       );
                     })}

@@ -1,8 +1,16 @@
+import type { Metadata } from "next";
+
 import { Container } from "@/components/container";
 import { CTAButton } from "@/components/cta-button";
 import { LocalizedLink } from "@/components/localized-link";
 import { Section } from "@/components/section";
 import { T } from "@/components/translated-text";
+
+export const metadata: Metadata = {
+  title: { absolute: "404 | Security Mood" },
+  robots: { index: false, follow: true },
+  alternates: { canonical: null },
+};
 
 export default function NotFound() {
   return (

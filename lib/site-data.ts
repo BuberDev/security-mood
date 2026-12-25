@@ -824,7 +824,7 @@ export const productProofById: Record<string, ProductProof> = {
   },
   "tactical-pen": {
     rating: 4.9,
-    reviews: "USA-Made Quality",
+    reviews: "Editor pick",
     socialProof: "Most loved by routine creators",
     highlights: [
       "Custom-molded for perfect fit",

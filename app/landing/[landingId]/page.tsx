@@ -14,18 +14,16 @@ import { Section } from "@/components/section";
 import { T } from "@/components/translated-text";
 import { Badge } from "@/components/ui/badge";
 import { getAffiliateRoute } from "@/lib/affiliate";
-import { getLocalizedAlternates } from "@/lib/i18n/path";
+import { buildPageMetadata } from "@/lib/page-metadata";
 import { getRequestLocale } from "@/lib/i18n/request";
 import { translateText } from "@/lib/i18n/messages";
-import { generateBreadcrumbsJsonLd, generateFaqJsonLd, toAbsoluteUrl, toJsonLd } from "@/lib/seo";
+import { breadcrumbLabels, generateBreadcrumbsJsonLd, localizedAbsoluteUrl, generateFaqJsonLd, toAbsoluteUrl, toJsonLd } from "@/lib/seo";
 import {
   getArticlesBySlugs,
   getCategoryById,
   getLandingPageBySlug,
   getLandingPages,
-  getProductProof,
   getProductsByIds,
-  siteMeta,
 } from "@/lib/site-data";
 
 type LandingPageProps = {
@@ -47,33 +45,23 @@ export async function generateMetadata({ params }: LandingPageProps): Promise<Me
     };
   }
 
-  const title = translateText(locale, page.title);
-  const description = translateText(locale, page.description);
+  return buildPageMetadata({
+    locale,
+    path: `/landing/${page.slug}`,
+    title: translateText(locale, page.title),
+    description: translateText(locale, page.description),
+    image: page.heroImage,
+    imageAlt: translateText(locale, page.heroAlt),
+    type: "article",
+    publishedTime: page.publishedAt,
+  });
 
-  return {
-    title: `${title} | Security Mood`,
-    description,
-    alternates: getLocalizedAlternates(`/landing/${page.slug}`, locale),
-    keywords: [page.title, page.categoryId, "Amazon affiliate landing page", ...siteMeta.keywords],
-    openGraph: {
-      title,
-      description,
-      url: `/landing/${page.slug}`,
-      images: [{ url: page.heroImage, width: 1200, height: 630, alt: page.heroAlt }],
-      type: "article",
-    },
-    twitter: {
-      card: "summary_large_image",
-      title,
-      description,
-      images: [page.heroImage],
-    },
-  };
 }
 
 export default async function LandingPage({ params }: LandingPageProps) {
   const { landingId } = await params;
   const page = getLandingPageBySlug(landingId);
+  const locale = await getRequestLocale();
 
   if (!page) {
     notFound();
@@ -86,19 +74,19 @@ export default async function LandingPage({ params }: LandingPageProps) {
   const audiencePaths = page.audiencePaths ?? [];
 
   const breadcrumbsJsonLd = generateBreadcrumbsJsonLd([
-    { name: "Home", item: "/" },
-    { name: "Landing Pages", item: "/landing" },
-    { name: page.title, item: `/landing/${page.slug}` },
-  ]);
+    { name: breadcrumbLabels.home[locale], item: "/" },
+    { name: breadcrumbLabels.landing[locale], item: "/landing" },
+    { name: translateText(locale, page.title), item: `/landing/${page.slug}` },
+  ], locale);
 
   const faqJsonLd = generateFaqJsonLd(page.faqs);
 
   const landingJsonLd = {
     "@context": "https://schema.org",
     "@type": "CollectionPage",
-    name: page.title,
-    description: page.description,
-    url: toAbsoluteUrl(`/landing/${page.slug}`),
+    name: translateText(locale, page.title),
+    description: translateText(locale, page.description),
+    url: localizedAbsoluteUrl(`/landing/${page.slug}`, locale),
     isPartOf: {
       "@type": "WebSite",
       "@id": toAbsoluteUrl("/#website"),
@@ -108,44 +96,12 @@ export default async function LandingPage({ params }: LandingPageProps) {
       url: toAbsoluteUrl(page.heroImage),
     },
     mainEntity: products.map((product) => {
-      const proof = getProductProof(product.id);
       return {
         "@type": "Product",
-        name: product.name,
-        description: product.description,
+        name: translateText(locale, product.name),
+        description: translateText(locale, product.description),
         image: [toAbsoluteUrl(product.image)],
-        url: toAbsoluteUrl(`/favorites/${product.id}`),
-        brand: {
-          "@type": "Brand",
-          "@id": toAbsoluteUrl("/#organization"),
-          name: "Security Mood",
-        },
-        aggregateRating: {
-          "@type": "AggregateRating",
-          ratingValue: proof.rating,
-          reviewCount: Number.parseInt(proof.reviews.replace(/[^\d]/g, ""), 10) || 1000,
-        },
-        review: {
-          "@type": "Review",
-          reviewRating: {
-            "@type": "Rating",
-            ratingValue: proof.rating,
-          },
-          author: {
-            "@type": "Person",
-            name: "Security Mood Editorial",
-          },
-        },
-        offers: {
-          "@type": "Offer",
-          availability: "https://schema.org/InStock",
-          priceCurrency: "USD",
-          ...(product.price !== undefined && { price: product.price }),
-          url: toAbsoluteUrl(`/go/${product.id}`),
-          seller: {
-            "@id": toAbsoluteUrl("/#organization"),
-          },
-        },
+        url: localizedAbsoluteUrl(`/favorites/${product.id}`, locale),
       };
     }),
   };
