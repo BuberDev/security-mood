@@ -1,0 +1,524 @@
+{
+  "version": 1,
+  "topicKey": "pets-family-emergency-plan",
+  "slug": "pets-family-emergency-plan",
+  "status": "published",
+  "categoryId": "emergency-prep",
+  "publishedAt": "2026-12-25",
+  "updatedAt": "2026-12-25",
+  "heroImage": "/images/blog/editorial/pets-emergency-hero.svg",
+  "author": {
+    "name": "Security Mood Research Desk",
+    "role": {
+      "en": "Security and resilience editorial team",
+      "pl": "Redakcja bezpieczeństwa i odporności"
+    },
+    "credentials": {
+      "en": "Guidance reviewed against public-agency sources; no certification or laboratory testing is claimed.",
+      "pl": "Porady zweryfikowane na podstawie źródeł instytucji publicznych; nie deklarujemy certyfikacji ani badań laboratoryjnych."
+    }
+  },
+  "internalLinks": [
+    {
+      "href": "/blog/home-fire-escape-plan",
+      "label": {
+        "en": "How to make and practice a home fire escape plan",
+        "pl": "Jak przygotować i przećwiczyć plan ewakuacji z domu podczas pożaru"
+      }
+    },
+    {
+      "href": "/blog/emergency-water-storage-home",
+      "label": {
+        "en": "Emergency water storage at home: quantities, containers and a practical recovery plan",
+        "pl": "Awaryjne przechowywanie wody w domu: ilości, pojemniki i powrót do normalnego korzystania"
+      }
+    },
+    {
+      "href": "/blog/household-communications-plan-outage",
+      "label": {
+        "en": "A Household Communication Plan for Mobile and Internet Outages",
+        "pl": "Plan łączności dla domu na wypadek awarii sieci komórkowej i internetu"
+      }
+    },
+    {
+      "href": "/blog/emergency-planning-accessibility",
+      "label": {
+        "en": "An emergency plan that works for older adults and people with disabilities",
+        "pl": "Plan awaryjny dla seniorów i osób z niepełnosprawnościami"
+      }
+    }
+  ],
+  "productIds": [
+    "solar-emergency-radio"
+  ],
+  "locales": {
+    "en": {
+      "title": "Pets in a family emergency plan: kit, ID and evacuation",
+      "excerpt": "How to include dogs, cats and other animals in your household emergency plan: where they can stay, what to pack, how to keep ID current and how to practice leaving quickly.",
+      "heroAlt": "Illustration of a dog sitting beside a cat in a carrier and a packed pet go-bag",
+      "quickAnswer": "Decide now where your pet can stay, because many public shelters and hotels do not accept animals. Microchip it, register current contact details, and pack food, water, medicine, records and a carrier or leash. Agree which person collects which animal, and name a neighbor who can help if you are away. If officials tell you to evacuate, take your pet with you.",
+      "keyTakeaways": [
+        "Confirm at least two places that will accept your pet before you need them.",
+        "A microchip helps only if it is registered and your phone number is current.",
+        "Keep a larger kit for staying home and a lightweight one for leaving.",
+        "Practice with the carrier while everyone is calm, and learn where your pet hides.",
+        "If you are ordered to leave, take your animals with you whenever it is possible."
+      ],
+      "methodology": "We compared current pet-preparedness guidance from Ready.gov, the CDC and the Polish government's safety guide, and checked EU travel rules with Poland's General Veterinary Inspectorate. Where agencies recommend different supply quantities, we show both. This is general planning information, not veterinary advice; ask your veterinarian about your animal's medicines, first aid and special needs.",
+      "sections": [
+        {
+          "id": "where-pets-can-stay",
+          "heading": "Decide where your pet can stay before you need to leave",
+          "answer": "Accommodation is the part of a pet plan most likely to fail on the day. Ready.gov warns that many public shelters and hotels do not allow pets inside, so an address that works for the family may not work for the dog.",
+          "paragraphs": [
+            "Start with people you know. A relative or friend outside the area likely to be affected is a sensible first choice, provided they have agreed and know how many animals to expect. The CDC also suggests looking at boarding facilities, veterinary clinics, animal shelters and pet-friendly hotels, particularly along evacuation routes. Ask each one about species, size limits and required vaccination records.",
+            "Then call your local authority. In the United States, that is usually the emergency management office or animal control. In Poland, the government safety guide says the owner is responsible for evacuating animals, the local crisis management center coordinates it, and the municipal office can explain the arrangements in your area. Ask whether a reception point accepts animals and what you must bring.",
+            "Finally, plan for the day you are not at home. Ready.gov and the CDC both recommend a buddy system: a trusted neighbor, friend or relative who can check on your animals and evacuate them if necessary. Make sure that person can get in, knows the animals and knows where the kit is kept. Agree in advance where you will meet."
+          ],
+          "bullets": [
+            "Write down two confirmed places to stay, with phone numbers and any pet limits.",
+            "Name one neighbor who can collect your pet when nobody is home.",
+            "Save the number of a veterinary clinic near your planned destination.",
+            "Assign one adult to each animal so nobody assumes somebody else has it."
+          ],
+          "sourceIds": [
+            "ready-pets",
+            "cdc-pet-safety",
+            "govpl-pets"
+          ]
+        },
+        {
+          "id": "pet-emergency-kit",
+          "heading": "Pack one kit for staying home and a lighter one for leaving",
+          "answer": "Ready.gov recommends two pet kits: a larger one for sheltering in place and a lightweight version for evacuation. Food, water, medicine, records and safe restraint come before grooming items and extra toys.",
+          "paragraphs": [
+            "Quantities differ between agencies. Ready.gov and the Polish guide advise supplies for several days, while the CDC checklist lists two weeks of food, water and medication for each animal. A practical approach is to build toward the two-week amount at home and carry a few days' worth in the evacuation kit. Do not let a bag become so heavy that you cannot manage it along with an animal.",
+            "Keep food in an airtight, waterproof container and add feeding instructions, because someone else may have to look after your pet. If you store cans, include a manual opener. Ask your veterinarian how to keep a reserve of regular medicine and what belongs in a first aid kit for your particular animal. Human medicine should not be added on a guess.",
+            "Review the kit regularly so that food and medicine stay fresh. Linking the check to something you already do, such as testing smoke alarms or changing seasonal clothes, makes it easier to remember. Update it whenever your pet's weight, diet or prescription changes."
+          ],
+          "table": {
+            "headers": [
+              "Item",
+              "At home",
+              "Evacuation bag"
+            ],
+            "rows": [
+              [
+                "Food and water",
+                "Build toward two weeks per animal",
+                "Several days, plus bowls"
+              ],
+              [
+                "Medicine",
+                "Up to two weeks, if prescribed",
+                "Several days, with written instructions"
+              ],
+              [
+                "Records",
+                "Originals in one known place",
+                "Copies in a waterproof sleeve and on your phone"
+              ],
+              [
+                "Restraint",
+                "Spare leash, collar and ID tag",
+                "Carrier or harness, leash and, if needed, muzzle"
+              ],
+              [
+                "Sanitation",
+                "Litter, bags and cleaning supplies",
+                "Small litter supply, bags and paper towels"
+              ]
+            ]
+          },
+          "image": {
+            "src": "/images/blog/editorial/pets-emergency-kit.svg",
+            "alt": "Illustrated checklist of pet food, water and bowl, medicine, leash and ID tag, records and an owner photo",
+            "caption": "Six essentials to gather first: food, water, medicine, leash with ID, health records and a photo of you with your pet."
+          },
+          "sourceIds": [
+            "ready-pets",
+            "ready-pets-pdf",
+            "cdc-pet-kit",
+            "govpl-pets"
+          ]
+        },
+        {
+          "id": "identification-and-records",
+          "heading": "Make sure a lost pet can be traced back to you",
+          "answer": "Use both visible and permanent identification. A tag lets a finder call you immediately, while a registered microchip can still identify the animal if the collar comes off. Both depend on current contact details.",
+          "paragraphs": [
+            "The CDC describes microchipping as one of the best ways to be reunited with a pet after separation, but it stresses registration. An implanted chip whose record shows an old phone number may not lead anyone to you. Check the entry today, and add an emergency contact outside your immediate area, as Ready.gov advises. The Polish guide likewise asks owners to chip the animal and register it in a publicly accessible database.",
+            "Put your name, your pet's name and your phone numbers on every carrier. Keep a recent photograph of you and your pet together: it helps document ownership and helps others recognize the animal. Store vaccination confirmations, prescriptions, the chip number and a short description in one waterproof sleeve, with copies on your phone.",
+            "If your fallback plan involves crossing a border inside the European Union, prepare much earlier. Poland's General Veterinary Inspectorate says dogs, cats and ferrets need a microchip, a valid rabies vaccination and a passport issued by an authorized veterinarian. A first rabies vaccination becomes valid no sooner than 21 days after the primary course is completed, so this cannot be arranged on the evening you leave. Some destinations add requirements, including tapeworm treatment for dogs."
+          ],
+          "bullets": [
+            "Read the collar tag and call the number on it to confirm it works.",
+            "Log in to the chip registry and check your phone number and address.",
+            "Save a current photo of each animal together with its owner."
+          ],
+          "sourceIds": [
+            "cdc-pet-safety",
+            "cdc-pet-kit",
+            "ready-pets",
+            "govpl-pets",
+            "giw-travel"
+          ]
+        },
+        {
+          "id": "practice-evacuation",
+          "heading": "Practice the carrier, the route and the handover",
+          "answer": "A frightened cat under a bed can undo a well-packed kit. Make the carrier familiar in ordinary weeks, learn your pet's hiding places and rehearse who collects the animal, who takes the bag and where you meet.",
+          "paragraphs": [
+            "Ready.gov suggests leaving the carrier open in a place your pet already visits, placing treats near or inside it, and adding a familiar blanket. Once your pet enters calmly, close the door briefly, then lift the carrier, and later take a short car ride. The CDC recommends practicing transport in a vehicle similar to the one you would use. If you have no car, arrange a lift with neighbors or ask your local government about transport.",
+            "Run the drill with the whole household. Keep the leash or carrier near the exit, start a timer and see what slows you down. Common problems are easy to fix: a carrier stored in the basement, a missing harness or two people each expecting the other to catch the cat.",
+            "A house fire needs a different rule. The U.S. Fire Administration says residents could have less than two minutes to escape after the smoke alarm sounds. Do not spend that time searching for an animal or packing. Get people out, go to the meeting place, call the fire department and tell the crew that a pet may be inside and where it usually hides."
+          ],
+          "image": {
+            "src": "/images/blog/editorial/pets-emergency-carrier.svg",
+            "alt": "Illustration of a gray cat walking toward an open pet carrier with soft bedding and treats nearby",
+            "caption": "Leave the carrier open at home with bedding and treats, so your pet already knows it before an evacuation."
+          },
+          "sourceIds": [
+            "ready-pets",
+            "cdc-pet-safety",
+            "usfa-escape"
+          ]
+        },
+        {
+          "id": "during-and-after",
+          "heading": "What to do during the emergency and when you return",
+          "answer": "Bring pets indoors at the first warning and leave with them when officials order an evacuation. Keep them leashed or in a carrier throughout, because noise, crowds and unfamiliar smells can change how even a gentle animal behaves.",
+          "paragraphs": [
+            "If you are staying put, choose a room that is safe for animals, preferably an interior one with few or no windows. Remove toxic plants and chemicals and close off gaps where a scared cat could become stuck. Never leave a pet chained outdoors.",
+            "If you must go, take the animal. Ready.gov and the CDC warn that pets left behind may be lost, injured or worse. The Polish guide adds a last resort: if evacuating an animal truly is not possible, secure it and leave food and water. Tell responders or the local crisis center that it is there. Do not go back into a danger zone yourself.",
+            "After a flood or storm, familiar scents and landmarks may be gone, so keep your pet restrained outside. Check your home for sharp objects, spilled chemicals and exposed wiring before letting it roam. Keep it away from standing water, wildlife and stray animals. Report any bite to a medical professional at once, and contact a veterinarian if you see signs of stress, discomfort or illness. If your pet is missing, make sure your family is safe first, then notify the microchip company and local shelters."
+          ],
+          "bullets": [
+            "Follow official alerts and leave early, since moving animals takes longer.",
+            "Wash your hands after handling pets, their food or their waste.",
+            "Do not let pets drink from or play in floodwater or puddles."
+          ],
+          "productId": "solar-emergency-radio",
+          "sourceIds": [
+            "ready-pets",
+            "cdc-pet-safety",
+            "govpl-evacuation",
+            "govpl-pets"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Will an emergency shelter accept my dog or cat?",
+          "answer": "Do not assume so. Many public shelters do not admit pets, although service animals may be treated differently. Ask your local emergency management or municipal office now, and keep a second option such as a relative, boarding facility or pet-friendly hotel."
+        },
+        {
+          "question": "How much food and water should I store for a pet?",
+          "answer": "Ready.gov and the Polish government guide advise several days, while the CDC checklist lists two weeks for each animal. Build toward two weeks at home if you have space, and keep a lighter supply for several days in the evacuation bag."
+        },
+        {
+          "question": "Is a microchip enough without a collar tag?",
+          "answer": "No. A finder needs a scanner to read a chip, but anyone can read a tag. Use both, and check that the phone number is current on the tag and in the registry where the chip is recorded."
+        },
+        {
+          "question": "What should I plan for horses, goats or other large animals?",
+          "answer": "Start earlier. Ready.gov advises identification for every animal, primary and secondary routes mapped in advance, suitable trailers with experienced handlers, and a destination with food, water and veterinary care. For farm animals, the Polish guide recommends a 14-day reserve of feed and water."
+        }
+      ],
+      "sources": [
+        {
+          "id": "ready-pets",
+          "title": "Prepare Your Pets for Disasters",
+          "publisher": "Ready.gov",
+          "url": "https://www.ready.gov/pets",
+          "accessedAt": "2026-12-25"
+        },
+        {
+          "id": "ready-pets-pdf",
+          "title": "Prepare Your Pets for Disasters (PDF)",
+          "publisher": "Ready.gov / FEMA",
+          "url": "https://www.ready.gov/sites/default/files/2023-06/ready.gov_prepare-pets-for-disasters.pdf",
+          "accessedAt": "2026-12-25"
+        },
+        {
+          "id": "cdc-pet-safety",
+          "title": "Be Prepared: Pet Safety in Emergencies",
+          "publisher": "Centers for Disease Control and Prevention",
+          "url": "https://www.cdc.gov/healthy-pets/emergency-preparedness/index.html",
+          "publishedAt": "2024-04-09",
+          "accessedAt": "2026-12-25"
+        },
+        {
+          "id": "cdc-pet-kit",
+          "title": "Build a Pet Disaster Preparedness Kit",
+          "publisher": "Centers for Disease Control and Prevention",
+          "url": "https://www.cdc.gov/healthy-pets/emergency-preparedness/preparedness-kit.html",
+          "publishedAt": "2024-04-09",
+          "accessedAt": "2026-12-25"
+        },
+        {
+          "id": "usfa-escape",
+          "title": "Home Fire Escape Plans",
+          "publisher": "U.S. Fire Administration",
+          "url": "https://www.usfa.fema.gov/prevention/home-fires/prepare-for-fire/home-fire-escape-plans/",
+          "accessedAt": "2026-12-25"
+        },
+        {
+          "id": "govpl-pets",
+          "title": "Zadbaj o zwierzęta – Poradnik bezpieczeństwa",
+          "publisher": "Portal Gov.pl",
+          "url": "https://www.gov.pl/web/poradnikbezpieczenstwa/zadbaj-o-zwierzeta",
+          "accessedAt": "2026-12-25"
+        },
+        {
+          "id": "govpl-evacuation",
+          "title": "Ewakuacja – Poradnik bezpieczeństwa",
+          "publisher": "Portal Gov.pl",
+          "url": "https://www.gov.pl/web/poradnikbezpieczenstwa/ewakuacja",
+          "accessedAt": "2026-12-25"
+        },
+        {
+          "id": "giw-travel",
+          "title": "Podróżowanie ze zwierzęciem domowym w UE",
+          "publisher": "Główny Inspektorat Weterynarii",
+          "url": "https://www.wetgiw.gov.pl/nadzor-weterynaryjny/przemieszczenia-niehandlowe---podroz-ze-zwierzetami-towarzyszacymi",
+          "accessedAt": "2026-12-25"
+        }
+      ]
+    },
+    "pl": {
+      "title": "Zwierzęta w rodzinnym planie awaryjnym i ewakuacyjnym",
+      "excerpt": "Jak uwzględnić psa, kota i inne zwierzęta w domowym planie awaryjnym: gdzie mogą się zatrzymać, co spakować, jak zadbać o oznakowanie i jak przećwiczyć szybkie wyjście.",
+      "heroAlt": "Ilustracja psa siedzącego obok kota w transporterze i spakowanego plecaka dla zwierząt",
+      "quickAnswer": "Już teraz ustal, gdzie zwierzę może się zatrzymać, bo wiele schronień i hoteli nie przyjmuje zwierząt. Zaczipuj je, zarejestruj aktualny numer telefonu i spakuj karmę, wodę, leki, dokumenty oraz transporter lub smycz. Ustal, kto zabiera które zwierzę i który sąsiad pomoże pod Twoją nieobecność. Gdy służby zarządzą ewakuację, zabierz zwierzę ze sobą.",
+      "keyTakeaways": [
+        "Potwierdź co najmniej dwa miejsca, które przyjmą Twoje zwierzę.",
+        "Czip pomaga tylko wtedy, gdy jest zarejestrowany, a numer telefonu jest aktualny.",
+        "Przygotuj większy zapas do domu i lżejszy zestaw na wypadek wyjścia.",
+        "Oswajaj zwierzę z transporterem na spokojnie i sprawdź, gdzie się chowa.",
+        "Gdy służby zarządzą ewakuację, w miarę możliwości zabierz zwierzęta ze sobą."
+      ],
+      "methodology": "Porównaliśmy aktualne zalecenia rządowego Poradnika bezpieczeństwa, Ready.gov i CDC, a zasady podróży po UE sprawdziliśmy na stronie Głównego Inspektoratu Weterynarii. Tam, gdzie instytucje podają różne wielkości zapasów, przedstawiamy obie. To ogólne informacje o planowaniu, a nie porada weterynaryjna. O leki, pierwszą pomoc i szczególne potrzeby zwierzęcia zapytaj lekarza weterynarii.",
+      "sections": [
+        {
+          "id": "where-pets-can-stay",
+          "heading": "Ustal, gdzie zatrzyma się zwierzę, zanim trzeba będzie wyjść",
+          "answer": "Nocleg to ten element planu, który najłatwiej zawodzi w dniu ewakuacji. Ready.gov ostrzega, że wiele publicznych schronień i hoteli nie wpuszcza zwierząt, więc adres dobry dla rodziny może nie być dobry dla psa.",
+          "paragraphs": [
+            "Zacznij od znajomych osób. Rozsądnym pierwszym wyborem jest krewny lub przyjaciel mieszkający poza zagrożonym obszarem, o ile się zgodził i wie, ile zwierząt przyjedzie. CDC radzi też sprawdzić hotele dla zwierząt, lecznice, schroniska oraz hotele przyjmujące gości ze zwierzętami, zwłaszcza przy trasach ewakuacji. Zapytaj o gatunek, limit wielkości i wymagane potwierdzenia szczepień.",
+            "Potem zadzwoń do urzędu gminy. Według rządowego Poradnika bezpieczeństwa za ewakuację zwierząt odpowiada ich właściciel, a koordynuje ją lokalne centrum zarządzania kryzysowego. To w urzędzie gminy dowiesz się, jak wygląda to w Twojej okolicy. Zapytaj, czy miejsce zbiórki lub pobytu przyjmuje zwierzęta i co trzeba mieć ze sobą.",
+            "Na koniec zaplanuj dzień, w którym nie będzie Cię w domu. Ready.gov i CDC zalecają umowę z zaufanym sąsiadem, przyjacielem lub krewnym, który zajrzy do zwierząt, a w razie potrzeby je wywiezie. Ta osoba musi móc wejść do mieszkania, znać zwierzęta i wiedzieć, gdzie leży zestaw. Z góry ustalcie miejsce spotkania."
+          ],
+          "bullets": [
+            "Zapisz dwa potwierdzone miejsca pobytu z telefonami i ograniczeniami.",
+            "Wskaż sąsiada, który odbierze zwierzę, gdy nikogo nie ma w domu.",
+            "Zapisz numer lecznicy weterynaryjnej w pobliżu miejsca docelowego.",
+            "Przypisz każdemu zwierzęciu jedną dorosłą osobę, aby uniknąć nieporozumień."
+          ],
+          "sourceIds": [
+            "ready-pets",
+            "cdc-pet-safety",
+            "govpl-pets"
+          ]
+        },
+        {
+          "id": "pet-emergency-kit",
+          "heading": "Przygotuj zapas domowy i lżejszy zestaw ewakuacyjny",
+          "answer": "Ready.gov zaleca dwa zestawy dla zwierzęcia: większy na pozostanie w domu i lekki na ewakuację. Karma, woda, leki, dokumenty i bezpieczny transport są ważniejsze niż kosmetyki i dodatkowe zabawki.",
+          "paragraphs": [
+            "Instytucje podają różne ilości. Polski poradnik i Ready.gov mówią o zapasie na kilka dni, a lista CDC obejmuje dwa tygodnie karmy, wody i leków dla każdego zwierzęcia. W praktyce możesz stopniowo gromadzić w domu zapas dwutygodniowy, a do torby ewakuacyjnej włożyć porcję na kilka dni. Torba nie może być tak ciężka, że nie poradzisz sobie z nią i ze zwierzęciem jednocześnie.",
+            "Karmę trzymaj w szczelnym, wodoodpornym pojemniku i dołącz instrukcję karmienia, bo opiekę może przejąć ktoś inny. Do puszek dodaj ręczny otwieracz. Zapytaj lekarza weterynarii, jak utrzymać zapas stałych leków i co powinno znaleźć się w apteczce dla Twojego zwierzęcia. Nie dokładaj na własną rękę leków dla ludzi.",
+            "Regularnie przeglądaj zestaw, aby karma i leki były świeże. Łatwiej o tym pamiętać, gdy połączysz kontrolę z inną czynnością, na przykład testem czujnika dymu lub sezonową wymianą ubrań. Zaktualizuj zapas po każdej zmianie wagi, diety lub leczenia zwierzęcia."
+          ],
+          "table": {
+            "headers": [
+              "Element",
+              "W domu",
+              "Torba ewakuacyjna"
+            ],
+            "rows": [
+              [
+                "Karma i woda",
+                "Docelowo dwa tygodnie na każde zwierzę",
+                "Kilka dni oraz miski"
+              ],
+              [
+                "Leki",
+                "Do dwóch tygodni, jeśli są zalecone",
+                "Kilka dni z pisemną instrukcją"
+              ],
+              [
+                "Dokumenty",
+                "Oryginały w jednym znanym miejscu",
+                "Kopie w wodoodpornej koszulce i w telefonie"
+              ],
+              [
+                "Transport",
+                "Zapasowa smycz, obroża i adresówka",
+                "Transporter lub szelki, smycz, w razie potrzeby kaganiec"
+              ],
+              [
+                "Higiena",
+                "Żwirek, worki i środki czystości",
+                "Mały zapas żwirku, worki i ręczniki papierowe"
+              ]
+            ]
+          },
+          "image": {
+            "src": "/images/blog/editorial/pets-emergency-kit.svg",
+            "alt": "Ilustrowana lista: karma, woda z miską, apteczka, smycz z adresówką, dokumenty i zdjęcie z właścicielem",
+            "caption": "Sześć rzeczy na początek: karma, woda, leki, smycz z adresówką, dokumentacja zdrowotna i wspólne zdjęcie ze zwierzęciem."
+          },
+          "sourceIds": [
+            "ready-pets",
+            "ready-pets-pdf",
+            "cdc-pet-kit",
+            "govpl-pets"
+          ]
+        },
+        {
+          "id": "identification-and-records",
+          "heading": "Zadbaj, aby zagubione zwierzę dało się z Tobą połączyć",
+          "answer": "Stosuj oznakowanie widoczne i trwałe. Dzięki adresówce znalazca od razu zadzwoni, a zarejestrowany czip pozwoli rozpoznać zwierzę, które zgubiło obrożę. Jedno i drugie wymaga aktualnych danych kontaktowych.",
+          "paragraphs": [
+            "CDC wymienia czipowanie wśród najlepszych sposobów na odzyskanie zwierzęcia po rozdzieleniu, ale podkreśla znaczenie rejestracji. Czip przypisany do starego numeru telefonu może nikogo do Ciebie nie doprowadzić. Polski poradnik zaleca zaczipowanie zwierzęcia i rejestrację w ogólnodostępnej bazie. Sprawdź wpis jeszcze dziś i, jeśli baza na to pozwala, dodaj kontakt do osoby spoza najbliższej okolicy, co radzi Ready.gov.",
+            "Na każdym transporterze umieść swoje imię i nazwisko, imię zwierzęcia i numery telefonów. Miej aktualne wspólne zdjęcie: pomaga wykazać, że zwierzę jest Twoje, i ułatwia innym jego rozpoznanie. Potwierdzenia szczepień, recepty, numer czipa i krótki opis trzymaj w jednej wodoodpornej koszulce, a kopie w telefonie.",
+            "Jeśli plan zapasowy obejmuje wyjazd do innego kraju Unii Europejskiej, przygotuj się dużo wcześniej. Główny Inspektorat Weterynarii podaje, że psy, koty i fretki muszą mieć mikroczip, ważne szczepienie przeciwko wściekliźnie i paszport od upoważnionego lekarza weterynarii. Pierwsze szczepienie zaczyna być ważne nie wcześniej niż 21 dni po zakończeniu szczepienia podstawowego, więc nie załatwisz tego w wieczór przed wyjazdem. Niektóre kraje mają dodatkowe wymagania, w tym leczenie psów przeciwko tasiemcowi."
+          ],
+          "bullets": [
+            "Odczytaj adresówkę i zadzwoń pod podany numer, aby go sprawdzić.",
+            "Zaloguj się do bazy czipów i sprawdź swój telefon oraz adres.",
+            "Zapisz aktualne zdjęcie każdego zwierzęcia razem z opiekunem."
+          ],
+          "sourceIds": [
+            "cdc-pet-safety",
+            "cdc-pet-kit",
+            "ready-pets",
+            "govpl-pets",
+            "giw-travel"
+          ]
+        },
+        {
+          "id": "practice-evacuation",
+          "heading": "Przećwicz transporter, trasę i podział zadań",
+          "answer": "Przestraszony kot pod łóżkiem może zniweczyć najlepiej spakowany zestaw. Oswajaj zwierzę z transporterem na co dzień, poznaj jego kryjówki i przećwicz, kto je zabiera, kto niesie torbę i gdzie się spotykacie.",
+          "paragraphs": [
+            "Ready.gov radzi zostawić otwarty transporter w miejscu, do którego zwierzę i tak zagląda, kłaść w pobliżu lub w środku smakołyki i dodać znajomy koc. Gdy zwierzę wchodzi spokojnie, na chwilę zamknij drzwiczki, potem podnieś transporter, a później wybierz się na krótką przejażdżkę. CDC zaleca ćwiczenie w aucie podobnym do tego, którym pojedziecie. Jeśli nie masz samochodu, umów się z sąsiadami lub zapytaj w gminie o transport.",
+            "Zrób próbę ze wszystkimi domownikami. Smycz lub transporter trzymaj blisko wyjścia, włącz stoper i zobacz, co Was spowalnia. Typowe problemy łatwo usunąć: transporter w piwnicy, brak szelek albo dwie osoby, z których każda liczy, że kota złapie ta druga.",
+            "Pożar mieszkania wymaga innej zasady. Według amerykańskiej administracji pożarowej (USFA) po włączeniu się czujnika dymu na ucieczkę mogą zostać mniej niż dwie minuty. Nie trać ich na szukanie zwierzęcia ani pakowanie. Wyprowadź ludzi, idź na miejsce zbiórki, zadzwoń pod 112 i powiedz strażakom, że w środku może być zwierzę i gdzie zwykle się chowa."
+          ],
+          "image": {
+            "src": "/images/blog/editorial/pets-emergency-carrier.svg",
+            "alt": "Ilustracja szarego kota idącego w stronę otwartego transportera z miękkim posłaniem i smakołykami",
+            "caption": "Zostaw w domu otwarty transporter z posłaniem i smakołykami, aby zwierzę znało go przed ewakuacją."
+          },
+          "sourceIds": [
+            "ready-pets",
+            "cdc-pet-safety",
+            "usfa-escape"
+          ]
+        },
+        {
+          "id": "during-and-after",
+          "heading": "Co robić w trakcie zagrożenia i po powrocie do domu",
+          "answer": "Zabierz zwierzęta do środka przy pierwszym ostrzeżeniu i wyjdź razem z nimi, gdy służby zarządzą ewakuację. Cały czas trzymaj je na smyczy lub w transporterze, bo hałas, tłum i obce zapachy zmieniają zachowanie nawet łagodnych zwierząt.",
+          "paragraphs": [
+            "Jeśli zostajesz w domu, wybierz pomieszczenie bezpieczne dla zwierząt, najlepiej w głębi budynku, z małą liczbą okien lub bez nich. Usuń trujące rośliny i chemikalia, zasłoń szczeliny, w których mógłby utknąć wystraszony kot. Nigdy nie zostawiaj zwierzęcia uwiązanego na zewnątrz.",
+            "Jeśli musisz wyjść, zabierz zwierzę. Ready.gov i CDC ostrzegają, że pozostawione zwierzęta mogą się zgubić, odnieść obrażenia lub zginąć. Polski poradnik wskazuje rozwiązanie ostateczne: gdy ewakuacja zwierzęcia naprawdę nie jest możliwa, zabezpiecz je oraz zostaw mu jedzenie i wodę. Powiadom służby lub centrum zarządzania kryzysowego, że tam jest. Nie wracaj po nie samodzielnie do strefy zagrożenia.",
+            "Po powodzi lub burzy znajome zapachy i punkty orientacyjne mogą zniknąć, dlatego na zewnątrz trzymaj zwierzę na smyczy lub w transporterze. Zanim puścisz je w domu, sprawdź, czy nie ma ostrych przedmiotów, rozlanych chemikaliów i odsłoniętych przewodów. Nie dopuszczaj go do stojącej wody, dzikich i bezpańskich zwierząt. Każde ugryzienie od razu zgłoś lekarzowi, a przy oznakach stresu, bólu lub choroby zwierzęcia skontaktuj się z weterynarzem. Jeśli zwierzę zaginęło, najpierw upewnij się, że rodzina jest bezpieczna, a potem zawiadom bazę czipów i okoliczne schroniska."
+          ],
+          "bullets": [
+            "Śledź oficjalne komunikaty i wyjdź wcześniej, bo transport zwierząt trwa dłużej.",
+            "Myj ręce po kontakcie ze zwierzęciem, jego karmą i odchodami.",
+            "Nie pozwalaj zwierzętom pić wody powodziowej ani bawić się w kałużach."
+          ],
+          "productId": "solar-emergency-radio",
+          "sourceIds": [
+            "ready-pets",
+            "cdc-pet-safety",
+            "govpl-evacuation",
+            "govpl-pets"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Czy miejsce ewakuacji przyjmie mojego psa lub kota?",
+          "answer": "Nie zakładaj tego z góry. Wiele publicznych schronień nie przyjmuje zwierząt, choć zasady dla psów asystujących mogą być inne. Zapytaj już teraz w urzędzie gminy i miej drugą opcję: krewnych, hotel dla zwierząt lub hotel, który je akceptuje."
+        },
+        {
+          "question": "Ile karmy i wody przygotować dla zwierzęcia?",
+          "answer": "Polski poradnik i Ready.gov zalecają zapas na kilka dni, a lista CDC dwa tygodnie na każde zwierzę. Jeśli masz miejsce, stopniowo zgromadź w domu zapas dwutygodniowy, a w torbie ewakuacyjnej trzymaj porcję na kilka dni."
+        },
+        {
+          "question": "Czy sam czip wystarczy bez adresówki przy obroży?",
+          "answer": "Nie. Do odczytania czipa potrzebny jest skaner, a adresówkę przeczyta każdy. Stosuj oba rozwiązania i sprawdź, czy numer telefonu jest aktualny zarówno na adresówce, jak i w bazie, w której zarejestrowano czip."
+        },
+        {
+          "question": "Jak zaplanować ewakuację koni, kóz i zwierząt gospodarskich?",
+          "answer": "Zacznij wcześniej. Ready.gov zaleca oznakowanie zwierząt, wyznaczenie trasy głównej i zapasowej, odpowiednie przyczepy z doświadczoną obsługą oraz miejsce z paszą, wodą i opieką weterynaryjną. Polski poradnik radzi mieć zapas paszy i wody na 14 dni."
+        }
+      ],
+      "sources": [
+        {
+          "id": "ready-pets",
+          "title": "Prepare Your Pets for Disasters",
+          "publisher": "Ready.gov",
+          "url": "https://www.ready.gov/pets",
+          "accessedAt": "2026-12-25"
+        },
+        {
+          "id": "ready-pets-pdf",
+          "title": "Prepare Your Pets for Disasters (PDF)",
+          "publisher": "Ready.gov / FEMA",
+          "url": "https://www.ready.gov/sites/default/files/2023-06/ready.gov_prepare-pets-for-disasters.pdf",
+          "accessedAt": "2026-12-25"
+        },
+        {
+          "id": "cdc-pet-safety",
+          "title": "Be Prepared: Pet Safety in Emergencies",
+          "publisher": "CDC",
+          "url": "https://www.cdc.gov/healthy-pets/emergency-preparedness/index.html",
+          "publishedAt": "2024-04-09",
+          "accessedAt": "2026-12-25"
+        },
+        {
+          "id": "cdc-pet-kit",
+          "title": "Build a Pet Disaster Preparedness Kit",
+          "publisher": "CDC",
+          "url": "https://www.cdc.gov/healthy-pets/emergency-preparedness/preparedness-kit.html",
+          "publishedAt": "2024-04-09",
+          "accessedAt": "2026-12-25"
+        },
+        {
+          "id": "usfa-escape",
+          "title": "Home Fire Escape Plans",
+          "publisher": "U.S. Fire Administration",
+          "url": "https://www.usfa.fema.gov/prevention/home-fires/prepare-for-fire/home-fire-escape-plans/",
+          "accessedAt": "2026-12-25"
+        },
+        {
+          "id": "govpl-pets",
+          "title": "Zadbaj o zwierzęta – Poradnik bezpieczeństwa",
+          "publisher": "Portal Gov.pl",
+          "url": "https://www.gov.pl/web/poradnikbezpieczenstwa/zadbaj-o-zwierzeta",
+          "accessedAt": "2026-12-25"
+        },
+        {
+          "id": "govpl-evacuation",
+          "title": "Ewakuacja – Poradnik bezpieczeństwa",
+          "publisher": "Portal Gov.pl",
+          "url": "https://www.gov.pl/web/poradnikbezpieczenstwa/ewakuacja",
+          "accessedAt": "2026-12-25"
+        },
+        {
+          "id": "giw-travel",
+          "title": "Podróżowanie ze zwierzęciem domowym w UE",
+          "publisher": "Główny Inspektorat Weterynarii",
+          "url": "https://www.wetgiw.gov.pl/nadzor-weterynaryjny/przemieszczenia-niehandlowe---podroz-ze-zwierzetami-towarzyszacymi",
+          "accessedAt": "2026-12-25"
+        }
+      ]
+    }
+  }
+}
