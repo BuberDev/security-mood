@@ -8,6 +8,12 @@ import {
 import { defaultLocale, isLocale, localeCookieName, type Locale } from "@/lib/i18n/config";
 import { getLocaleFromPathname, stripLocaleFromPathname } from "@/lib/i18n/path";
 
+const REDIRECT_HOSTS = new Set([
+  "securitymood.pl",
+  "www.securitymood.pl",
+  "www.securitymood.com",
+]);
+
 const trackingCookieOptions = {
   httpOnly: false,
   sameSite: "lax" as const,
@@ -17,6 +23,15 @@ const trackingCookieOptions = {
 };
 
 export function proxy(request: NextRequest) {
+  const host = (request.headers.get("host") ?? "").toLowerCase().split(":")[0];
+  if (REDIRECT_HOSTS.has(host)) {
+    const target = new URL(
+      request.nextUrl.pathname + request.nextUrl.search,
+      "https://securitymood.com"
+    );
+    return NextResponse.redirect(target, 308);
+  }
+
   const { pathname } = request.nextUrl;
   const pathnameLocale = getLocaleFromPathname(pathname);
   const isNonLocalizedRoute =
@@ -30,8 +45,15 @@ export function proxy(request: NextRequest) {
       ? cookieLocale
       : getPreferredLocale(request.headers.get("accept-language"));
     const redirectUrl = request.nextUrl.clone();
-    redirectUrl.pathname = pathname === "/" ? `/${locale}` : `/${locale}${pathname}`;
-    response = NextResponse.redirect(redirectUrl);
+    redirectUrl.pathname = pathname === "/" ? "/" + locale : "/" + locale + pathname;
+
+    // Keep 307 on root "/" so browsers/proxies never permanently cache a locale-dependent redirect.
+    // For legacy non-localized deep paths, return 308 when redirecting to defaultLocale ("en")
+    // (including Googlebot, which sends no Accept-Language) so search engines permanently consolidate
+    // old non-localized URLs onto the canonical localized path.
+    const status = pathname !== "/" && locale === defaultLocale ? 308 : 307;
+    response = NextResponse.redirect(redirectUrl, status);
+    response.headers.append("Vary", "Accept-Language, Cookie");
   } else {
     const locale = pathnameLocale ?? defaultLocale;
     const requestHeaders = new Headers(request.headers);

@@ -2,7 +2,7 @@ import type { MetadataRoute } from "next";
 
 import { locales } from "@/lib/i18n/config";
 import { localizePathname } from "@/lib/i18n/path";
-import { articles, landingPages, products } from "@/lib/site-data";
+import { articles, getLandingPages, products } from "@/lib/site-data";
 import { SITE_URL } from "@/lib/site";
 import { getEditorialArticles } from "@/lib/editorial-articles";
 import { getCatalogShopProducts } from "@/lib/shop-data";
@@ -57,7 +57,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     localizedEntry(`/shop/${product.id}`, now, "weekly", 0.66)
   );
 
-  const landingRoutes = landingPages.flatMap((page) =>
+  const landingRoutes = getLandingPages().flatMap((page) =>
     localizedEntry(`/landing/${page.slug}`, new Date(page.publishedAt), "monthly", 0.76)
   );
 

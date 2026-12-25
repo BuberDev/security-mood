@@ -28,10 +28,11 @@ import {
 } from "@/lib/site-data";
 import { cn } from "@/lib/utils";
 
-export async function generateMetadata(): Promise<Metadata> {
-  const locale = await getRequestLocale();
+export async function generateMetadata({ searchParams }: BlogPageProps): Promise<Metadata> {
+  const [locale, filters] = await Promise.all([getRequestLocale(), searchParams]);
+  const hasCategoryFilter = Boolean(getSelectedCategory(filters.category));
 
-  return buildPageMetadata({
+  const metadata = buildPageMetadata({
     locale,
     path: "/blog",
     title:
@@ -44,6 +45,12 @@ export async function generateMetadata(): Promise<Metadata> {
         : "Practical guides on securing a home or apartment, personal safety, digital privacy, power outages and preparing a 72-hour emergency kit.",
     keywords: ["security protocols", "preparedness guides", "home safety audit", "home security products", ...siteMeta.keywords],
   });
+
+  if (hasCategoryFilter) {
+    return { ...metadata, robots: { index: false, follow: true } };
+  }
+
+  return metadata;
 }
 
 type BlogPageProps = {

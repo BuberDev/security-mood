@@ -1,5 +1,7 @@
 import { NextResponse, type NextRequest } from "next/server";
 
+import { defaultLocale, isLocale, localeCookieName } from "@/lib/i18n/config";
+import { localizePathname } from "@/lib/i18n/path";
 import { getPinterestPinById, resolvePinTargetHref } from "@/lib/pinterest-pins";
 import { TRACKING_COOKIES, TRACKING_COOKIE_MAX_AGE, withQuery } from "@/lib/tracking";
 
@@ -18,7 +20,10 @@ const trackingCookieOptions = {
 export async function GET(request: NextRequest, context: PinRouteContext) {
   const { pinId } = await context.params;
   const pin = getPinterestPinById(pinId);
-  const destinationPath = pin ? resolvePinTargetHref(pin.target) : "/";
+  const cookieLocale = request.cookies.get(localeCookieName)?.value;
+  const locale = isLocale(cookieLocale) ? cookieLocale : defaultLocale;
+  const rawDestinationPath = pin ? resolvePinTargetHref(pin.target) : "/";
+  const destinationPath = localizePathname(rawDestinationPath, locale);
 
   const destinationWithTracking = withQuery(destinationPath, {
     utm_source: "pinterest",

@@ -2480,8 +2480,18 @@ export function getLandingPageBySlug(slug: string) {
   return landingPages.find((page) => page.slug === slug);
 }
 
+export const consolidatedLandingSlugs = new Set([
+  "crisis-readiness-72-hour-checklist",
+  "bug-out-bag-essentials-checklist",
+  "shelter-in-place-readiness-guide",
+  "emergency-vehicle-kit-winter-guide",
+  "blackout-home-security-plan",
+]);
+
 export function getLandingPages() {
-  return landingPages.map((page) => ({
+  return landingPages
+    .filter((page) => !consolidatedLandingSlugs.has(page.slug))
+    .map((page) => ({
     ...page,
     products: getProductsByIds(page.featuredProductIds),
     articles: getArticlesBySlugs(page.supportingArticleSlugs),
