@@ -5,6 +5,7 @@ import { localizePathname } from "@/lib/i18n/path";
 import { articles, landingPages, products } from "@/lib/site-data";
 import { SITE_URL } from "@/lib/site";
 import { getEditorialArticles } from "@/lib/editorial-articles";
+import { getCatalogShopProducts } from "@/lib/shop-data";
 
 function localizedEntry(
   pathname: string,
@@ -12,16 +13,19 @@ function localizedEntry(
   changeFrequency: MetadataRoute.Sitemap[number]["changeFrequency"],
   priority: number
 ): MetadataRoute.Sitemap {
+  const languages = {
+    ...Object.fromEntries(
+      locales.map((altLocale) => [altLocale, `${SITE_URL}${localizePathname(pathname, altLocale)}`])
+    ),
+    "x-default": `${SITE_URL}${localizePathname(pathname, "en")}`,
+  };
+
   return locales.map((locale) => ({
     url: `${SITE_URL}${localizePathname(pathname, locale)}`,
     lastModified,
     changeFrequency,
     priority,
-    alternates: {
-      languages: Object.fromEntries(
-        locales.map((altLocale) => [altLocale, `${SITE_URL}${localizePathname(pathname, altLocale)}`])
-      ),
-    },
+    alternates: { languages },
   }));
 }
 
@@ -32,7 +36,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...localizedEntry("/", now, "weekly", 1),
     ...localizedEntry("/blog", now, "daily", 0.9),
     ...localizedEntry("/favorites", now, "weekly", 0.8),
+    ...localizedEntry("/shop", now, "weekly", 0.7),
     ...localizedEntry("/landing", now, "weekly", 0.78),
+    ...localizedEntry("/about", now, "monthly", 0.5),
   ];
 
   const articleRoutes = articles.flatMap((article) =>
@@ -47,9 +53,20 @@ export default function sitemap(): MetadataRoute.Sitemap {
     localizedEntry(`/favorites/${product.id}`, now, "weekly", 0.72)
   );
 
+  const shopRoutes = getCatalogShopProducts().flatMap((product) =>
+    localizedEntry(`/shop/${product.id}`, now, "weekly", 0.66)
+  );
+
   const landingRoutes = landingPages.flatMap((page) =>
     localizedEntry(`/landing/${page.slug}`, new Date(page.publishedAt), "monthly", 0.76)
   );
 
-  return [...staticRoutes, ...editorialArticleRoutes, ...articleRoutes, ...productRoutes, ...landingRoutes];
+  return [
+    ...staticRoutes,
+    ...editorialArticleRoutes,
+    ...articleRoutes,
+    ...productRoutes,
+    ...shopRoutes,
+    ...landingRoutes,
+  ];
 }

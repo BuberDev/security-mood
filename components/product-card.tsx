@@ -1,3 +1,5 @@
+import { getRequestLocale } from "@/lib/i18n/request";
+import { translateText } from "@/lib/i18n/messages";
 import Image from "next/image";
 import { Check, Star, TrendingUp } from "lucide-react";
 
@@ -21,7 +23,7 @@ type ProductCardProps = {
   detailsLabel?: string;
 };
 
-export function ProductCard({
+export async function ProductCard({
   product,
   compact = false,
   featuredBadge,
@@ -30,6 +32,7 @@ export function ProductCard({
   detailsHref,
   detailsLabel,
 }: ProductCardProps) {
+  const locale = await getRequestLocale();
   const proof = getProductProof(product.id);
   const highlights = proof.highlights.slice(0, compact ? 2 : 3);
   const detailsAriaLabel = detailsLabel ?? "View details";
@@ -101,7 +104,7 @@ export function ProductCard({
               <div className="relative aspect-[3/4] overflow-hidden rounded-2xl">
                 <Image
                   src={product.image}
-                  alt={product.imageAlt}
+                  alt={translateText(locale, product.imageAlt)}
                   fill
                   sizes={compact ? "(max-width: 768px) 100vw, 33vw" : "(max-width: 768px) 100vw, 25vw"}
                   className="object-top object-cover transition-transform duration-300 group-hover:scale-[1.03]"
@@ -115,7 +118,7 @@ export function ProductCard({
             <div className="relative aspect-[3/4] overflow-hidden rounded-2xl">
               <Image
                 src={product.image}
-                alt={product.imageAlt}
+                alt={translateText(locale, product.imageAlt)}
                 fill
                 sizes={compact ? "(max-width: 768px) 100vw, 33vw" : "(max-width: 768px) 100vw, 25vw"}
                 className="object-top object-cover"

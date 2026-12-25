@@ -13,10 +13,10 @@ import { Badge } from "@/components/ui/badge";
 import { Card } from "@/components/ui/card";
 import { ProductCard } from "@/components/product-card";
 import { getEditorialArticleCards } from "@/lib/editorial-articles";
-import { getLocalizedAlternates } from "@/lib/i18n/path";
+import { buildPageMetadata } from "@/lib/page-metadata";
 import { getRequestLocale } from "@/lib/i18n/request";
 import { translateText } from "@/lib/i18n/messages";
-import { generateBreadcrumbsJsonLd, toAbsoluteUrl, toJsonLd } from "@/lib/seo";
+import { breadcrumbLabels, generateBreadcrumbsJsonLd, localizedAbsoluteUrl, toAbsoluteUrl, toJsonLd } from "@/lib/seo";
 import {
   articles,
   categories,
@@ -31,15 +31,19 @@ import { cn } from "@/lib/utils";
 export async function generateMetadata(): Promise<Metadata> {
   const locale = await getRequestLocale();
 
-  return {
-    title: translateText(locale, "Home Security, Crisis Readiness & Emergency Guides | Security Mood"),
-    description: translateText(
-      locale,
-      "Explore high-intent guides for home security, crisis readiness, blackout prep, personal protection, cyber privacy, and emergency preparedness."
-    ),
-    alternates: getLocalizedAlternates("/blog", locale),
+  return buildPageMetadata({
+    locale,
+    path: "/blog",
+    title:
+      locale === "pl"
+        ? "Poradniki: ochrona domu, prywatność i przygotowanie na awarie"
+        : "Guides: Home Security, Privacy & Emergency Preparedness",
+    description:
+      locale === "pl"
+        ? "Praktyczne poradniki o zabezpieczeniu domu i mieszkania, ochronie osobistej, prywatności cyfrowej, awariach prądu i przygotowaniu zestawu na 72 godziny."
+        : "Practical guides on securing a home or apartment, personal safety, digital privacy, power outages and preparing a 72-hour emergency kit.",
     keywords: ["security protocols", "preparedness guides", "home safety audit", "home security products", ...siteMeta.keywords],
-  };
+  });
 }
 
 type BlogPageProps = {
@@ -89,12 +93,12 @@ export default async function BlogPage({ searchParams }: BlogPageProps) {
     : sortArticlesByPriority(allArticles);
 
   const breadcrumbsJsonLd = generateBreadcrumbsJsonLd([
-    { name: "Home", item: "/" },
-    { name: "Guides", item: "/blog" },
+    { name: breadcrumbLabels.home[locale], item: "/" },
+    { name: breadcrumbLabels.blog[locale], item: "/blog" },
     ...(selectedCategory
-      ? [{ name: selectedCategory.name, item: `/blog?category=${selectedCategory.id}` }]
+      ? [{ name: translateText(locale, selectedCategory.name), item: `/blog?category=${selectedCategory.id}` }]
       : []),
-  ]);
+  ], locale);
   const quickStartJsonLd = {
     "@context": "https://schema.org",
     "@type": "ItemList",
@@ -103,7 +107,7 @@ export default async function BlogPage({ searchParams }: BlogPageProps) {
     itemListElement: quickStartRoutes.map((route, index) => ({
       "@type": "ListItem",
       position: index + 1,
-      url: toAbsoluteUrl(route.href),
+      url: localizedAbsoluteUrl(route.href, locale),
       name: route.title,
     })),
   };
@@ -113,13 +117,14 @@ export default async function BlogPage({ searchParams }: BlogPageProps) {
     "@context": "https://schema.org",
     "@type": "CollectionPage",
     name: selectedCategory ? `${selectedCategory.name} Guides` : "Security Mood Guides",
-    url: toAbsoluteUrl(
-      selectedCategory ? `/blog?category=${selectedCategory.id}` : "/blog"
+    url: localizedAbsoluteUrl(
+      selectedCategory ? `/blog?category=${selectedCategory.id}` : "/blog",
+      locale
     ),
     hasPart: visibleArticles.map((article) => ({
       "@type": "BlogPosting",
       headline: article.title,
-      url: toAbsoluteUrl(`/blog/${article.slug}`),
+      url: localizedAbsoluteUrl(`/blog/${article.slug}`, locale),
       datePublished: article.publishedAt,
       articleSection: article.categoryId,
       image: toAbsoluteUrl(article.heroImage),
@@ -135,7 +140,7 @@ export default async function BlogPage({ searchParams }: BlogPageProps) {
     isPartOf: {
       "@type": "WebSite",
       name: "Security Mood",
-      url: toAbsoluteUrl("/"),
+      url: localizedAbsoluteUrl("/", locale),
     },
   };
 
@@ -157,8 +162,9 @@ export default async function BlogPage({ searchParams }: BlogPageProps) {
         <Container>
           <Heading
             eyebrow="Security Mood Guides"
-            title="Battle-tested guides for home security, crisis readiness, and emergency response"
-            description="Search-friendly articles with clear transformation hooks, trust signals, and soft product CTAs for outages, unrest, and everyday preparedness."
+            title="Security and preparedness guides"
+            description="Practical guides on home security, personal safety, digital privacy, power outages, and building a 72-hour emergency kit."
+            as="h1"
           />
 
           <div className="mt-8 flex flex-wrap gap-3">

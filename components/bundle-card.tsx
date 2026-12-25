@@ -1,3 +1,5 @@
+import { getRequestLocale } from "@/lib/i18n/request";
+import { translateText } from "@/lib/i18n/messages";
 import Image from "next/image";
 import { Sparkles } from "lucide-react";
 
@@ -11,7 +13,8 @@ type BundleCardProps = {
   readonly bundle: ProductBundle;
 };
 
-export function BundleCard({ bundle }: BundleCardProps) {
+export async function BundleCard({ bundle }: BundleCardProps) {
+  const locale = await getRequestLocale();
   const products = getBundleProducts(bundle.id);
   const firstProduct = getProductById(bundle.productIds[0]);
 
@@ -54,7 +57,7 @@ export function BundleCard({ bundle }: BundleCardProps) {
                 <div className="relative h-16 w-12 overflow-hidden rounded">
                   <Image
                     src={product.image}
-                    alt={product.imageAlt}
+                    alt={translateText(locale, product.imageAlt)}
                     fill
                     className="object-cover"
                   />

@@ -9,27 +9,32 @@ import { Section } from "@/components/section";
 import { T } from "@/components/translated-text";
 import { Badge } from "@/components/ui/badge";
 import { Card } from "@/components/ui/card";
-import { getLocalizedAlternates } from "@/lib/i18n/path";
+import { buildPageMetadata } from "@/lib/page-metadata";
 import { getRequestLocale } from "@/lib/i18n/request";
-import { translateText } from "@/lib/i18n/messages";
-import { generateBreadcrumbsJsonLd, toAbsoluteUrl, toJsonLd } from "@/lib/seo";
+
+import { breadcrumbLabels, generateBreadcrumbsJsonLd, localizedAbsoluteUrl, toAbsoluteUrl, toJsonLd } from "@/lib/seo";
 import { getCategoryById, getFavoritesCollections, siteMeta } from "@/lib/site-data";
 
 export async function generateMetadata(): Promise<Metadata> {
   const locale = await getRequestLocale();
 
-  return {
-    title: translateText(locale, "Amazon Security Favorites & Safety Collections | Security Mood"),
-    description: translateText(
-      locale,
-      "Explore curated Amazon security favorites, crisis readiness gear, blackout prep tools, privacy gear, and emergency preparedness products selected for high-intent shoppers."
-    ),
-    alternates: getLocalizedAlternates("/favorites", locale),
+  return buildPageMetadata({
+    locale,
+    path: "/favorites",
+    title:
+      locale === "pl"
+        ? "Produkty do ochrony domu, bezpieczeństwa i przygotowania awaryjnego"
+        : "Home Security, Safety & Emergency Preparedness Products",
+    description:
+      locale === "pl"
+        ? "Wybrane produkty: alarmy na okna i drzwi, blokady drzwi, alarm osobisty, plecak antykradzieżowy, torba Faradaya, portfel RFID, radio awaryjne i stacja zasilania."
+        : "Selected products: window and door alarms, door bars, personal alarms, anti-theft backpacks, Faraday bags, RFID wallets, emergency radios and power stations.",
     keywords: ["preparedness favorites", "amazon security finds", "operational essentials", "travel safety gear", ...siteMeta.keywords],
-  };
+  });
 }
 
-export default function FavoritesPage() {
+export default async function FavoritesPage() {
+  const locale = await getRequestLocale();
   const collections = getFavoritesCollections();
   const quickStartRoutes = [
     {
@@ -53,9 +58,9 @@ export default function FavoritesPage() {
   ];
 
   const breadcrumbsJsonLd = generateBreadcrumbsJsonLd([
-    { name: "Home", item: "/" },
-    { name: "Favorites", item: "/favorites" },
-  ]);
+    { name: breadcrumbLabels.home[locale], item: "/" },
+    { name: breadcrumbLabels.favorites[locale], item: "/favorites" },
+  ], locale);
   const quickStartJsonLd = {
     "@context": "https://schema.org",
     "@type": "ItemList",
@@ -64,7 +69,7 @@ export default function FavoritesPage() {
     itemListElement: quickStartRoutes.map((route, index) => ({
       "@type": "ListItem",
       position: index + 1,
-      url: toAbsoluteUrl(route.href),
+      url: localizedAbsoluteUrl(route.href, locale),
       name: route.title,
     })),
   };
@@ -74,12 +79,12 @@ export default function FavoritesPage() {
     "@type": "CollectionPage",
     name: "Shop the Pinterest Feed",
     description: "Curated collections of home security, privacy, and emergency readiness products.",
-    url: toAbsoluteUrl("/favorites"),
+    url: localizedAbsoluteUrl("/favorites", locale),
     hasPart: collections.flatMap((col) =>
       col.products.map((p) => ({
         "@type": "Product",
         name: p.name,
-        url: toAbsoluteUrl(`/favorites/${p.id}`),
+        url: localizedAbsoluteUrl(`/favorites/${p.id}`, locale),
         image: toAbsoluteUrl(p.image),
       }))
     ),
@@ -103,8 +108,9 @@ export default function FavoritesPage() {
         <Container>
           <Heading
             eyebrow="Shop Favorites"
-            title="The Security Mood Field Collection"
-            description="The essential home security, crisis readiness, privacy, and emergency products currently driving our best-converting collections."
+            title="Home security, safety and emergency preparedness products"
+            description="Window and door alarms, door security bars, personal alarms, anti-theft backpacks, Faraday bags, RFID wallets, emergency radios and power stations, grouped by use."
+            as="h1"
           />
 
           <div className="mt-8 flex flex-wrap gap-4">

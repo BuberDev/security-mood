@@ -1,7 +1,14 @@
 import type { Metadata } from "next";
 import { notFound, redirect } from "next/navigation";
-import { getCatalogShopProducts, getShopProductById } from "@/lib/shop-data";
+
 import { ShopProductSales } from "@/components/shop/shop-product-sales";
+import { ShopPageIntro } from "@/components/shop/shop-page-intro";
+import { getRequestLocale } from "@/lib/i18n/request";
+import { localizePathname } from "@/lib/i18n/path";
+import { buildPageMetadata } from "@/lib/page-metadata";
+import { shopPageSeo } from "@/lib/product-seo";
+import { breadcrumbLabels, generateBreadcrumbsJsonLd, toAbsoluteUrl, toJsonLd } from "@/lib/seo";
+import { getCatalogShopProducts, getShopProductById } from "@/lib/shop-data";
 
 type Props = { params: Promise<{ productId: string }> };
 
@@ -12,20 +19,19 @@ export async function generateStaticParams() {
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { productId } = await params;
   const product = getShopProductById(productId);
-  if (!product || product.hideFromShopCatalog) return { title: "Product Not Found" };
+  const locale = await getRequestLocale();
+  if (!product || product.hideFromShopCatalog) return { title: "Product Not Found", robots: { index: false, follow: true } };
 
-  return {
-    title: `${product.name} | Security Mood Shop`,
-    description: product.description,
-    alternates: { canonical: `/shop/${product.id}` },
-    openGraph: {
-      title: product.name,
-      description: product.description,
-      url: `/shop/${product.id}`,
-      images: [{ url: product.image, alt: product.imageAlt }],
-      type: "website",
-    },
-  };
+  const seo = shopPageSeo[product.id];
+
+  return buildPageMetadata({
+    locale,
+    path: `/shop/${product.id}`,
+    title: seo ? seo.title[locale] : product.name,
+    description: seo ? seo.description[locale] : product.description,
+    image: product.image,
+    imageAlt: seo ? seo.imageAlt[locale] : product.imageAlt,
+  });
 }
 
 export default async function ShopProductPage({ params }: Props) {
@@ -38,7 +44,53 @@ export default async function ShopProductPage({ params }: Props) {
     redirect(`/favorites/${productId}`);
   }
 
+  const locale = await getRequestLocale();
+  const seo = shopPageSeo[product.id];
   const related = getCatalogShopProducts().filter((p) => p.id !== product.id).slice(0, 2);
+  const pageUrl = toAbsoluteUrl(localizePathname(`/shop/${product.id}`, locale));
 
-  return <ShopProductSales product={product} related={related} />;
+  const breadcrumbsJsonLd = generateBreadcrumbsJsonLd(
+    [
+      { name: breadcrumbLabels.home[locale], item: "/" },
+      { name: breadcrumbLabels.shop[locale], item: "/shop" },
+      { name: seo ? seo.name[locale] : product.name, item: `/shop/${product.id}` },
+    ],
+    locale
+  );
+
+  const productJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "Product",
+    "@id": `${pageUrl}#product`,
+    name: seo ? seo.h1[locale] : product.name,
+    description: seo ? seo.description[locale] : product.description,
+    image: [toAbsoluteUrl(product.image)],
+    url: pageUrl,
+    inLanguage: locale,
+    ...(seo && seo.brand !== "Security Mood" ? { brand: { "@type": "Brand", name: seo.brand } } : {}),
+  };
+
+  const faqJsonLd =
+    product.faq.length > 0
+      ? {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          inLanguage: locale,
+          mainEntity: product.faq.map((item) => ({
+            "@type": "Question",
+            name: item.q,
+            acceptedAnswer: { "@type": "Answer", text: item.a },
+          })),
+        }
+      : null;
+
+  return (
+    <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: toJsonLd(breadcrumbsJsonLd) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: toJsonLd(productJsonLd) }} />
+      {faqJsonLd ? <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: toJsonLd(faqJsonLd) }} /> : null}
+      <ShopProductSales product={product} related={related} />
+      {seo ? <ShopPageIntro productId={product.id} locale={locale} /> : null}
+    </>
+  );
 }

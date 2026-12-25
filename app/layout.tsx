@@ -1,11 +1,10 @@
 import type { Metadata } from "next";
-import "@fontsource/inter/latin-400.css";
-import "@fontsource/inter/latin-500.css";
-import "@fontsource/inter/latin-600.css";
-import "@fontsource/inter/latin-700.css";
-import "@fontsource/playfair-display/latin-400.css";
-import "@fontsource/playfair-display/latin-600.css";
-import "@fontsource/playfair-display/latin-700.css";
+import { Inter, Playfair_Display } from "next/font/google";
+
+// display "optional": the browser uses the web font only if it arrives almost immediately,
+// otherwise it keeps the metric-matched fallback, so headings never shift after first paint.
+const inter = Inter({ subsets: ["latin", "latin-ext"], weight: ["400", "500", "600", "700"], display: "optional", variable: "--font-inter" });
+const playfair = Playfair_Display({ subsets: ["latin", "latin-ext"], weight: ["400", "600", "700"], display: "optional", variable: "--font-playfair" });
 
 import { I18nProvider } from "@/components/i18n-provider";
 import { SiteFooter } from "@/components/site-footer";
@@ -45,7 +44,7 @@ export async function generateMetadata(): Promise<Metadata> {
     openGraph: {
       title,
       description,
-      url: SITE_URL,
+      url: locale === "pl" ? "/pl" : "/en",
       siteName: "Security Mood",
       locale: locale === "pl" ? "pl_PL" : "en_US",
       type: "website",
@@ -79,6 +78,9 @@ export async function generateMetadata(): Promise<Metadata> {
       },
     },
     alternates: getLocalizedAlternates("/", locale),
+    verification: process.env.GOOGLE_SITE_VERIFICATION
+      ? { google: process.env.GOOGLE_SITE_VERIFICATION }
+      : undefined,
   };
 }
 
@@ -92,7 +94,7 @@ export default async function RootLayout({
   const searchProducts = localizeContent(locale, products);
 
   return (
-    <html lang={locale}>
+    <html lang={locale} className={`${inter.variable} ${playfair.variable}`}>
       <head>
         <script
           type="application/ld+json"

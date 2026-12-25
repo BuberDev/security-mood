@@ -23,25 +23,29 @@ import { HiShieldCheck, HiLockClosed } from "react-icons/hi";
 import { AiFillSafetyCertificate } from "react-icons/ai";
 import { BsShieldLockFill, BsFingerprint } from "react-icons/bs";
 import { RiServerFill } from "react-icons/ri";
-import RotatingEarth from "@/components/ui/wireframe-dotted-globe";
-import { getLocalizedAlternates } from "@/lib/i18n/path";
+import { DeferredEarth } from "@/components/deferred-earth";
+import { buildPageMetadata } from "@/lib/page-metadata";
 import { getRequestLocale } from "@/lib/i18n/request";
-import { translateText } from "@/lib/i18n/messages";
-import { generateBreadcrumbsJsonLd, toAbsoluteUrl, toJsonLd } from "@/lib/seo";
+
+import { breadcrumbLabels, generateBreadcrumbsJsonLd, localizedAbsoluteUrl, toAbsoluteUrl, toJsonLd } from "@/lib/seo";
 import { categories, getAmazonFavorites, getFeaturedArticles, getLandingPages, siteMeta } from "@/lib/site-data";
 
 export async function generateMetadata(): Promise<Metadata> {
   const locale = await getRequestLocale();
 
-  return {
-    title: translateText(locale, "Home Security & Crisis Preparedness Products | Security Mood"),
-    description: translateText(
-      locale,
-      "Discover home security products, crisis preparedness gear, blackout essentials, personal safety tools, cyber privacy equipment, and emergency readiness favorites."
-    ),
+  return buildPageMetadata({
+    locale,
+    path: "/",
+    title:
+      locale === "pl"
+        ? "Ochrona domu, alarmy i przygotowanie na awarie"
+        : "Home Security, Personal Safety & Preparedness",
+    description:
+      locale === "pl"
+        ? "Alarmy na okna i drzwi, blokady drzwi, alarmy osobiste, torby Faradaya, zestawy ewakuacyjne i poradniki, jak przygotować dom i rodzinę na awarie."
+        : "Window and door alarms, door bars, personal alarms, Faraday bags, evacuation kits and practical guides to prepare your home and family for emergencies.",
     keywords: [...siteMeta.keywords, ...siteMeta.plKeywords],
-    alternates: getLocalizedAlternates("/", locale),
-  };
+  });
 }
 
 const trustSignals = [
@@ -93,8 +97,8 @@ export default async function HomePage() {
   const otherPages = landingPages.filter((page) => !crisisPages.some((crisisPage) => crisisPage.slug === page.slug));
 
   const breadcrumbsJsonLd = generateBreadcrumbsJsonLd([
-    { name: "Home", item: "/" },
-  ]);
+    { name: breadcrumbLabels.home[locale], item: "/" },
+  ], locale);
 
   const homeJsonLd = {
     "@context": "https://schema.org",
@@ -103,7 +107,7 @@ export default async function HomePage() {
         "@type": "Organization",
         "@id": toAbsoluteUrl("/#organization"),
         name: siteMeta.name,
-        url: toAbsoluteUrl("/"),
+        url: localizedAbsoluteUrl("/", locale),
         logo: {
           "@type": "ImageObject",
           url: toAbsoluteUrl("/security_mood_logo.png"),
@@ -119,7 +123,7 @@ export default async function HomePage() {
         "@type": "WebSite",
         "@id": toAbsoluteUrl("/#website"),
         name: siteMeta.name,
-        url: toAbsoluteUrl("/"),
+        url: localizedAbsoluteUrl("/", locale),
         description: siteMeta.description,
         publisher: { "@id": toAbsoluteUrl("/#organization") },
         inLanguage: locale,
@@ -131,7 +135,7 @@ export default async function HomePage() {
         itemListElement: featuredArticles.map((article, index) => ({
           "@type": "ListItem",
           position: index + 1,
-          url: toAbsoluteUrl(`/blog/${article.slug}`),
+          url: localizedAbsoluteUrl(`/blog/${article.slug}`, locale),
           name: article.title,
         })),
       },
@@ -142,7 +146,7 @@ export default async function HomePage() {
         itemListElement: quickStartRoutes.map((route, index) => ({
           "@type": "ListItem",
           position: index + 1,
-          url: toAbsoluteUrl(route.href),
+          url: localizedAbsoluteUrl(route.href, locale),
           name: route.title,
         })),
       },
@@ -194,7 +198,7 @@ export default async function HomePage() {
             {/* Massive soft black blob behind text to absorb background radar and ensure 100% contrast */}
             <div className="absolute top-1/2 left-1/2 lg:left-0 -translate-x-1/2 lg:translate-x-[-20%] -translate-y-1/2 w-[150vw] h-[70vh] lg:w-[800px] lg:h-[600px] bg-black/90 blur-[100px] rounded-full pointer-events-none -z-10" />
             
-            <FadeIn className="flex flex-col items-center text-center lg:items-start lg:text-left space-y-7 pointer-events-auto max-w-xl xl:max-w-2xl mx-auto lg:mx-0">
+            <FadeIn immediate className="flex flex-col items-center text-center lg:items-start lg:text-left space-y-7 pointer-events-auto max-w-xl xl:max-w-2xl mx-auto lg:mx-0">
               <Badge className="bg-amber-500/10 border-amber-500/20 text-amber-500 px-4 py-1.5 backdrop-blur-md uppercase tracking-widest text-xs shadow-[0_0_20px_rgba(0,0,0,0.8)]">
                 <T text="Crisis-Ready Affiliate Guides" />
               </Badge>
@@ -222,10 +226,10 @@ export default async function HomePage() {
           </div>
 
           {/* Globe (Unified for both Mobile & Desktop to prevent resize vanishing) */}
-          <FadeIn delay={0.2} className="relative w-full mt-10 md:mt-16 flex items-center justify-center pointer-events-auto z-0 lg:absolute lg:right-[-8%] xl:right-[-5%] lg:top-1/2 lg:-translate-y-1/2 lg:w-[55%] lg:mt-0 max-w-[500px] lg:max-w-[850px] aspect-square">
+          <FadeIn immediate delay={0.2} className="relative w-full mt-10 md:mt-16 flex items-center justify-center pointer-events-auto z-0 lg:absolute lg:right-[-8%] xl:right-[-5%] lg:top-1/2 lg:-translate-y-1/2 lg:w-[55%] lg:mt-0 max-w-[500px] lg:max-w-[850px] aspect-square">
             <div className="relative w-full h-full">
               <div className="absolute inset-0 rounded-full bg-amber-500/[0.06] blur-3xl scale-110" />
-              <RotatingEarth width={850} height={850} className="relative z-10 w-full h-full" />
+              <DeferredEarth className="relative z-10 w-full h-full" />
             </div>
           </FadeIn>
 

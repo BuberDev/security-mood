@@ -4,8 +4,6 @@ import { useState } from "react";
 import Logo from "@/public/security_mood_logo.png"
 import {
   Mail,
-  Phone,
-  MapPin,
   Camera,
   Pin,
   Play,
@@ -115,6 +113,7 @@ function HoverFooter() {
         { label: "Amazon Favorites", href: "/favorites" },
         { label: "Latest Articles", href: "/blog" },
         { label: "Newsletter", href: "#footer-newsletter", pulse: true },
+        { label: "About us", href: "/about" },
       ],
     },
   ];
@@ -125,20 +124,10 @@ function HoverFooter() {
       text: "hello@securitymood.com",
       href: "mailto:hello@securitymood.com",
     },
-    {
-      icon: <Phone size={18} className="text-accent-gold" aria-hidden="true" />,
-      text: "+1 (415) 555-0198",
-      href: "tel:+14155550198",
-    },
-    {
-      icon: <MapPin size={18} className="text-accent-gold" aria-hidden="true" />,
-      text: "San Francisco, California",
-      translate: true,
-    },
   ];
 
   const socialLinks = [
-    { icon: <Pin size={20} />, label: "Pinterest", href: "https://www.pinterest.com/search/pins/?q=Security%20Mood" },
+    { icon: <Pin size={20} />, label: "Pinterest", href: "https://www.pinterest.com/securitymood/" },
     { icon: <Camera size={20} />, label: "Instagram", href: "https://www.instagram.com/explore/search/keyword/?q=securitymood" },
     { icon: <Play size={20} />, label: "YouTube", href: "https://www.youtube.com/results?search_query=Security+Mood+preparedness" },
   ];
@@ -151,7 +140,7 @@ function HoverFooter() {
         <div className="grid grid-cols-1 gap-12 pb-12 md:grid-cols-2 lg:grid-cols-4 lg:gap-16">
           <div className="flex flex-col space-y-4">
             <div className="flex items-center gap-3">
-              <Image src={Logo} className="w-8 md:w-10 opacity-80 rounded-full" alt="logo" />
+              <Image src={Logo} className="w-8 md:w-10 opacity-80 rounded-full" alt="Security Mood" />
 
               <span className="font-heading text-3xl text-text-primary">Security Mood</span>
             </div>

@@ -166,7 +166,7 @@ export default function RotatingEarth({ width = 600, height = 600, className = "
     const loadWorldData = async () => {
       try {
         const response = await fetch(
-          "https://raw.githubusercontent.com/martynafford/natural-earth-geojson/refs/heads/master/110m/physical/ne_110m_land.json",
+          "/ne_110m_land.json",
         )
         if (!response.ok) throw new Error("Failed to load land data")
 
@@ -190,15 +190,32 @@ export default function RotatingEarth({ width = 600, height = 600, className = "
     let autoRotate = true
     const rotationSpeed = 0.3
 
-    const rotate = () => {
-      if (autoRotate) {
-        rotation[0] += rotationSpeed
-        projection.rotate(rotation)
-        render()
-      }
+    // Cap redraws at ~24 fps and pause while the globe is off-screen or the tab is hidden,
+    // so the decorative animation doesn't keep the main thread busy on mobile.
+    const frameInterval = 1000 / 24
+    let lastFrame = 0
+    let visible = true
+    const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches
+
+    const rotate = (elapsed: number) => {
+      if (!autoRotate || !visible || document.hidden || reduceMotion) return
+      const delta = elapsed - lastFrame
+      if (delta < frameInterval) return
+      lastFrame = elapsed
+      rotation[0] += rotationSpeed * Math.min(delta / 16.67, 4)
+      projection.rotate(rotation)
+      render()
     }
 
-    const rotationTimer = d3.timer(rotate)
+    // Phones get a still globe: the continuous redraw kept the main thread busy for seconds.
+    const staticGlobe =
+      window.matchMedia("(max-width: 767px)").matches ||
+      window.matchMedia("(prefers-reduced-motion: reduce)").matches
+    const rotationTimer = staticGlobe ? null : d3.timer(rotate)
+    const observer = new IntersectionObserver((entries) => {
+      visible = entries.some((entry) => entry.isIntersecting)
+    })
+    observer.observe(container)
 
     // Drag interaction
     const handleMouseDown = (event: MouseEvent) => {
@@ -275,7 +292,8 @@ export default function RotatingEarth({ width = 600, height = 600, className = "
     loadWorldData()
 
     return () => {
-      rotationTimer.stop()
+      rotationTimer?.stop()
+      observer.disconnect()
       canvas.removeEventListener("mousedown", handleMouseDown)
       canvas.removeEventListener("touchstart", handleTouchStart)
     }

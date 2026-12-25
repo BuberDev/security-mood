@@ -8,34 +8,30 @@ import { LandingPageCard } from "@/components/landing-page-card";
 import { Section } from "@/components/section";
 import { T } from "@/components/translated-text";
 import { Card } from "@/components/ui/card";
-import { getLocalizedAlternates } from "@/lib/i18n/path";
+import { buildPageMetadata } from "@/lib/page-metadata";
 import { getRequestLocale } from "@/lib/i18n/request";
-import { translateText } from "@/lib/i18n/messages";
-import { generateBreadcrumbsJsonLd, toJsonLd } from "@/lib/seo";
-import { getLandingPages, siteMeta } from "@/lib/site-data";
+import { breadcrumbLabels, generateBreadcrumbsJsonLd, toJsonLd } from "@/lib/seo";
+import { getLandingPages } from "@/lib/site-data";
 
 export async function generateMetadata(): Promise<Metadata> {
   const locale = await getRequestLocale();
 
-  return {
-    title: translateText(locale, "Crisis Preparedness Landing Pages | Security Mood"),
-    description: translateText(
-      locale,
-      "Focused landing pages for crisis readiness, blackout prep, evacuation kits, renters, travelers, and high-intent Amazon shoppers."
-    ),
-    alternates: getLocalizedAlternates("/landing", locale),
-    keywords: [
-      "crisis preparedness landing pages",
-      "amazon affiliate landing pages",
-      "blackout prep",
-      "evacuation kit",
-      "security buying guides",
-      ...siteMeta.keywords,
-    ],
-  };
+  return buildPageMetadata({
+    locale,
+    path: "/landing",
+    title:
+      locale === "pl"
+        ? "Zestawy przygotowawcze: zestaw ewakuacyjny, 72h i ochrona domu"
+        : "Prep Kits: Evacuation Bags, 72-Hour Kits & Home Security",
+    description:
+      locale === "pl"
+        ? "Gotowe listy i zestawy: zestaw ewakuacyjny, plecak ewakuacyjny 72h, zestaw na 72 godziny w domu, wyposażenie awaryjne do samochodu i zabezpieczenia dla najemców."
+        : "Ready-made lists and kits: evacuation bags, 72-hour bug out bags, shelter-in-place kits, car emergency kits and security upgrades for renters.",
+  });
 }
 
-export default function LandingIndexPage() {
+export default async function LandingIndexPage() {
+  const locale = await getRequestLocale();
   const landingPages = getLandingPages();
   const priorityLandingOrder = [
     "crisis-readiness-kit",
@@ -88,9 +84,9 @@ export default function LandingIndexPage() {
   ];
 
   const breadcrumbsJsonLd = generateBreadcrumbsJsonLd([
-    { name: "Home", item: "/" },
-    { name: "Landing Pages", item: "/landing" },
-  ]);
+    { name: breadcrumbLabels.home[locale], item: "/" },
+    { name: breadcrumbLabels.landing[locale], item: "/landing" },
+  ], locale);
   const quickStartJsonLd = {
     "@context": "https://schema.org",
     "@type": "ItemList",
@@ -118,8 +114,9 @@ export default function LandingIndexPage() {
         <Container>
           <Heading
             eyebrow="Preparedness Pages"
-            title="Landing pages built for crisis readiness and high-intent search traffic"
-            description="Each page answers one emergency or security intent clearly, which usually means less bounce and stronger click-through to Amazon."
+            title="Preparedness kits and checklists"
+            description="Evacuation bags, 72-hour kits, shelter-in-place supplies, car emergency kits and renter-friendly security upgrades, each on its own page."
+            as="h1"
           />
 
           <div className="mt-12 grid gap-6 lg:grid-cols-3">

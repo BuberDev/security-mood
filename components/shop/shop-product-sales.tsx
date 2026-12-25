@@ -548,7 +548,7 @@ export function ShopProductSales({ product, related }: ShopProductSalesProps) {
       {/* 1. URGENCY TOP ANNOUNCEMENT BANNER */}
       <div className="bg-accent-gold py-2 px-4 text-center select-none text-[11px] md:text-xs font-bold text-black uppercase tracking-[0.2em] relative overflow-hidden z-30">
         <div className="flex items-center justify-center gap-6 animate-pulse">
-          <span>✨ <T text="FREE US SHIPPING ON ORDERS OVER $50" /></span>
+          <span>✨ <T text="CHECK PRICE, DELIVERY AND RETURNS WITH THE SELLER" /></span>
           <span className="hidden md:inline">•</span>
           <span className="hidden md:inline">🔒 <T text="SECURE CHECKOUT" /></span>
           <span className="hidden md:inline">•</span>
@@ -601,7 +601,7 @@ export function ShopProductSales({ product, related }: ShopProductSalesProps) {
                 >
                   <Image
                     src={galleryImages[activeGalleryIndex].url}
-                    alt={product.imageAlt}
+                    alt={text(product.imageAlt)}
                     fill
                     priority
                     sizes="(max-width: 1024px) 100vw, 55vw"
@@ -645,7 +645,7 @@ export function ShopProductSales({ product, related }: ShopProductSalesProps) {
                   >
                     <Image
                       src={img.url}
-                      alt={img.label}
+                      alt={text(img.label)}
                       fill
                       sizes="15vw"
                       className={`object-cover ${img.filter || ""}`}
@@ -855,7 +855,7 @@ export function ShopProductSales({ product, related }: ShopProductSalesProps) {
               {/* Delivery and Guarantee Strip */}
               <div className="grid grid-cols-3 gap-3 border-t border-white/10 pt-4">
                 {[
-                  { icon: Truck, label: "US Delivery", sub: "Details at checkout" },
+                  { icon: Truck, label: "Delivery by the seller", sub: "Details at checkout" },
                   { icon: ShieldCheck, label: "30-Day Guarantee", sub: "100% Risk-Free" },
                   { icon: RotateCcw, label: "Hassle-Free Returns", sub: "Easy refund support" },
                 ].map(({ icon: Icon, label, sub }) => (
@@ -874,7 +874,7 @@ export function ShopProductSales({ product, related }: ShopProductSalesProps) {
                   className="group flex items-center gap-3 rounded-2xl border border-white/10 bg-white/[0.02] p-3 transition-all hover:border-accent-gold/30 hover:bg-white/[0.04]"
                 >
                   <div className="relative size-14 shrink-0 overflow-hidden rounded-lg border border-white/5">
-                    <Image src={related[0].image} alt={related[0].imageAlt} fill className="object-cover" />
+                    <Image src={related[0].image} alt={text(related[0].imageAlt)} fill className="object-cover" />
                   </div>
                   <div className="min-w-0 flex-1">
                     <p className="text-[10px] font-bold uppercase tracking-wider text-accent-gold">
@@ -1492,7 +1492,7 @@ export function ShopProductSales({ product, related }: ShopProductSalesProps) {
                     style={{ background: "rgb(255 255 255 / 0.01)" }}
                   >
                     <div className="relative size-20 rounded-lg overflow-hidden shrink-0 border border-white/5">
-                      <Image src={rel.image} alt={rel.imageAlt} fill className="object-cover group-hover:scale-105 transition-transform duration-500" />
+                      <Image src={rel.image} alt={text(rel.imageAlt)} fill className="object-cover group-hover:scale-105 transition-transform duration-500" />
                     </div>
                     <div className="min-w-0 flex-1 flex flex-col justify-between">
                       <div>
@@ -1534,7 +1534,7 @@ export function ShopProductSales({ product, related }: ShopProductSalesProps) {
         <Container className="w-full flex items-center justify-between gap-4 max-w-4xl px-0">
           <div className="flex items-center gap-3">
             <div className="relative size-11 rounded-lg overflow-hidden shrink-0 border border-white/10 hidden sm:block">
-              <Image src={product.image} alt={product.name} fill className="object-cover" />
+              <Image src={product.image} alt={text(product.name)} fill className="object-cover" />
             </div>
             <div className="min-w-0">
               <p className="text-xs md:text-sm font-bold text-white truncate max-w-[150px] md:max-w-xs">
@@ -1609,7 +1609,7 @@ export function ShopProductSales({ product, related }: ShopProductSalesProps) {
                 >
                   <Image 
                     src={img.url} 
-                    alt={img.label} 
+                    alt={text(img.label)} 
                     fill 
                     sizes="10vw"
                     className={`object-cover ${img.filter || ""}`} 
@@ -1638,7 +1638,7 @@ export function ShopProductSales({ product, related }: ShopProductSalesProps) {
               <div className="relative w-full h-full max-w-xl aspect-square overflow-hidden rounded-2xl border border-white/10 bg-white/[0.01]">
                 <Image
                   src={galleryImages[lightboxIndex].url}
-                  alt={galleryImages[lightboxIndex].label}
+                  alt={text(galleryImages[lightboxIndex].label)}
                   fill
                   sizes="(max-width: 1024px) 90vw, 50vw"
                   priority

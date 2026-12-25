@@ -4,7 +4,7 @@ import { Star, Check, Truck, ShieldCheck, RotateCcw } from "lucide-react";
 import { Container } from "@/components/container";
 import { LocalizedLink } from "@/components/localized-link";
 import { T } from "@/components/translated-text";
-import { getLocalizedAlternates } from "@/lib/i18n/path";
+import { buildPageMetadata } from "@/lib/page-metadata";
 import { getRequestLocale } from "@/lib/i18n/request";
 import { translateText } from "@/lib/i18n/messages";
 import { getCatalogShopProducts } from "@/lib/shop-data";
@@ -13,32 +13,28 @@ const shopProducts = getCatalogShopProducts();
 
 export async function generateMetadata(): Promise<Metadata> {
   const locale = await getRequestLocale();
-  const title = translateText(locale, "Shop Preparedness Gear | Security Mood");
-  const description = translateText(
+  return buildPageMetadata({
     locale,
-    "High-end crisis preparedness gear, EMP shields, and tactical flashlights. Security essentials for your home. Free US delivery."
-  );
-
-  return {
-    title,
-    description,
-    alternates: getLocalizedAlternates("/shop", locale),
-    openGraph: {
-      title,
-      description: translateText(locale, "Security essentials for your home. Free US delivery."),
-      url: "/shop",
-      type: "website",
-    },
-  };
+    path: "/shop",
+    title:
+      locale === "pl"
+        ? "Sklep z wyposażeniem awaryjnym i zabezpieczeniami domu"
+        : "Shop Emergency Gear & Home Security Equipment",
+    description:
+      locale === "pl"
+        ? "Radio awaryjne, latarka EDC, blokada drzwi i zestaw na 72 godziny w domu. Sprawdź wybrane wyposażenie awaryjne i zabezpieczenia oraz powiązane poradniki."
+        : "Emergency radio, EDC flashlight, door barricade and a 72-hour home kit. Browse selected emergency gear and security equipment with related guides.",
+  });
 }
 
 const guarantees = [
-  { icon: Truck, label: "Free US Delivery", sub: "3–5 business days" },
-  { icon: ShieldCheck, label: "30-Day Guarantee", sub: "Full refund, no questions" },
-  { icon: RotateCcw, label: "Easy Returns", sub: "Hassle-free process" },
+  { icon: Truck, label: "Delivery by the seller", sub: "Terms shown at checkout" },
+  { icon: ShieldCheck, label: "Seller return policy", sub: "Check before ordering" },
+  { icon: RotateCcw, label: "Practical guides", sub: "Linked on each page" },
 ];
 
-export default function ShopPage() {
+export default async function ShopPage() {
+  const locale = await getRequestLocale();
   return (
     <div className="min-h-screen" style={{ background: "#000000" }}>
 
@@ -93,7 +89,7 @@ export default function ShopPage() {
                   <div className="relative aspect-[4/3] overflow-hidden">
                     <Image
                       src={product.image}
-                      alt={product.imageAlt}
+                      alt={translateText(locale, product.imageAlt)}
                       fill
                       sizes="(max-width: 768px) 100vw, 33vw"
                       className="object-cover group-hover:scale-105 transition-transform duration-500"
@@ -213,13 +209,13 @@ export default function ShopPage() {
             className="text-center text-lg font-medium mb-8"
             style={{ fontFamily: "'Playfair Display', Georgia, serif", color: "#fff" }}
           >
-            <T text="Why families trust our gear" />
+            <T text="How to choose emergency gear" />
           </p>
           <div className="grid gap-6 md:grid-cols-3 text-center">
             {[
-              { stat: "94%", label: "felt safer after installation" },
-              { stat: "24 hours", label: "average time to a fully secured home" },
-              { stat: "12K+", label: "happy customers across the US" },
+              { stat: "72 h", label: "Start with supplies for the first 72 hours" },
+              { stat: "3", label: "Cover water, light and communication first" },
+              { stat: "1", label: "Check the seller's terms before ordering" },
             ].map(({ stat, label }) => (
               <div key={stat} className="space-y-1">
                 <p className="text-3xl font-bold" style={{ color: "#c9a96e" }}>{stat}</p>
