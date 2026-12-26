@@ -8,6 +8,7 @@ import { buildPageMetadata } from "@/lib/page-metadata";
 import { getRequestLocale } from "@/lib/i18n/request";
 import { translateText } from "@/lib/i18n/messages";
 import { getCatalogShopProducts } from "@/lib/shop-data";
+import { formatPlnPrice, isShopifyStoreOffer } from "@/lib/commerce";
 
 const shopProducts = getCatalogShopProducts();
 
@@ -147,14 +148,20 @@ export default async function ShopPage() {
                     {product.price > 0 ? (
                       <div className="flex items-baseline gap-3 pt-1">
                         <span className="text-2xl font-bold text-white">
-                          ${product.price.toFixed(2)}
+                          {product.currency === "PLN" || isShopifyStoreOffer(product.id)
+                            ? formatPlnPrice(product.price, locale)
+                            : "$" + product.price.toFixed(2)}
                         </span>
-                        <span className="text-sm line-through" style={{ color: "#a8a8a8" }}>
-                          ${product.compareAtPrice.toFixed(2)}
-                        </span>
-                        <span className="text-xs font-semibold px-2 py-0.5 rounded" style={{ background: "rgb(201 169 110 / 0.15)", color: "#c9a96e" }}>
-                          -{Math.round((1 - product.price / product.compareAtPrice) * 100)}%
-                        </span>
+                        {product.compareAtPrice > 0 && (
+                          <>
+                            <span className="text-sm line-through" style={{ color: "#a8a8a8" }}>
+                              ${product.compareAtPrice.toFixed(2)}
+                            </span>
+                            <span className="text-xs font-semibold px-2 py-0.5 rounded" style={{ background: "rgb(201 169 110 / 0.15)", color: "#c9a96e" }}>
+                              -{Math.round((1 - product.price / product.compareAtPrice) * 100)}%
+                            </span>
+                          </>
+                        )}
                       </div>
                     ) : (
                       <div className="pt-1 text-sm font-semibold" style={{ color: "#c9a96e" }}>

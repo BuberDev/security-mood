@@ -9,6 +9,7 @@ import { buildPageMetadata } from "@/lib/page-metadata";
 import { shopPageSeo } from "@/lib/product-seo";
 import { breadcrumbLabels, generateBreadcrumbsJsonLd, toAbsoluteUrl, toJsonLd } from "@/lib/seo";
 import { getCatalogShopProducts, getShopProductById } from "@/lib/shop-data";
+import { getStoreOfferJsonLd } from "@/lib/commerce";
 
 type Props = { params: Promise<{ productId: string }> };
 
@@ -68,6 +69,7 @@ export default async function ShopProductPage({ params }: Props) {
     url: pageUrl,
     inLanguage: locale,
     ...(seo && seo.brand !== "Security Mood" ? { brand: { "@type": "Brand", name: seo.brand } } : {}),
+    ...(getStoreOfferJsonLd(product.id) ? { offers: getStoreOfferJsonLd(product.id) } : {}),
   };
 
   const faqJsonLd =
