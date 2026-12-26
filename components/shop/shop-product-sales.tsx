@@ -26,7 +26,7 @@ import { LocalizedLink } from "@/components/localized-link";
 import { QuantityTierBuyBox } from "@/components/product-page/quantity-tier-buy-box";
 import { useI18n } from "@/components/i18n-provider";
 import { T } from "@/components/translated-text";
-import { isShopifyCommerceUrl } from "@/lib/commerce";
+import { formatPlnPrice, isShopifyCommerceUrl, isShopifyStoreOffer } from "@/lib/commerce";
 import type { ShopProduct } from "@/lib/shop-data";
 
 type ShopProductSalesProps = {
@@ -34,8 +34,10 @@ type ShopProductSalesProps = {
   readonly related: ShopProduct[];
 };
 
-function formatShopPrice(value: number) {
-  return value > 0 ? `$${value.toFixed(2)}` : "Open guide";
+function formatShopPrice(product: { id: string; price: number; currency: string }, locale: "pl" | "en") {
+  if (product.price <= 0) return "Open guide";
+  if (product.currency === "PLN" || isShopifyStoreOffer(product.id)) return formatPlnPrice(product.price, locale);
+  return `$${product.price.toFixed(2)}`;
 }
 
 // Sourced Authentic Reviews customized by Product ID
@@ -420,9 +422,9 @@ const useCaseScenarios: Record<string, { title: string; description: string }[]>
 };
 
 export function ShopProductSales({ product, related }: ShopProductSalesProps) {
-  const { text } = useI18n();
+  const { text, locale } = useI18n();
   const discount = product.compareAtPrice > 0 ? Math.round((1 - product.price / product.compareAtPrice) * 100) : 0;
-  const isShopifyDestination = isShopifyCommerceUrl(product.shopifyUrl);
+  const isShopifyDestination = isShopifyCommerceUrl(product.shopifyUrl) || isShopifyStoreOffer(product.id);
   const reviews = reviewsData[product.id] || reviewsData["tactical-blackout-flashlight"];
   const beforeAfter = beforeAfterData[product.id] || beforeAfterData["tactical-blackout-flashlight"];
   const scienceBenefits = detailedScienceBenefits[product.id] || detailedScienceBenefits["tactical-blackout-flashlight"];
@@ -730,7 +732,7 @@ export function ShopProductSales({ product, related }: ShopProductSalesProps) {
                       <T text={product.price > 0 ? "Current Buying Price" : "Curated Readiness Guide"} />
                     </p>
                     <div className="flex items-baseline gap-3">
-                      <span className="text-4xl font-extrabold text-white">{formatShopPrice(product.price)}</span>
+                      <span className="text-4xl font-extrabold text-white">{formatShopPrice(product, locale)}</span>
                       {product.compareAtPrice > 0 && (
                         <span className="text-base line-through text-text-secondary">${product.compareAtPrice.toFixed(2)}</span>
                       )}
@@ -883,7 +885,7 @@ export function ShopProductSales({ product, related }: ShopProductSalesProps) {
                     <p className="truncate text-xs font-semibold text-white transition-colors group-hover:text-accent-gold md:text-sm">
                       <T text={related[0].name} />
                     </p>
-                    <p className="text-[11px] text-text-secondary">{formatShopPrice(related[0].price)}</p>
+                    <p className="text-[11px] text-text-secondary">{formatShopPrice(related[0], locale)}</p>
                   </div>
                   <ChevronRight className="size-4 shrink-0 text-text-secondary transition-colors group-hover:text-accent-gold" />
                 </LocalizedLink>
@@ -1458,7 +1460,7 @@ export function ShopProductSales({ product, related }: ShopProductSalesProps) {
             >
               {product.price > 0 ? (
                 <>
-                  <T text="Buy Now" /> — {formatShopPrice(product.price)}
+                  <T text="Buy Now" /> — {formatShopPrice(product, locale)}
                 </>
               ) : (
                 <T text="Open The Checklist" />
@@ -1505,7 +1507,7 @@ export function ShopProductSales({ product, related }: ShopProductSalesProps) {
                       </div>
                       <div className="flex items-center justify-between pt-1">
                         <div className="flex items-baseline gap-2">
-                          <span className="text-sm font-extrabold text-accent-gold">{formatShopPrice(rel.price)}</span>
+                          <span className="text-sm font-extrabold text-accent-gold">{formatShopPrice(rel, locale)}</span>
                           {rel.compareAtPrice > 0 && (
                             <span className="text-[10px] line-through text-text-secondary">${rel.compareAtPrice.toFixed(2)}</span>
                           )}
@@ -1541,7 +1543,7 @@ export function ShopProductSales({ product, related }: ShopProductSalesProps) {
                 <T text={product.name} />
               </p>
               <div className="flex items-center gap-2">
-                <span className="text-xs md:text-sm font-extrabold text-accent-gold">{formatShopPrice(product.price)}</span>
+                <span className="text-xs md:text-sm font-extrabold text-accent-gold">{formatShopPrice(product, locale)}</span>
                 {product.compareAtPrice > 0 && (
                   <span className="text-[10px] line-through text-text-secondary">${product.compareAtPrice.toFixed(2)}</span>
                 )}
@@ -1684,7 +1686,7 @@ export function ShopProductSales({ product, related }: ShopProductSalesProps) {
                 >
                   {product.price > 0 ? (
                     <>
-                      <T text="Buy Now" /> — {formatShopPrice(product.price)}
+                      <T text="Buy Now" /> — {formatShopPrice(product, locale)}
                     </>
                   ) : (
                     <T text="Open The Checklist" />

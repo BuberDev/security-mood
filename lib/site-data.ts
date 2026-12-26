@@ -353,8 +353,8 @@ export const products: Product[] = [
     trustSignal: "Top rated",
     image: "/images/products/biometric_lock.png",
     imageAlt: "Biometric Smart Lock installed on a premium wooden door",
-    amazonUrl: getShopifyProductUrl("biometric-smart-lock", "53914655523155"),
-    price: 49.99,
+    amazonUrl: getShopifyProductUrl("biometric-smart-lock"),
+    price: 369.99, // PLN, Security Mood store price
   },
   {
     id: "mini-spy-camera-4k",
@@ -365,8 +365,8 @@ export const products: Product[] = [
     trustSignal: "Popular",
     image: "/images/products/mini_camera.png",
     imageAlt: "Tiny 4k mini security camera on a dark surface",
-    amazonUrl: getShopifyProductUrl("mini-spy-camera-4k", "53914655555923"),
-    price: 39.99,
+    amazonUrl: getShopifyProductUrl("mini-spy-camera-4k"),
+    price: 119.99, // PLN, Security Mood store price
   },
   {
     id: "anti-theft-smart-backpack",
@@ -377,8 +377,8 @@ export const products: Product[] = [
     trustSignal: "Editor favorite",
     image: "/images/products/anti_theft_backpack.png",
     imageAlt: "Person wearing modern tactical black anti-theft smart backpack",
-    amazonUrl: getShopifyProductUrl("anti-theft-smart-backpack", "53914655588691"),
-    price: 59.99,
+    amazonUrl: getShopifyProductUrl("anti-theft-smart-backpack"),
+    price: 249.99, // PLN, Security Mood store price
   },
 
   {
@@ -405,8 +405,8 @@ export const products: Product[] = [
     image:
       "/Birdie–The Original_Personal_Safety_Alarm.png",
     imageAlt: "Personal safety alarm in charcoal grey",
-    amazonUrl: "https://amzn.to/4dTPuaj",
-    price: 29.99,
+    amazonUrl: getShopifyProductUrl("personal-safety-alarm"),
+    price: 69.99, // PLN, Security Mood store price
   },
   {
     id: "hardware-security-key",
@@ -432,8 +432,8 @@ export const products: Product[] = [
     trustSignal: "Top rated",
     image: "/radio_survival.png",
     imageAlt: "Orange NOAA survival radio with solar panel and hand crank",
-    amazonUrl: "https://amzn.to/47W82D1",
-    price: 39.99,
+    amazonUrl: getShopifyProductUrl("solar-emergency-radio"),
+    price: 249.99, // PLN, Security Mood store price
   },
   {
     id: "smart-door-lock",
@@ -510,8 +510,8 @@ export const products: Product[] = [
     trustSignal: "Popular",
     image: "/images/products/mission-darkness-faraday-bag.png",
     imageAlt: "Mission Darkness non-window faraday bag for phones",
-    amazonUrl: "https://amzn.to/4xaAEn4",
-    price: 34.99,
+    amazonUrl: getShopifyProductUrl("faraday-bag"),
+    price: 71.99, // PLN, Security Mood store price
   },
   {
     id: "emergency-food-supply",
@@ -536,8 +536,8 @@ export const products: Product[] = [
     trustSignal: "Top rated",
     image: "/images/products/safego-portable-safe.png",
     imageAlt: "Orange SAFEGO portable indoor outdoor lock box safe",
-    amazonUrl: "https://amzn.to/43f2NLQ",
-    price: 39.99,
+    amazonUrl: getShopifyProductUrl("portable-safe"),
+    price: 159.99, // PLN, Security Mood store price
   },
   {
     id: "webcam-covers",
@@ -549,8 +549,8 @@ export const products: Product[] = [
     trustSignal: "Top rated",
     image: "/images/products/cloudvalley-webcam-cover.png",
     imageAlt: "CloudValley white ultra-thin webcam cover slide two pack",
-    amazonUrl: "https://amzn.to/4fnCIl1",
-    price: 9.99,
+    amazonUrl: getShopifyProductUrl("webcam-covers"),
+    price: 61.99, // PLN, Security Mood store price
   },
   {
     id: "rfid-wallet",
@@ -588,8 +588,8 @@ export const products: Product[] = [
     trustSignal: "Top rated",
     image: "/Mini_First_Aid_Kit_150_pcs_Waterproof_Travel_Emergency.png",
     imageAlt: "Tactical gear layout with red elements",
-    amazonUrl: "https://amzn.to/4d9Cj35",
-    price: 39.99,
+    amazonUrl: getShopifyProductUrl("first-aid-kit"),
+    price: 139.99, // PLN, Security Mood store price
   },
   {
     id: "tactical-flashlight",
@@ -627,8 +627,8 @@ export const products: Product[] = [
     trustSignal: "Popular",
     image: "/images/products/driveway_alarm.svg",
     imageAlt: "Motion sensor mounted on a post",
-    amazonUrl: "https://amzn.to/4cnPAnV",
-    price: 79.99,
+    amazonUrl: getShopifyProductUrl("outdoor-motion-alarm"),
+    price: 289.99, // PLN, Security Mood store price
   },
   {
     id: "emergency-blanket-set",
@@ -640,8 +640,8 @@ export const products: Product[] = [
     trustSignal: "Popular",
     image: "/images/products/emergency_blanket.svg",
     imageAlt: "Reflective emergency blanket folded",
-    amazonUrl: "https://amzn.to/3ObFRt3",
-    price: 14.99,
+    amazonUrl: getShopifyProductUrl("emergency-blanket-set"),
+    price: 115.99, // PLN, Security Mood store price
   },
   {
     id: "solar-motion-light",
@@ -653,8 +653,8 @@ export const products: Product[] = [
     trustSignal: "Top rated",
     image: "/Solar_Motion_Sensor_Lights_Outdoor.png",
     imageAlt: "Outdoor wall light illuminating a house exterior at night",
-    amazonUrl: "https://amzn.to/4ub1Srf",
-    price: 34.99,
+    amazonUrl: getShopifyProductUrl("solar-motion-light"),
+    price: 116.99, // PLN, Security Mood store price
   },
   {
     id: "window-alarm-kit",
@@ -666,8 +666,8 @@ export const products: Product[] = [
     trustSignal: "Popular",
     image: "/images/products/ge-window-door-alarm.png",
     imageAlt: "GE Personal Security magnetic window and door alarm two pack",
-    amazonUrl: "https://amzn.to/4e3ZlbT",
-    price: 19.99,
+    amazonUrl: getShopifyProductUrl("window-alarm-kit"),
+    price: 66.99, // PLN, Security Mood store price
   },
   {
     id: "door-wedge-alarm",
@@ -679,8 +679,8 @@ export const products: Product[] = [
     trustSignal: "Editor favorite",
     image: "/images/products/sabre-door-wedge-alarm.png",
     imageAlt: "Sabre 120 dB wedge door stop security alarm with warning decals",
-    amazonUrl: "https://amzn.to/4ap6BxT",
-    price: 19.99,
+    amazonUrl: getShopifyProductUrl("door-wedge-alarm"),
+    price: 99.99, // PLN, Security Mood store price
   },
   {
     id: "hidden-camera-detector",
@@ -693,8 +693,8 @@ export const products: Product[] = [
     image:
       "/Hidden_Camera_Detector.png",
     imageAlt: "Dark room with a small LED device used for privacy scanning",
-    amazonUrl: "https://amzn.to/48k1QoA",
-    price: 39.99,
+    amazonUrl: getShopifyProductUrl("hidden-camera-detector"),
+    price: 99.99, // PLN, Security Mood store price
   },
   {
     id: "rfid-passport-wallet",
@@ -707,8 +707,8 @@ export const products: Product[] = [
     image:
       "/RFID_Passport_Holder_Travel_Wallet.png",
     imageAlt: "Travel wallet beside a passport and boarding pass",
-    amazonUrl: "https://amzn.to/4cMNPkp",
-    price: 19.99,
+    amazonUrl: getShopifyProductUrl("rfid-passport-wallet"),
+    price: 51.99, // PLN, Security Mood store price
   },
   {
     id: "portable-power-station",
