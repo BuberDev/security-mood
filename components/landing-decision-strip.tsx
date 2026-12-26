@@ -4,6 +4,7 @@ import { CTAButton } from "@/components/cta-button";
 import { T } from "@/components/translated-text";
 import { Card } from "@/components/ui/card";
 import { getAffiliateRoute } from "@/lib/affiliate";
+import { getCommerceCtaLabel } from "@/lib/commerce";
 import { type Product } from "@/lib/site-data";
 
 type LandingDecisionStripProps = {
@@ -32,7 +33,7 @@ export function LandingDecisionStrip({ products, labels }: LandingDecisionStripP
           <div className="mt-4">
             <CTAButton
               href={getAffiliateRoute(product.id, "landing-decision-strip")}
-              label="Check Amazon price"
+              label={getCommerceCtaLabel(product, "Check Amazon price")}
             />
           </div>
           <p className="mt-3 inline-flex items-center gap-2 text-xs uppercase tracking-[0.14em] text-text-secondary">

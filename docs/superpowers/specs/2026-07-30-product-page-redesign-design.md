@@ -25,7 +25,7 @@ templates**, serving two different commerce models:
    category-templated editorial page shared by all 26 products. Three of
    those products (`biometric-smart-lock`, `mini-spy-camera-4k`,
    `anti-theft-smart-backpack`) are **real dropshipping products** on the
-   user's own Shopify store (`security-mood.myshopify.com`), reached via a
+   user's own Shopify store (`qivr7d-az.myshopify.com`), reached via a
    static Shopify cart permalink (`lib/commerce.ts:getShopifyProductUrl`,
    `/cart/{variantId}:1`, quantity hardcoded to 1).
 
@@ -105,7 +105,7 @@ lightweight static cart-permalink mechanism** already in
 `lib/commerce.ts`, rather than porting `lux-aura-care`'s full Storefront
 API checkout route. Reasoning: that heavier flow requires a Shopify
 Storefront API access token and store-specific configuration that isn't
-confirmed to exist for `security-mood.myshopify.com`, and is
+confirmed to exist for `qivr7d-az.myshopify.com`, and is
 disproportionate engineering for what's being asked. Shopify's native cart
 permalink format (`/cart/{variantId}:{quantity}`) already supports
 arbitrary quantity with zero extra infrastructure — the current code just

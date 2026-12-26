@@ -9,7 +9,7 @@ import { QuantityTierBuyBox } from "@/components/product-page/quantity-tier-buy-
 import { T } from "@/components/translated-text";
 import { Badge } from "@/components/ui/badge";
 import { getAffiliateRoute } from "@/lib/affiliate";
-import { getCommerceCtaLabel, isShopifyCommerceUrl } from "@/lib/commerce";
+import { getCommerceCtaLabel, isShopifyCommerceUrl, isShopifyStoreProduct } from "@/lib/commerce";
 import type { Product, ProductProof } from "@/lib/site-data";
 
 type ProductHeroProps = {
@@ -67,7 +67,7 @@ export async function ProductHero({ product, proof, emotionalHook, bestFor, keyB
               </span>
             </div>
 
-            {isShopifyCommerceUrl(product.amazonUrl) ? (
+            {isShopifyStoreProduct(product.id) || isShopifyCommerceUrl(product.amazonUrl) ? (
               <QuantityTierBuyBox product={product} placement="product-hero" />
             ) : (
               <CTAButton

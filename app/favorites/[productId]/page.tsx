@@ -14,7 +14,7 @@ import { ProductDetailsSection } from "@/components/product-page/product-details
 import { ShopProductSales } from "@/components/shop/shop-product-sales";
 import { T } from "@/components/translated-text";
 import { getAffiliateRoute } from "@/lib/affiliate";
-import { getCommerceCtaLabel, isShopifyCommerceUrl } from "@/lib/commerce";
+import { getCommerceCtaLabel, getStoreOfferJsonLd, isShopifyCommerceUrl } from "@/lib/commerce";
 import { getRequestLocale } from "@/lib/i18n/request";
 import { localizePathname } from "@/lib/i18n/path";
 import { buildPageMetadata } from "@/lib/page-metadata";
@@ -127,6 +127,11 @@ export default async function ProductPage({ params }: ProductPageProps) {
   // No aggregateRating/review: ratings shown elsewhere are copied from marketplaces and
   // must not be marked up as this site's own reviews. No Offer either: purchases happen
   // on third-party stores (affiliate links), so price and availability are not ours to state.
+  // Products sold in the Security Mood store carry an Offer pointing at the store
+  // product page. Amazon affiliate products keep no Offer: their price and
+  // availability belong to third-party sellers.
+  const storeOffer = getStoreOfferJsonLd(product.id);
+
   const productJsonLd = {
     "@context": "https://schema.org",
     "@type": "Product",
@@ -139,6 +144,7 @@ export default async function ProductPage({ params }: ProductPageProps) {
     ...(seo && seo.brand !== "Security Mood"
       ? { brand: { "@type": "Brand", name: seo.brand } }
       : {}),
+    ...(storeOffer ? { offers: storeOffer } : {}),
     mainEntityOfPage: pageUrl,
   };
 

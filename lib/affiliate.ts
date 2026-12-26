@@ -1,4 +1,3 @@
-import { isShopifyCommerceUrl, withCartQuantity } from "@/lib/commerce";
 import { getProductById } from "@/lib/site-data";
 import { sanitizeTrackingValue, withQuery, type TrafficContext } from "@/lib/tracking";
 
@@ -31,8 +30,7 @@ export function getTrafficContextFromSearchParams(searchParams: URLSearchParams)
 
 export function buildAmazonAffiliateUrl(
   productId: string,
-  context: TrafficContext,
-  quantity?: number
+  context: TrafficContext
 ) {
   const product = getProductById(productId);
   if (!product) {
@@ -62,8 +60,6 @@ export function buildAmazonAffiliateUrl(
     if (subtagParts.length > 0) {
       destination.searchParams.set("ascsubtag", subtagParts.join("|").slice(0, 120));
     }
-  } else if (quantity && quantity > 1 && isShopifyCommerceUrl(destination.toString())) {
-    destination = new URL(withCartQuantity(destination.toString(), quantity));
   }
 
   return destination;
