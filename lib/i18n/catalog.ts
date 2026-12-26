@@ -487,6 +487,7 @@ export const translationCatalog: Record<string, CatalogEntry> = {
     pl: "Dodaj produkt do swojego zestawu teraz albo otwórz listę kontrolną i uzupełnij braki we właściwej kolejności.",
   },
   "Buy Now": { en: "Buy Now", pl: "Kup teraz" },
+  "Price": { en: "Price", pl: "Cena" },
   "Secure destination checkout · Review final terms before payment": {
     en: "Secure destination checkout · Review final terms before payment",
     pl: "Bezpieczna płatność u sprzedawcy docelowego · Sprawdź ostateczne warunki przed płatnością",
