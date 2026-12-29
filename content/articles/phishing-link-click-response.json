@@ -1,0 +1,532 @@
+{
+  "version": 1,
+  "topicKey": "phishing-link-click-response",
+  "slug": "phishing-link-click-response",
+  "status": "published",
+  "categoryId": "cyber-shield",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "heroImage": "/images/blog/cyber_shield_guide.svg",
+  "author": {
+    "name": "Security Mood Research Desk",
+    "role": {
+      "en": "Security and resilience editorial team",
+      "pl": "Redakcja bezpieczeństwa i odporności"
+    },
+    "credentials": {
+      "en": "Guidance reviewed against public primary sources; no certification or laboratory testing is claimed.",
+      "pl": "Porady zweryfikowane na podstawie publicznych źródeł pierwotnych; redakcja nie deklaruje certyfikatów ani testów laboratoryjnych."
+    }
+  },
+  "internalLinks": [
+    {
+      "href": "/blog/hacked-email-account-recovery",
+      "label": {
+        "en": "How to Recover a Hacked Email Account: A Step-by-Step Guide",
+        "pl": "Jak odzyskać przejęte konto e-mail? Instrukcja krok po kroku"
+      }
+    },
+    {
+      "href": "/blog/online-scam-payment-recovery",
+      "label": {
+        "en": "Sent money to an online scammer? What to do now",
+        "pl": "Pieniądze wysłane oszustowi internetowemu? Co zrobić teraz"
+      }
+    },
+    {
+      "href": "/blog/passkeys-vs-hardware-security-keys",
+      "label": {
+        "en": "Passkeys vs hardware security keys: which protects your accounts better?",
+        "pl": "Passkeys czy sprzętowy klucz bezpieczeństwa: co lepiej chroni konta?"
+      }
+    },
+    {
+      "href": "/blog/identity-theft-recovery-steps",
+      "label": {
+        "en": "Identity Theft Recovery: A Practical Checklist for Accounts, Records and Reports",
+        "pl": "Kradzież tożsamości: praktyczna lista działań po wykryciu oszustwa"
+      }
+    }
+  ],
+  "productIds": [
+    "hardware-security-key"
+  ],
+  "locales": {
+    "en": {
+      "title": "Clicked a suspicious link? What to do in the next hour",
+      "excerpt": "A calm, step-by-step plan for three different situations: you only opened the page, you typed a password or card details, or you downloaded something.",
+      "heroAlt": "Illustration of a shield protecting a laptop and phone from a suspicious link",
+      "quickAnswer": "First work out what actually happened. Simply opening a page is usually harmless, so close it, update your browser and report the message. If you typed a password, code or card details, contact your bank and change that password everywhere it is reused. If you installed something, run a full antivirus scan or get help to reset the device.",
+      "keyTakeaways": [
+        "Separate three cases: you only clicked, you entered data, or you downloaded or installed something.",
+        "CERT Polska notes that in most cases the click alone is harmless; the damage comes from what you type or install next.",
+        "If you shared banking details or lost money, call your bank first, using a number you already trust.",
+        "Change any password you typed on the fake page, plus every account where you reused it, then sign out other sessions.",
+        "Report the message so it can be blocked before it reaches other people."
+      ],
+      "methodology": "The Security Mood Research Desk compared the public phishing response guidance of the UK National Cyber Security Centre, CISA and CERT Polska, all checked on 2026-12-29. This is general guidance, not the result of testing a specific device, browser or bank. Menu names, reporting channels and bank procedures differ between countries and providers, so follow your provider's official instructions where they are more specific.",
+      "sections": [
+        {
+          "id": "what-happened",
+          "heading": "Start by working out what actually happened",
+          "answer": "The right response depends on what you did after the click. Opening a page, typing information into it and installing a file carry very different risks, so spend one minute deciding which case applies before you start changing everything at once.",
+          "paragraphs": [
+            "CERT Polska makes a point many people find reassuring: in the vast majority of cases simply clicking a link is harmless. The problem starts when you do something on the page that opened, such as entering a password, a card number, a one-time code or personal details, or installing an app. Rare exceptions exist where merely opening a page is dangerous, and those rely on software vulnerabilities that updates fix.",
+            "The UK National Cyber Security Centre organises its advice the same way, by situation: banking details shared, a password given out, a link opened followed by installing software, a work device involved, or money already lost. Use the table below to find your row and then jump to the matching section.",
+            "Be honest with yourself about what you typed. Autofill can enter data without you noticing, and many fake pages ask for a login first and a card number or SMS code a few steps later. If you are unsure whether you submitted anything, treat it as if you did."
+          ],
+          "table": {
+            "headers": [
+              "What you did",
+              "Main risk",
+              "First action"
+            ],
+            "rows": [
+              [
+                "Only opened the page",
+                "Low, unless your software is outdated",
+                "Close the tab, update the browser and system, report the message"
+              ],
+              [
+                "Typed a password or login",
+                "Account takeover",
+                "Change that password and every reused copy, sign out other sessions"
+              ],
+              [
+                "Gave card details, a BLIK or SMS code",
+                "Money taken from your account",
+                "Call your bank immediately and ask to block the card or access"
+              ],
+              [
+                "Downloaded or installed something",
+                "Malware or remote control of the device",
+                "Run a full antivirus scan or reset the device; tell IT if it is a work device"
+              ]
+            ]
+          },
+          "image": {
+            "src": "/images/blog/editorial/passkeys-hardware-keys-setup.webp",
+            "alt": "Person checking account security settings on a laptop and phone after a phishing scare",
+            "caption": "Decide which case applies first: only opened, entered data, or installed something. Each one needs a different response."
+          },
+          "sourceIds": [
+            "cert-phishing",
+            "ncsc-what-to-do"
+          ]
+        },
+        {
+          "id": "only-clicked",
+          "heading": "If you only opened the page and typed nothing",
+          "answer": "Close the tab without entering anything, make sure your browser, operating system and apps are up to date, and report the message. There is no need to reset your phone or change every password if you genuinely did not submit or install anything.",
+          "paragraphs": [
+            "CISA's advice for suspicious messages is to resist, report and delete: do not reply, do not open attachments and do not use links in the message, including any unsubscribe link. If you think the message might be genuine, contact the company or person through a website address you type yourself or a phone number you already have, not the details in the message.",
+            "Updates matter here because they close the vulnerabilities behind the rare cases where opening a page alone can cause harm. Install pending updates for the browser and the operating system, then restart. If a page tried to download a file automatically, delete the file without opening it.",
+            "Finally, keep an eye on the account the message pretended to be from. Log in only through the official app or an address you type yourself and check for unexpected activity. If nothing looks wrong, you can stop here."
+          ],
+          "bullets": [
+            "Close the page and do not return to it to check whether it was fake.",
+            "Delete any file that downloaded on its own, without opening it.",
+            "Install pending browser and system updates, then restart.",
+            "Report the message using the steps in the reporting section below."
+          ],
+          "sourceIds": [
+            "cert-phishing",
+            "cisa-phishing"
+          ]
+        },
+        {
+          "id": "entered-data",
+          "heading": "If you typed a password, card number or one-time code",
+          "answer": "Act quickly, because the criminal may use the data within minutes. Contact your bank first if you shared card details, banking logins or authorisation codes, then change the exposed password from a device you trust and secure every account that used the same password.",
+          "paragraphs": [
+            "The NCSC's first instruction for shared banking details is simply to contact your bank. CERT Polska adds that you should ask the bank to block the card or online banking access if you gave away a login or card data. Be especially wary if you typed a BLIK code or an SMS authorisation code: CERT Polska explains that a BLIK code cannot be used to receive a transfer, and that SMS codes are often for adding a new device, which hands control of your banking app to someone else.",
+            "Next, change the password of the service the fake page imitated, and change it on every other account that used the same password. Type the real address yourself or use the official app, never a link from the message. Where the service offers it, the NCSC suggests switching to a passkey instead of a password.",
+            "Then look inside the account. CERT Polska recommends signing out all active sessions, turning on two-step verification and checking for unknown apps or devices connected to the account. For email accounts, also check forwarding rules and recovery details, since attackers use them to keep access after you change the password.",
+            "If you gave away identity document details or a PESEL number in Poland, CERT Polska recommends reserving the PESEL number in the mObywatel app, on mobywatel.gov.pl or at a municipal office, which makes it harder to take out a loan in your name."
+          ],
+          "bullets": [
+            "Call your bank on the number on your card or in its official app.",
+            "Change the exposed password and every reused copy of it.",
+            "Sign out other sessions and turn on two-step verification or a passkey.",
+            "Remove unfamiliar recovery methods, connected apps, devices and forwarding rules."
+          ],
+          "image": {
+            "src": "/images/blog/editorial/passkeys-hardware-keys-recovery.webp",
+            "alt": "Account recovery screen with a new password, signed-out sessions and a hardware security key",
+            "caption": "After entering data on a fake page: bank first, then a new unique password, signed-out sessions and stronger sign-in for the affected account."
+          },
+          "sourceIds": [
+            "ncsc-what-to-do",
+            "cert-phishing",
+            "ncsc-hacked-account",
+            "cert-mailbox"
+          ]
+        },
+        {
+          "id": "downloaded-something",
+          "heading": "If you downloaded a file or installed an app",
+          "answer": "Treat the device as possibly infected. On a computer, update it and run a full antivirus scan; on a phone or tablet, a factory reset is usually the safest fix. If the device belongs to your employer, contact the IT team before doing anything else.",
+          "paragraphs": [
+            "The NCSC tells anyone who opened a link and then installed software to open their antivirus and run a full scan, letting it clean up what it finds. Its guide on infected devices lists warning signs such as a device that slows down, restarts by itself, opens or closes apps unexpectedly or shows pop-ups from programs you do not recognise.",
+            "Phones and tablets usually cannot be cleaned by antivirus in the same way. The NCSC's view is that a factory reset is the safest solution, followed by restoring data from the last backup you know was clean. If antivirus cannot clean a computer, it may need to be wiped and reinstalled, which can require expert help.",
+            "Pay particular attention to remote desktop tools. CERT Polska warns that scammers ask people to install a bank app or update from outside the official store, start a remote desktop program so a supposed consultant can help, or paste a copied string into a system window as part of a fake captcha. If you did any of these, uninstall the tool, call your bank and change passwords from a different, trusted device."
+          ],
+          "bullets": [
+            "Work device: tell your IT department straight away.",
+            "Computer: update, run a full antivirus scan and follow its advice.",
+            "Phone or tablet: factory reset, then restore from a known clean backup.",
+            "Change important passwords from a different device you trust."
+          ],
+          "image": {
+            "src": "/images/blog/editorial/passkeys-hardware-keys-setup.webp",
+            "alt": "Laptop and smartphone being checked and updated after a suspicious download",
+            "caption": "If something was installed, scan or reset the device and change key passwords from another device you trust."
+          },
+          "sourceIds": [
+            "ncsc-infected-device",
+            "ncsc-what-to-do",
+            "cert-phishing"
+          ]
+        },
+        {
+          "id": "report-and-monitor",
+          "heading": "Report the message and watch for follow-up attacks",
+          "answer": "Reporting takes a minute and helps get the fake site blocked for others. Report through your email or messaging app and to your national CERT or cyber centre, report any loss of money to your bank and the police, and stay alert to follow-up scams.",
+          "paragraphs": [
+            "In Poland, CERT Polska asks people to report suspicious messages through the form at incydent.cert.pl and to forward suspicious text messages to 8080. In the UK, the NCSC accepts suspicious emails forwarded to report@phishing.gov.uk and says it analyses the email and the websites it links to. CISA also recommends using the report or spam option in your email or messaging service.",
+            "If you lost money, the NCSC and CERT Polska both say to tell your bank and report the crime to the police. Keep the message, the sender's details, screenshots of the fake page and the time you entered any data, because your bank and the police may ask for them.",
+            "Expect a second wave. If a social media or email account was taken over, warn your contacts: CERT Polska notes that hijacked accounts are mainly used to ask friends and family for money. Treat any follow-up call offering to recover your money or fix your device with suspicion, and verify it through a channel you already trust."
+          ],
+          "sourceIds": [
+            "cert-phishing",
+            "ncsc-report-email",
+            "cisa-phishing",
+            "ncsc-what-to-do"
+          ]
+        },
+        {
+          "id": "prevent-next-time",
+          "heading": "Make the next fake page fail",
+          "answer": "The most reliable check is the domain shown in the browser's address bar, because a page's design can be copied perfectly. Password managers and passkeys add protection that keeps working even when your attention slips.",
+          "paragraphs": [
+            "CERT Polska's main conclusion is that you cannot recognise phishing by where a message came from or by how a page looks. The one thing a scammer cannot fake is the domain in the address bar, which browsers highlight. Get into the habit of reading it every time a page asks for a password, a code or card details.",
+            "Tools help where habits fail. A password manager links each saved password to a specific domain and will not fill it in on a look-alike site, so autofill suddenly not working is a warning sign. Passkeys and FIDO2 hardware security keys are tied to the real website, so a fake page cannot use them to sign you in.",
+            "Keep devices updated, since updates fix the flaws behind the rare dangerous clicks, and if a request concerns money, confirm it through another channel no matter who it claims to come from."
+          ],
+          "sourceIds": [
+            "cert-phishing",
+            "cisa-phishing"
+          ],
+          "productId": "hardware-security-key"
+        }
+      ],
+      "faq": [
+        {
+          "question": "Can my phone be hacked just by clicking a link?",
+          "answer": "It is possible but rare. CERT Polska explains that in most cases the click alone is harmless and the danger comes from what you type or install afterwards. The exceptions exploit software flaws, which is why keeping your phone and browser updated matters."
+        },
+        {
+          "question": "I typed my password but not my card details. Do I need to call the bank?",
+          "answer": "Not necessarily, unless the password was for your bank or you reuse it there. Change that password and every reused copy, sign out other sessions and turn on two-step verification. If you shared banking logins, card data or codes, contact the bank immediately."
+        },
+        {
+          "question": "Should I reply to the message to tell them I know it is a scam?",
+          "answer": "No. CISA advises not to reply or click anything in the message, including unsubscribe links. Report it through your email or messaging app and to your national reporting service, then delete it."
+        },
+        {
+          "question": "Do I need to factory reset my phone after clicking?",
+          "answer": "Only if you installed something or see signs of infection. The NCSC says phones usually cannot be cleaned by antivirus and that a factory reset is the safest fix in that case, followed by restoring a backup you know was clean."
+        }
+      ],
+      "sources": [
+        {
+          "id": "ncsc-what-to-do",
+          "title": "Phishing scams: If you've shared sensitive information",
+          "publisher": "National Cyber Security Centre (UK)",
+          "url": "https://www.ncsc.gov.uk/collection/phishing-scams/what-to-do",
+          "accessedAt": "2026-12-29"
+        },
+        {
+          "id": "ncsc-report-email",
+          "title": "Report a scam email",
+          "publisher": "National Cyber Security Centre (UK)",
+          "url": "https://www.ncsc.gov.uk/collection/phishing-scams/report-scam-email",
+          "accessedAt": "2026-12-29"
+        },
+        {
+          "id": "ncsc-infected-device",
+          "title": "How to recover an infected device",
+          "publisher": "National Cyber Security Centre (UK)",
+          "url": "https://www.ncsc.gov.uk/guidance/hacked-device-action-to-take",
+          "accessedAt": "2026-12-29"
+        },
+        {
+          "id": "ncsc-hacked-account",
+          "title": "Recovering a hacked account",
+          "publisher": "National Cyber Security Centre (UK)",
+          "url": "https://www.ncsc.gov.uk/guidance/recovering-a-hacked-account",
+          "accessedAt": "2026-12-29"
+        },
+        {
+          "id": "cisa-phishing",
+          "title": "Know how to spot phishing",
+          "publisher": "CISA",
+          "url": "https://www.cisa.gov/secure-our-world/recognize-and-report-phishing",
+          "accessedAt": "2026-12-29"
+        },
+        {
+          "id": "cert-phishing",
+          "title": "Rozpoznanie phishingu",
+          "publisher": "CERT Polska",
+          "url": "https://wiedza.cert.pl/bezpieczenstwo-osobiste/rozpoznanie-phishingu/",
+          "accessedAt": "2026-12-29"
+        },
+        {
+          "id": "cert-mailbox",
+          "title": "Przejęta skrzynka pocztowa",
+          "publisher": "CERT Polska",
+          "url": "https://wiedza.cert.pl/sciezki-postepowania/przejeta-skrzynka-pocztowa/",
+          "accessedAt": "2026-12-29"
+        }
+      ]
+    },
+    "pl": {
+      "title": "Kliknąłeś podejrzany link? Co zrobić w ciągu najbliższej godziny",
+      "excerpt": "Spokojny plan krok po kroku dla trzech sytuacji: tylko otworzyłeś stronę, wpisałeś hasło lub dane karty albo coś pobrałeś lub zainstalowałeś.",
+      "heroAlt": "Ilustracja tarczy chroniącej laptopa i telefon przed podejrzanym linkiem",
+      "quickAnswer": "Najpierw ustal, co dokładnie się stało. Samo otwarcie strony zwykle jest nieszkodliwe, więc zamknij ją, zaktualizuj przeglądarkę i zgłoś wiadomość. Jeśli wpisałeś hasło, kod albo dane karty, skontaktuj się z bankiem i zmień to hasło wszędzie, gdzie go używasz. Jeśli coś zainstalowałeś, przeskanuj urządzenie antywirusem albo przywróć je do ustawień fabrycznych.",
+      "keyTakeaways": [
+        "Rozdziel trzy sytuacje: tylko kliknąłeś, podałeś dane albo coś pobrałeś lub zainstalowałeś.",
+        "CERT Polska podkreśla, że w większości przypadków samo kliknięcie jest nieszkodliwe; szkoda zaczyna się od tego, co wpiszesz lub zainstalujesz.",
+        "Jeśli podałeś dane bankowe albo straciłeś pieniądze, najpierw zadzwoń do banku na numer, który już znasz.",
+        "Zmień hasło wpisane na fałszywej stronie i na każdym koncie, gdzie było użyte ponownie, a potem wyloguj pozostałe sesje.",
+        "Zgłoś wiadomość, aby można ją było zablokować, zanim trafi do kolejnych osób."
+      ],
+      "methodology": "Redakcja Security Mood Research Desk porównała publiczne wytyczne dotyczące reagowania na phishing opublikowane przez CERT Polska, brytyjskie National Cyber Security Centre oraz amerykańską agencję CISA; wszystkie źródła sprawdzono 2026-12-29. Poradnik ma charakter ogólny i nie jest wynikiem testu konkretnego urządzenia, przeglądarki ani banku. Nazwy ustawień, kanały zgłaszania i procedury bankowe różnią się w zależności od kraju i dostawcy, dlatego tam, gdzie oficjalne instrukcje są bardziej szczegółowe, kieruj się nimi.",
+      "sections": [
+        {
+          "id": "what-happened",
+          "heading": "Zacznij od ustalenia, co naprawdę się stało",
+          "answer": "Właściwa reakcja zależy od tego, co zrobiłeś po kliknięciu. Otwarcie strony, wpisanie na niej danych i zainstalowanie pliku to zupełnie różne poziomy ryzyka, więc poświęć minutę na ustalenie, która sytuacja Cię dotyczy, zanim zaczniesz zmieniać wszystko naraz.",
+          "paragraphs": [
+            "CERT Polska zwraca uwagę na rzecz, która wielu osobom przynosi ulgę: w zdecydowanej większości przypadków samo kliknięcie w link jest nieszkodliwe. Problem pojawia się dopiero wtedy, gdy na otwartej stronie coś zrobisz, na przykład podasz hasło, numer karty, jednorazowy kod lub dane osobowe albo zainstalujesz aplikację. Zdarzają się nieliczne wyjątki, w których groźne bywa samo otwarcie strony, ale wykorzystują one podatności usuwane przez aktualizacje.",
+            "Brytyjskie National Cyber Security Centre układa swoje porady w ten sam sposób, według sytuacji: podane dane bankowe, ujawnione hasło, otwarty link i zainstalowane oprogramowanie, służbowe urządzenie albo utracone pieniądze. Znajdź w tabeli poniżej swój wiersz i przejdź do odpowiedniej części poradnika.",
+            "Bądź wobec siebie szczery co do tego, co wpisałeś. Autouzupełnianie potrafi wpisać dane bez Twojej uwagi, a wiele fałszywych stron prosi najpierw o login, a dopiero kilka kroków dalej o numer karty lub kod z SMS-a. Jeśli nie masz pewności, czy coś wysłałeś, działaj tak, jakby tak było."
+          ],
+          "table": {
+            "headers": [
+              "Co zrobiłeś",
+              "Główne ryzyko",
+              "Pierwszy krok"
+            ],
+            "rows": [
+              [
+                "Tylko otworzyłeś stronę",
+                "Niskie, chyba że oprogramowanie jest nieaktualne",
+                "Zamknij kartę, zaktualizuj przeglądarkę i system, zgłoś wiadomość"
+              ],
+              [
+                "Wpisałeś hasło lub login",
+                "Przejęcie konta",
+                "Zmień to hasło i wszystkie jego kopie, wyloguj inne sesje"
+              ],
+              [
+                "Podałeś dane karty, kod BLIK lub kod z SMS-a",
+                "Utrata pieniędzy z konta",
+                "Natychmiast zadzwoń do banku i poproś o blokadę karty lub dostępu"
+              ],
+              [
+                "Pobrałeś lub zainstalowałeś plik",
+                "Złośliwe oprogramowanie lub zdalne przejęcie urządzenia",
+                "Przeskanuj lub zresetuj urządzenie; przy sprzęcie służbowym powiadom dział IT"
+              ]
+            ]
+          },
+          "image": {
+            "src": "/images/blog/editorial/passkeys-hardware-keys-setup.webp",
+            "alt": "Osoba sprawdzająca ustawienia bezpieczeństwa konta na laptopie i telefonie po incydencie z phishingiem",
+            "caption": "Najpierw ustal, z którą sytuacją masz do czynienia: samo otwarcie, wpisane dane czy instalacja. Każda wymaga innej reakcji."
+          },
+          "sourceIds": [
+            "cert-phishing",
+            "ncsc-what-to-do"
+          ]
+        },
+        {
+          "id": "only-clicked",
+          "heading": "Jeśli tylko otworzyłeś stronę i niczego nie wpisałeś",
+          "answer": "Zamknij kartę bez wpisywania czegokolwiek, upewnij się, że przeglądarka, system i aplikacje są aktualne, i zgłoś wiadomość. Jeśli naprawdę niczego nie wysłałeś ani nie zainstalowałeś, nie musisz resetować telefonu ani zmieniać wszystkich haseł.",
+          "paragraphs": [
+            "CISA radzi w przypadku podejrzanych wiadomości nie odpowiadać, nie otwierać załączników i nie korzystać z linków w treści, także z linku do wypisania się z subskrypcji. Jeśli uważasz, że wiadomość może być prawdziwa, skontaktuj się z firmą lub osobą przez adres strony wpisany samodzielnie albo numer telefonu, który już znasz, a nie przez dane podane w wiadomości.",
+            "Aktualizacje mają tu znaczenie, bo usuwają podatności odpowiedzialne za rzadkie przypadki, w których szkodzi samo otwarcie strony. Zainstaluj oczekujące aktualizacje przeglądarki i systemu, a potem uruchom urządzenie ponownie. Jeśli strona próbowała automatycznie pobrać plik, usuń go bez otwierania.",
+            "Na koniec przyjrzyj się kontu, pod które podszywała się wiadomość. Loguj się wyłącznie przez oficjalną aplikację lub adres wpisany samodzielnie i sprawdź, czy nie ma nietypowej aktywności. Jeśli wszystko wygląda normalnie, możesz na tym poprzestać."
+          ],
+          "bullets": [
+            "Zamknij stronę i nie wracaj na nią, żeby sprawdzić, czy była fałszywa.",
+            "Usuń bez otwierania każdy plik, który pobrał się samoczynnie.",
+            "Zainstaluj oczekujące aktualizacje przeglądarki i systemu, potem zrestartuj urządzenie.",
+            "Zgłoś wiadomość zgodnie z krokami opisanymi w części o zgłaszaniu."
+          ],
+          "sourceIds": [
+            "cert-phishing",
+            "cisa-phishing"
+          ]
+        },
+        {
+          "id": "entered-data",
+          "heading": "Jeśli wpisałeś hasło, numer karty albo jednorazowy kod",
+          "answer": "Działaj szybko, bo przestępca może wykorzystać dane w ciągu kilku minut. Jeśli podałeś dane karty, dane logowania do banku lub kody autoryzacyjne, najpierw skontaktuj się z bankiem, a potem z zaufanego urządzenia zmień ujawnione hasło i zabezpiecz każde konto, na którym go używałeś.",
+          "paragraphs": [
+            "Pierwsza wskazówka NCSC w przypadku podania danych bankowych to po prostu kontakt z bankiem. CERT Polska dodaje, że warto poprosić o zablokowanie karty lub dostępu do bankowości, jeśli podałeś dane logowania albo dane karty. Zachowaj szczególną czujność, jeśli wpisałeś kod BLIK lub kod autoryzacyjny z SMS-a: CERT Polska wyjaśnia, że kodem BLIK nie da się odebrać przelewu, a kody z SMS-ów często służą do dodania nowego urządzenia, czyli przekazania komuś kontroli nad aplikacją bankową.",
+            "Następnie zmień hasło do serwisu, pod który podszywała się fałszywa strona, a także na każdym innym koncie, na którym używałeś tego samego hasła. Adres wpisz samodzielnie lub skorzystaj z oficjalnej aplikacji, nigdy z linku z wiadomości. Tam, gdzie serwis na to pozwala, NCSC sugeruje zastąpienie hasła kluczem dostępu (passkey).",
+            "Potem zajrzyj do ustawień konta. CERT Polska zaleca wylogowanie wszystkich aktywnych sesji, włączenie uwierzytelniania dwuskładnikowego i sprawdzenie, czy do konta nie podpięto nieznanych aplikacji lub urządzeń. W przypadku poczty sprawdź też reguły przekierowania i dane do odzyskiwania konta, bo przestępcy wykorzystują je, by zachować dostęp po zmianie hasła.",
+            "Jeśli przekazałeś dane dokumentu tożsamości lub numer PESEL, CERT Polska zaleca zastrzeżenie numeru PESEL w aplikacji mObywatel, w serwisie mobywatel.gov.pl lub w urzędzie gminy. Utrudnia to wzięcie kredytu na Twoje dane."
+          ],
+          "bullets": [
+            "Zadzwoń do banku na numer z karty lub z oficjalnej aplikacji.",
+            "Zmień ujawnione hasło i wszystkie jego powtórzenia na innych kontach.",
+            "Wyloguj pozostałe sesje i włącz weryfikację dwuetapową lub passkey.",
+            "Usuń nieznane metody odzyskiwania, aplikacje, urządzenia i reguły przekierowania."
+          ],
+          "image": {
+            "src": "/images/blog/editorial/passkeys-hardware-keys-recovery.webp",
+            "alt": "Ekran odzyskiwania konta z nowym hasłem, wylogowanymi sesjami i sprzętowym kluczem bezpieczeństwa",
+            "caption": "Po wpisaniu danych na fałszywej stronie: najpierw bank, potem nowe unikalne hasło, wylogowane sesje i silniejsze logowanie do konta."
+          },
+          "sourceIds": [
+            "ncsc-what-to-do",
+            "cert-phishing",
+            "ncsc-hacked-account",
+            "cert-mailbox"
+          ]
+        },
+        {
+          "id": "downloaded-something",
+          "heading": "Jeśli pobrałeś plik lub zainstalowałeś aplikację",
+          "answer": "Traktuj urządzenie jako potencjalnie zainfekowane. Komputer zaktualizuj i przeskanuj pełnym skanem antywirusowym, a telefon lub tablet najbezpieczniej przywrócić do ustawień fabrycznych. Jeśli to sprzęt pracodawcy, zanim cokolwiek zrobisz, skontaktuj się z działem IT.",
+          "paragraphs": [
+            "NCSC zaleca osobom, które otworzyły link, a następnie zainstalowały oprogramowanie, uruchomienie programu antywirusowego, wykonanie pełnego skanowania i usunięcie wykrytych problemów. Jego poradnik dotyczący zainfekowanych urządzeń wymienia sygnały ostrzegawcze, takie jak spowolnienie, samoczynne restarty, nieoczekiwane otwieranie lub zamykanie aplikacji czy okienka z nieznanych programów.",
+            "Telefonów i tabletów zwykle nie da się wyczyścić antywirusem tak jak komputerów. Według NCSC najbezpieczniejszym rozwiązaniem jest przywrócenie ustawień fabrycznych, a potem odtworzenie danych z ostatniej kopii zapasowej, co do której masz pewność, że była czysta. Jeśli antywirus nie poradzi sobie z komputerem, może być konieczne jego wyczyszczenie i ponowna instalacja systemu, czasem z pomocą specjalisty.",
+            "Zwróć szczególną uwagę na programy do zdalnego pulpitu. CERT Polska ostrzega, że oszuści namawiają do instalowania „aplikacji banku” lub „aktualizacji” spoza oficjalnego sklepu, uruchomienia programu do zdalnego pulpitu, żeby „konsultant mógł pomóc”, albo wklejenia skopiowanego ciągu znaków w okno systemowe w ramach fałszywej captchy. Jeśli zrobiłeś którąś z tych rzeczy, odinstaluj narzędzie, zadzwoń do banku i zmień hasła z innego, zaufanego urządzenia."
+          ],
+          "bullets": [
+            "Sprzęt służbowy: od razu powiadom dział IT.",
+            "Komputer: zaktualizuj go, wykonaj pełny skan antywirusowy i postępuj zgodnie z zaleceniami.",
+            "Telefon lub tablet: przywróć ustawienia fabryczne i odtwórz czystą kopię zapasową.",
+            "Zmień najważniejsze hasła z innego, zaufanego urządzenia."
+          ],
+          "image": {
+            "src": "/images/blog/editorial/passkeys-hardware-keys-setup.webp",
+            "alt": "Laptop i smartfon sprawdzane i aktualizowane po podejrzanym pobraniu pliku",
+            "caption": "Jeśli coś zostało zainstalowane, przeskanuj lub zresetuj urządzenie i zmień kluczowe hasła z innego zaufanego sprzętu."
+          },
+          "sourceIds": [
+            "ncsc-infected-device",
+            "ncsc-what-to-do",
+            "cert-phishing"
+          ]
+        },
+        {
+          "id": "report-and-monitor",
+          "heading": "Zgłoś wiadomość i uważaj na kolejne ataki",
+          "answer": "Zgłoszenie zajmuje minutę i pomaga zablokować fałszywą stronę dla innych. Zgłoś wiadomość w aplikacji pocztowej lub komunikatorze oraz do CERT Polska, utratę pieniędzy zgłoś bankowi i policji, a potem zachowaj czujność wobec kolejnych prób oszustwa.",
+          "paragraphs": [
+            "CERT Polska prosi o zgłaszanie podejrzanych wiadomości przez formularz na incydent.cert.pl, a podejrzane SMS-y można przekazać na numer 8080. Dzięki temu oszustwo może zostać zablokowane, zanim dotrze do kolejnych osób. Amerykańska CISA zaleca również korzystanie z opcji zgłoszenia lub oznaczenia spamu w poczcie albo komunikatorze, a brytyjskie NCSC przyjmuje podejrzane e-maile przesłane na adres report@phishing.gov.uk.",
+            "Jeśli straciłeś pieniądze, zarówno NCSC, jak i CERT Polska radzą powiadomić bank i zgłosić przestępstwo policji. Zachowaj wiadomość, dane nadawcy, zrzuty ekranu fałszywej strony i godzinę wpisania danych, bo bank i policja mogą o nie poprosić.",
+            "Spodziewaj się drugiej fali. Jeśli przejęto Twoje konto w mediach społecznościowych lub pocztę, ostrzeż znajomych: CERT Polska zauważa, że przejęte konta służą przede wszystkim do wyłudzania pieniędzy od bliskich. Z podejrzliwością traktuj też kolejne telefony z ofertą odzyskania pieniędzy lub naprawy urządzenia i weryfikuj je kanałem, któremu już ufasz."
+          ],
+          "sourceIds": [
+            "cert-phishing",
+            "ncsc-report-email",
+            "cisa-phishing",
+            "ncsc-what-to-do"
+          ]
+        },
+        {
+          "id": "prevent-next-time",
+          "heading": "Spraw, by następna fałszywa strona nie zadziałała",
+          "answer": "Najpewniejszym sprawdzianem jest domena widoczna w pasku adresu przeglądarki, bo wygląd strony da się skopiować idealnie. Menedżer haseł i passkeys dają ochronę, która działa nawet wtedy, gdy zawiedzie uwaga.",
+          "paragraphs": [
+            "Najważniejszy wniosek CERT Polska brzmi: phishingu nie da się rozpoznać po tym, skąd przyszła wiadomość, ani po tym, jak wygląda strona. Jedyne, czego oszust nie podrobi, to domena w pasku adresu, którą przeglądarki wyróżniają. Wyrób sobie nawyk czytania jej za każdym razem, gdy strona prosi o hasło, kod albo dane karty.",
+            "Narzędzia pomagają tam, gdzie zawodzą nawyki. Menedżer haseł przypisuje zapisane hasło do konkretnej domeny i nie podpowie go na stronie oszusta, więc nagły brak autouzupełniania to sygnał ostrzegawczy. Passkeys i sprzętowe klucze FIDO2 są kryptograficznie powiązane z prawdziwą witryną, więc fałszywa strona nie może ich użyć do zalogowania się na Twoje konto.",
+            "Aktualizuj urządzenia, bo poprawki usuwają luki odpowiedzialne za rzadkie niebezpieczne kliknięcia, a jeśli prośba dotyczy pieniędzy, potwierdź ją innym kanałem, niezależnie od tego, kto rzekomo ją wysłał."
+          ],
+          "sourceIds": [
+            "cert-phishing",
+            "cisa-phishing"
+          ],
+          "productId": "hardware-security-key"
+        }
+      ],
+      "faq": [
+        {
+          "question": "Czy telefon może zostać zhakowany przez samo kliknięcie w link?",
+          "answer": "To możliwe, ale rzadkie. CERT Polska wyjaśnia, że w większości przypadków samo kliknięcie jest nieszkodliwe, a niebezpieczeństwo wynika z tego, co potem wpiszesz lub zainstalujesz. Wyjątki wykorzystują luki w oprogramowaniu, dlatego tak ważne są aktualizacje telefonu i przeglądarki."
+        },
+        {
+          "question": "Wpisałem hasło, ale nie dane karty. Czy muszę dzwonić do banku?",
+          "answer": "Niekoniecznie, chyba że było to hasło do banku albo używasz go także tam. Zmień to hasło i wszystkie jego kopie, wyloguj inne sesje i włącz weryfikację dwuetapową. Jeśli podałeś dane logowania do banku, dane karty lub kody, natychmiast skontaktuj się z bankiem."
+        },
+        {
+          "question": "Czy odpisać oszustowi, że wiem, że to próba wyłudzenia?",
+          "answer": "Nie. CISA radzi nie odpowiadać i niczego nie klikać w wiadomości, także linku do wypisania się. Zgłoś ją w aplikacji pocztowej lub komunikatorze i do CERT Polska przez incydent.cert.pl albo SMS na 8080, a potem usuń."
+        },
+        {
+          "question": "Czy po kliknięciu muszę przywrócić telefon do ustawień fabrycznych?",
+          "answer": "Tylko jeśli coś zainstalowałeś lub widzisz oznaki infekcji. NCSC wskazuje, że telefonów zwykle nie da się wyczyścić antywirusem i w takiej sytuacji najbezpieczniejszy jest reset do ustawień fabrycznych, a potem odtworzenie kopii zapasowej, co do której masz pewność, że była czysta."
+        }
+      ],
+      "sources": [
+        {
+          "id": "ncsc-what-to-do",
+          "title": "Phishing scams: If you've shared sensitive information",
+          "publisher": "National Cyber Security Centre (UK)",
+          "url": "https://www.ncsc.gov.uk/collection/phishing-scams/what-to-do",
+          "accessedAt": "2026-12-29"
+        },
+        {
+          "id": "ncsc-report-email",
+          "title": "Report a scam email",
+          "publisher": "National Cyber Security Centre (UK)",
+          "url": "https://www.ncsc.gov.uk/collection/phishing-scams/report-scam-email",
+          "accessedAt": "2026-12-29"
+        },
+        {
+          "id": "ncsc-infected-device",
+          "title": "How to recover an infected device",
+          "publisher": "National Cyber Security Centre (UK)",
+          "url": "https://www.ncsc.gov.uk/guidance/hacked-device-action-to-take",
+          "accessedAt": "2026-12-29"
+        },
+        {
+          "id": "ncsc-hacked-account",
+          "title": "Recovering a hacked account",
+          "publisher": "National Cyber Security Centre (UK)",
+          "url": "https://www.ncsc.gov.uk/guidance/recovering-a-hacked-account",
+          "accessedAt": "2026-12-29"
+        },
+        {
+          "id": "cisa-phishing",
+          "title": "Know how to spot phishing",
+          "publisher": "CISA",
+          "url": "https://www.cisa.gov/secure-our-world/recognize-and-report-phishing",
+          "accessedAt": "2026-12-29"
+        },
+        {
+          "id": "cert-phishing",
+          "title": "Rozpoznanie phishingu",
+          "publisher": "CERT Polska",
+          "url": "https://wiedza.cert.pl/bezpieczenstwo-osobiste/rozpoznanie-phishingu/",
+          "accessedAt": "2026-12-29"
+        },
+        {
+          "id": "cert-mailbox",
+          "title": "Przejęta skrzynka pocztowa",
+          "publisher": "CERT Polska",
+          "url": "https://wiedza.cert.pl/sciezki-postepowania/przejeta-skrzynka-pocztowa/",
+          "accessedAt": "2026-12-29"
+        }
+      ]
+    }
+  }
+}
