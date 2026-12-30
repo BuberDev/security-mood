@@ -28,6 +28,7 @@ import { useI18n } from "@/components/i18n-provider";
 import { T } from "@/components/translated-text";
 import { formatPlnPrice, isShopifyCommerceUrl, isShopifyStoreOffer } from "@/lib/commerce";
 import type { ShopProduct } from "@/lib/shop-data";
+import { getShopCardHref } from "@/lib/shop-canonical";
 
 type ShopProductSalesProps = {
   readonly product: ShopProduct;
@@ -872,7 +873,7 @@ export function ShopProductSales({ product, related }: ShopProductSalesProps) {
               {/* Frequently paired with */}
               {related[0] && (
                 <LocalizedLink
-                  href={`/shop/${related[0].id}`}
+                  href={getShopCardHref(related[0].id)}
                   className="group flex items-center gap-3 rounded-2xl border border-white/10 bg-white/[0.02] p-3 transition-all hover:border-accent-gold/30 hover:bg-white/[0.04]"
                 >
                   <div className="relative size-14 shrink-0 overflow-hidden rounded-lg border border-white/5">
@@ -1489,7 +1490,7 @@ export function ShopProductSales({ product, related }: ShopProductSalesProps) {
                 return (
                   <LocalizedLink
                     key={rel.id}
-                    href={`/shop/${rel.id}`}
+                    href={getShopCardHref(rel.id)}
                     className="group flex gap-4 p-4 rounded-xl border border-white/10 hover:border-accent-gold/40 hover:bg-white/[0.02] hover:shadow-[0_0_15px_rgba(201,169,110,0.05)] transition-all duration-300"
                     style={{ background: "rgb(255 255 255 / 0.01)" }}
                   >

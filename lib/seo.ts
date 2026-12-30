@@ -15,6 +15,7 @@ export const breadcrumbLabels = {
   blog: { pl: "Poradniki", en: "Guides" },
   favorites: { pl: "Produkty", en: "Products" },
   shop: { pl: "Sklep", en: "Shop" },
+  categories: { pl: "Kategorie", en: "Categories" },
   landing: { pl: "Zestawy przygotowawcze", en: "Prep kits" },
   about: { pl: "O nas", en: "About" },
 } as const;

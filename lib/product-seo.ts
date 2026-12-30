@@ -26,92 +26,92 @@ const t = (pl: string, en: string): L => ({ pl, en });
 
 export const productSeo: Record<string, ProductSeoEntry> = {
   "biometric-smart-lock": {
-    brand: "Fortress",
-    title: t("Biometryczny zamek smart do drzwi – odcisk palca i aplikacja", "Biometric Smart Lock for Front Doors – Fingerprint & App"),
+    brand: "Tuya",
+    title: t("Biometryczny zamek smart Tuya z klamką – odcisk, kod i karta", "Tuya Biometric Smart Lock with Handle – Fingerprint, Code & Card"),
     description: t(
-      "Biometryczny zamek smart Fortress do drzwi wejściowych: czytnik linii papilarnych, sterowanie z aplikacji i korpus ze stopu cynku. Sprawdź, dla kogo się sprawdzi i jakie ma ograniczenia.",
-      "Fortress biometric smart lock for your front door: fingerprint reader, app-based control and a zinc-alloy body. See who it suits, how to set it up and its limitations."
+      "Zamek Tuya z klamką: odcisk palca, kod, karta, aplikacja i klucz mechaniczny. Sprawdź montaż, Bluetooth i ograniczenia przed zakupem.",
+      "Tuya handle lock: fingerprint, code, card, app and mechanical key. Check installation, Bluetooth and limitations before buying."
     ),
-    h1: t("Biometryczny zamek smart Fortress do drzwi wejściowych", "Fortress biometric smart lock for your front door"),
-    name: t("Biometryczny zamek smart Fortress", "Fortress Biometric Smart Lock"),
+    h1: t("Biometryczny zamek smart Tuya z klamką", "Tuya biometric smart lock with handle"),
+    name: t("Biometryczny zamek smart Tuya", "Tuya Biometric Smart Lock"),
     imageAlt: t("Biometryczny zamek smart zamontowany na drewnianych drzwiach", "Biometric smart lock installed on a wooden door"),
     summary: t(
-      "Zamek biometryczny zastępuje tradycyjny klucz odciskiem palca i sterowaniem z telefonu. To wygodne rozwiązanie dla domowników, którzy często gubią klucze albo chcą otwierać drzwi bez szukania ich w torbie.",
-      "A biometric lock replaces a traditional key with a fingerprint and phone control. It suits households that often misplace keys or want to open the door without digging through a bag."
+      "Zamek Tuya z klamką pozwala otworzyć drzwi bez tradycyjnego klucza: odciskiem palca, kodem, kartą albo przez aplikację. W zestawie są też klucze mechaniczne. Aplikacja działa przez Bluetooth; zdalne sterowanie spoza zasięgu wymaga osobnej bramki Wi-Fi Tuya.",
+      "The Tuya handle lock opens without a traditional key: fingerprint, code, card or the app. Mechanical keys are included. The app uses Bluetooth; remote control beyond that range needs a separate Tuya Wi-Fi gateway."
     ),
-    bestFor: t("Domy i mieszkania, w których liczy się wejście bez klucza i kontrola dostępu z aplikacji.", "Homes and apartments where keyless entry and app-based access control matter."),
+    bestFor: t("Drzwi w domu, mieszkaniu, biurze lub warsztacie, gdy chcesz dać dostęp domownikom bez dorabiania kluczy.", "Doors at home, in an apartment, office or workshop when you want to give access without cutting extra keys."),
     howToUse: [
-      t("Zamontuj zamek zgodnie z instrukcją producenta i sprawdź, czy drzwi zamykają się płynnie.", "Install the lock according to the manufacturer's instructions and check that the door closes smoothly."),
-      t("Dodaj odciski palców domowników i ustaw zapasowy kod PIN.", "Enroll household members' fingerprints and set a backup PIN."),
-      t("Przetestuj otwieranie z aplikacji, zanim zaczniesz polegać na zamku na co dzień.", "Test unlocking from the app before relying on the lock every day."),
+      t("Przed zakupem sprawdź grubość drzwi, rozstaw otworów i kierunek otwierania.", "Before buying, check door thickness, hole spacing and opening direction."),
+      t("Zamontuj zamek z klamką i ustaw stronę do drzwi lewych lub prawych.", "Install the handle lock and set it for a left- or right-opening door."),
+      t("Dodaj odciski, kod i kartę, a klucze mechaniczne przechowuj jako zapas.", "Enroll fingerprints, a code and a card, and keep the mechanical keys as backup."),
     ],
     limitations: t(
-      "Zamek elektroniczny wymaga zasilania, a jego skuteczność zależy też od drzwi, ościeżnicy i montażu. Przed zakupem sprawdź zgodność z Twoimi drzwiami i zasady montażu, jeśli wynajmujesz mieszkanie.",
-      "An electronic lock needs power, and its effectiveness also depends on the door, frame and installation. Check compatibility with your door before buying, and ask your landlord if you rent."
+      "Zamek elektroniczny wymaga zasilania. Aplikacja korzysta z Bluetooth. Bramki Wi-Fi nie ma w zestawie. Najemca powinien uzgodnić montaż z właścicielem.",
+      "An electronic lock needs power. The app uses Bluetooth. A Wi-Fi gateway is not included. Renters should agree installation with the landlord."
     ),
     faqs: [
-      { q: t("Co się stanie, gdy rozładuje się bateria?", "What happens if the battery runs out?"), a: t("Przed zakupem sprawdź w specyfikacji producenta, jak zamek sygnalizuje niski poziom baterii i jakie przewiduje awaryjne otwieranie. Zapasowy sposób wejścia warto ustalić wcześniej.", "Check the manufacturer's specifications for low-battery warnings and the emergency opening method before buying. Agree on a backup way to get in ahead of time.") },
-      { q: t("Czy najemca może zamontować zamek smart?", "Can a renter install a smart lock?"), a: t("Zwykle wymaga to zgody właściciela, bo montaż oznacza ingerencję w drzwi. Zapytaj o to przed zakupem.", "It usually requires the landlord's consent because installation modifies the door. Ask before buying.") },
+      { q: t("Czy zamek Tuya wymaga Wi-Fi?", "Does the Tuya lock need Wi-Fi?"), a: t("Do codziennego otwierania wystarczą odcisk, kod, karta i klucz. Aplikacja łączy się przez Bluetooth. Bramka Wi-Fi jest osobnym urządzeniem.", "Fingerprint, code, card and key are enough for daily opening. The app connects over Bluetooth. A Wi-Fi gateway is a separate device.") },
+      { q: t("Czy najemca może zamontować zamek smart?", "Can a renter install a smart lock?"), a: t("Zwykle wymaga to zgody właściciela, bo montaż oznacza ingerencję w drzwi.", "It usually requires the landlord's consent because installation modifies the door.") },
     ],
     guides: ["apartment-door-security-renters", "home-security-audit-checklist"],
   },
   "mini-spy-camera-4k": {
-    brand: "InvisiGuard",
-    title: t("Mini kamera 4K do domu – monitoring zwierząt i przesyłek", "4K Mini Camera for Home – Pet & Delivery Monitoring"),
+    brand: "Security Mood",
+    title: t("Mini kamera Wi-Fi 1080p – monitoring zwierząt i przesyłek", "1080p Wi-Fi Mini Camera – Pet & Delivery Monitoring"),
     description: t(
-      "Kompaktowa mini kamera 4K InvisiGuard z wykrywaniem ruchu i trybem nocnym, z podglądem na żywo w telefonie. Do obserwacji zwierząt, przesyłek lub dodatkowego pokoju – zgodnie z prawem.",
-      "Compact InvisiGuard 4K mini camera with motion detection and night mode, streaming live to your phone. For watching pets, deliveries or a spare room, used lawfully."
+      "Mini kamera Wi-Fi 1080p z uchwytem magnetycznym, trybem nocnym i wykrywaniem ruchu. Podgląd na żywo w telefonie, zgodnie z prawem.",
+      "1080p Wi-Fi mini camera with magnetic mount, night mode and motion detection. Live phone view, used lawfully."
     ),
-    h1: t("Mini kamera 4K InvisiGuard do monitoringu w domu", "InvisiGuard 4K mini camera for home monitoring"),
-    name: t("Mini kamera 4K InvisiGuard", "InvisiGuard 4K Mini Camera"),
-    imageAlt: t("Mała kamera mini 4K ustawiona na ciemnej powierzchni", "Small 4K mini camera placed on a dark surface"),
+    h1: t("Mini kamera Wi-Fi 1080p z uchwytem magnetycznym", "1080p Wi-Fi mini camera with magnetic mount"),
+    name: t("Mini kamera Wi-Fi 1080p", "1080p Wi-Fi Mini Camera"),
+    imageAlt: t("Mała kamera mini Wi-Fi ustawiona na ciemnej powierzchni", "Small Wi-Fi mini camera placed on a dark surface"),
     summary: t(
-      "Mini kamera 4K pozwala sprawdzić w telefonie, co dzieje się w domu, np. jak radzi sobie pies albo czy kurier zostawił paczkę. Kamerę wolno stosować we własnym domu, ale nie wolno nagrywać osób bez ich wiedzy w miejscach, gdzie oczekują prywatności.",
-      "A 4K mini camera lets you check your phone to see what is happening at home, for example how a dog is doing or whether a courier left a parcel. Use it in your own home and never record people without their knowledge where they expect privacy."
+      "Mini kamera Wi-Fi 1080p pozwala sprawdzić w telefonie, co dzieje się w domu, np. jak radzi sobie pies albo czy kurier zostawił paczkę. Magnetyczna podstawa ułatwia mocowanie. Kamerę wolno stosować we własnym domu, ale nie wolno nagrywać osób bez ich wiedzy tam, gdzie oczekują prywatności.",
+      "A 1080p Wi-Fi mini camera lets you check your phone to see what is happening at home, for example how a dog is doing or whether a courier left a parcel. The magnetic base makes placement easier. Use it in your own home and never record people without their knowledge where they expect privacy."
     ),
-    bestFor: t("Podgląd zwierząt, wejścia z przesyłkami i dodatkowych pomieszczeń we własnym domu.", "Watching pets, delivery drop-off spots and spare rooms in your own home."),
+    bestFor: t("Podgląd zwierząt, przesyłek i dodatkowych pomieszczeń we własnym domu.", "Watching pets, deliveries and spare rooms in your own home."),
     howToUse: [
-      t("Ustaw kamerę tak, aby obejmowała interesujący Cię obszar, i podłącz ją do aplikacji.", "Position the camera to cover the area you care about and connect it to the app."),
-      t("Włącz powiadomienia o wykryciu ruchu i sprawdź jakość obrazu w nocy.", "Turn on motion alerts and check image quality at night."),
-      t("Zabezpiecz konto w aplikacji silnym, unikalnym hasłem.", "Protect the app account with a strong, unique password."),
+      t("Podłącz kamerę i połącz ją z Wi-Fi przez aplikację.", "Power the camera and connect it to Wi-Fi through the app."),
+      t("Ustaw uchwyt magnetyczny tak, aby kamera obejmowała wybrany obszar.", "Set the magnetic mount so the camera covers the area you want to watch."),
+      t("Włącz wykrywanie ruchu i zabezpiecz konto silnym hasłem.", "Turn on motion detection and protect the account with a strong password."),
     ],
     limitations: t(
-      "Kamera nie zastępuje zabezpieczeń drzwi i okien. Ukryte nagrywanie innych osób może naruszać prawo i prywatność, dlatego informuj domowników i gości o monitoringu.",
-      "A camera does not replace door and window security. Covertly recording other people can violate privacy laws, so tell household members and guests about monitoring."
+      "Kamera ma obraz 1080p, nie 4K. Nie zastępuje zamków i alarmów. Ukryte nagrywanie innych osób może naruszać prawo.",
+      "The camera records 1080p, not 4K. It does not replace locks and alarms. Covertly recording other people can violate the law."
     ),
     faqs: [
+      { q: t("Czy kamera nagrywa w 4K?", "Does the camera record in 4K?"), a: t("Nie. Aktualna oferta sklepu to mini kamera Wi-Fi 1080p.", "No. The current store listing is a 1080p Wi-Fi mini camera.") },
       { q: t("Czy mogę używać kamery w wynajmowanym mieszkaniu?", "Can I use the camera in a rental?"), a: t("Tak, do monitorowania własnej przestrzeni, o ile nie nagrywasz miejsc wspólnych ani innych osób bez ich wiedzy.", "Yes, to monitor your own space, as long as you do not record shared areas or other people without their knowledge.") },
-      { q: t("Jak zabezpieczyć kamerę przed przejęciem?", "How do I protect the camera from being taken over?"), a: t("Ustaw silne hasło, włącz uwierzytelnianie dwuskładnikowe, jeśli aplikacja je obsługuje, i regularnie aktualizuj oprogramowanie.", "Set a strong password, enable two-factor authentication if the app supports it, and keep the firmware updated.") },
     ],
     guides: ["smart-camera-privacy-security"],
   },
   "anti-theft-smart-backpack": {
-    brand: "UrbanSafe",
-    title: t("Plecak antykradzieżowy z kieszenią RFID i ukrytymi zamkami", "Anti-Theft Backpack with RFID Pocket & Hidden Zippers"),
+    brand: "FENRUIEN",
+    title: t("Plecak antykradzieżowy FENRUIEN na laptopa – USB i zamek TSA", "FENRUIEN Anti-Theft Laptop Backpack – USB & TSA Lock"),
     description: t(
-      "Plecak antykradzieżowy UrbanSafe: ukryte zamki, kieszeń blokująca RFID, port USB i materiał odporny na przecięcie. Sprawdź, jak korzystać z niego w podróży i w mieście.",
-      "UrbanSafe anti-theft backpack: hidden zippers, an RFID-blocking pocket, a USB port and cut-resistant material. See how to use it while travelling and commuting."
+      "Plecak FENRUIEN na laptopa do 15,6 cala: ukryta kieszeń, zamek szyfrowy TSA i port USB. Sprawdź, jak korzystać z niego w podróży i w mieście.",
+      "FENRUIEN backpack for a laptop up to 15.6 inches: hidden pocket, TSA combination lock and USB port. See how to use it while travelling and commuting."
     ),
-    h1: t("Plecak antykradzieżowy UrbanSafe z ukrytymi zamkami", "UrbanSafe anti-theft backpack with hidden zippers"),
-    name: t("Plecak antykradzieżowy UrbanSafe", "UrbanSafe Anti-Theft Backpack"),
+    h1: t("Plecak antykradzieżowy FENRUIEN na laptopa", "FENRUIEN anti-theft laptop backpack"),
+    name: t("Plecak antykradzieżowy FENRUIEN", "FENRUIEN Anti-Theft Backpack"),
     imageAlt: t("Osoba z czarnym plecakiem antykradzieżowym na plecach", "Person wearing a black anti-theft backpack"),
     summary: t(
-      "Plecak antykradzieżowy utrudnia szybkie otwarcie torby w tłumie dzięki ukrytym zamkom i materiałowi odpornemu na przecięcie. Kieszeń RFID ogranicza ryzyko nieautoryzowanego odczytu kart zbliżeniowych.",
-      "An anti-theft backpack makes it harder to open a bag quickly in a crowd, thanks to hidden zippers and cut-resistant material. The RFID pocket reduces the risk of unauthorised reading of contactless cards."
+      "Plecak FENRUIEN w wersji Upgrade ma ukrytą kieszeń z tyłu, zamek szyfrowy TSA i port USB do powerbanka schowanego w środku. Mieści laptopa do 15,6 cala. Zamek utrudnia kradzież, ale nie zastępuje uwagi w tłumie.",
+      "The FENRUIEN Upgrade backpack has a hidden rear pocket, a TSA combination lock and a USB port for a power bank stored inside. It fits a laptop up to 15.6 inches. The lock makes theft harder but does not replace attention in crowds."
     ),
-    bestFor: t("Komunikację miejską, dworce, lotniska i podróże, podczas których nosisz laptop lub dokumenty.", "Public transport, stations, airports and trips where you carry a laptop or documents."),
+    bestFor: t("Dojazdy, komunikację miejską i podróże z laptopem.", "Commuting, public transport and travel with a laptop."),
     howToUse: [
-      t("Chowaj zamki po stronie pleców, gdy poruszasz się w tłumie.", "Keep the zippers on the back side when moving through crowds."),
-      t("Karty i paszport trzymaj w kieszeni RFID.", "Keep cards and passport in the RFID pocket."),
+      t("Schowaj drobne rzeczy w ukrytej kieszeni przy plecach.", "Keep small items in the hidden pocket against your back."),
+      t("Spnij suwaki głównej komory zamkiem TSA.", "Secure the main compartment zippers with the TSA lock."),
       t("W kawiarni lub pociągu trzymaj plecak w zasięgu wzroku.", "Keep the backpack within sight in cafés or on trains."),
     ],
     limitations: t(
-      "Plecak utrudnia kradzież, ale jej nie wyklucza. Nadal pilnuj rzeczy i nie zostawiaj plecaka bez nadzoru.",
-      "A backpack makes theft harder but does not rule it out. Keep watching your belongings and never leave the backpack unattended."
+      "Kabel USB nie jest częścią zestawu, chyba że producent poda inaczej. Plecak utrudnia kradzież, ale jej nie wyklucza.",
+      "A USB cable is not included unless the manufacturer says otherwise. The backpack makes theft harder but does not rule it out."
     ),
     faqs: [
-      { q: t("Czy plecak antykradzieżowy chroni przed kieszonkowcami?", "Does an anti-theft backpack protect against pickpockets?"), a: t("Utrudnia dostęp do zawartości, bo zamki są ukryte, a materiał trudniej przeciąć. Nie zastępuje jednak uwagi w tłumie.", "It makes access harder because the zippers are hidden and the fabric is harder to cut. It does not replace attention in crowds.") },
-      { q: t("Czy port USB ma wbudowany powerbank?", "Does the USB port include a power bank?"), a: t("Port służy do podłączenia własnego powerbanka w środku plecaka. Sprawdź w ofercie sprzedawcy, czy powerbank jest w zestawie.", "The port lets you connect your own power bank inside the backpack. Check the seller's listing to see whether a power bank is included.") },
+      { q: t("Czy plecak mieści laptopa 15,6 cala?", "Does the backpack fit a 15.6-inch laptop?"), a: t("Tak, oferta sklepu podaje miejsce na laptopa do 15,6 cala.", "Yes, the store listing states space for a laptop up to 15.6 inches.") },
+      { q: t("Czy port USB ma wbudowany powerbank?", "Does the USB port include a power bank?"), a: t("Port służy do podłączenia własnego powerbanka. Kabel nie jest w zestawie.", "The port is for your own power bank. A cable is not included.") },
     ],
     guides: ["phone-theft-response-plan"],
   },
@@ -146,32 +146,32 @@ export const productSeo: Record<string, ProductSeoEntry> = {
     guides: ["smart-camera-privacy-security", "home-security-audit-checklist"],
   },
   "personal-safety-alarm": {
-    brand: "Birdie",
-    title: t("Alarm osobisty 130 dB Birdie z lampą stroboskopową", "Birdie 130 dB Personal Safety Alarm with Strobe Light"),
+    brand: "Security Mood",
+    title: t("Alarm osobisty 130 dB – brelok z latarką LED", "130 dB Personal Safety Alarm – Keychain with LED Light"),
     description: t(
-      "Alarm osobisty Birdie z syreną 130 dB i lampą stroboskopową: mały brelok, który zwraca uwagę otoczenia w niebezpiecznej sytuacji. Sprawdź, jak go nosić i kiedy używać.",
-      "Birdie personal safety alarm with a 130 dB siren and strobe light: a small keychain device that draws attention in a dangerous situation. See how to carry and use it."
+      "Alarm osobisty około 130 dB w kształcie pingwina, z latarką LED, kółkiem i smyczą. Sprawdź, jak go nosić i kiedy używać.",
+      "Personal alarm of about 130 dB in a penguin shape, with LED flashlight, ring and lanyard. See how to carry and use it."
     ),
-    h1: t("Alarm osobisty 130 dB Birdie – głośna syrena i stroboskop", "Birdie 130 dB personal safety alarm with siren and strobe"),
-    name: t("Alarm osobisty 130 dB Birdie", "Birdie 130 dB Personal Safety Alarm"),
-    imageAlt: t("Grafitowy alarm osobisty Birdie z brelokiem", "Charcoal grey Birdie personal safety alarm with keychain"),
+    h1: t("Alarm osobisty 130 dB z latarką LED", "130 dB personal safety alarm with LED light"),
+    name: t("Alarm osobisty 130 dB", "130 dB Personal Safety Alarm"),
+    imageAlt: t("Szary alarm osobisty z brelokiem i latarką LED", "Grey personal safety alarm with keychain and LED light"),
     summary: t(
-      "Alarm osobisty to niewielkie urządzenie, które po pociągnięciu zawleczki wydaje bardzo głośny dźwięk. Jego zadaniem jest zwrócenie uwagi przechodniów i zniechęcenie napastnika, a nie obezwładnienie kogokolwiek.",
-      "A personal safety alarm is a small device that emits a very loud sound when the pin is pulled. Its purpose is to draw the attention of passers-by and discourage an attacker, not to incapacitate anyone."
+      "Alarm osobisty mieści się w dłoni i wisi przy kluczach lub torbie. Po wyciągnięciu zawleczki włącza sygnał około 130 dB. Wbudowana latarka LED pomaga znaleźć zamek po zmroku. Alarm ma zwrócić uwagę otoczenia, a nie obezwładnić kogokolwiek.",
+      "The personal alarm fits in the hand and hangs from keys or a bag. Pulling the pin sounds an alert of about 130 dB. The built-in LED flashlight helps find a lock after dark. The alarm is meant to draw attention, not to incapacitate anyone."
     ),
     bestFor: t("Wieczorne powroty, bieganie, komunikację miejską i samotne podróże.", "Evening walks home, running, public transport and solo travel."),
     howToUse: [
-      t("Noś alarm w dłoni lub przypięty na zewnątrz torby, a nie na dnie plecaka.", "Carry the alarm in your hand or clipped to the outside of a bag, not at the bottom of a backpack."),
-      t("Sprawdź działanie i baterie przed wyjściem.", "Check that it works and check the batteries before you leave."),
-      t("W zagrożeniu uruchom alarm, oddal się w bezpieczne miejsce i wezwij pomoc pod numerem 112.", "If threatened, activate the alarm, move to a safe place and call 112 for help."),
+      t("Noś alarm w dłoni lub przypięty na zewnątrz torby.", "Carry the alarm in your hand or clipped to the outside of a bag."),
+      t("Wyciągnij zawleczkę, aby uruchomić sygnał, i włóż ją z powrotem, aby go wyłączyć.", "Pull the pin to sound the alert and put it back to stop it."),
+      t("W zagrożeniu oddal się w bezpieczne miejsce i wezwij pomoc pod numerem 112.", "If threatened, move to a safe place and call 112 for help."),
     ],
     limitations: t(
-      "Alarm nie jest środkiem obezwładniającym. W miejscach bez ludzi może nie przyciągnąć pomocy, dlatego łącz go z planowaniem trasy i kontaktem z bliskimi.",
-      "An alarm is not a defensive weapon. In places without people it may not attract help, so combine it with route planning and staying in touch with others."
+      "Alarm nie jest środkiem obezwładniającym. W miejscach bez ludzi może nie przyciągnąć pomocy.",
+      "An alarm is not a defensive weapon. In places without people it may not attract help."
     ),
     faqs: [
-      { q: t("Jak głośny jest alarm osobisty Birdie?", "How loud is the Birdie personal safety alarm?"), a: t("Producent podaje głośność 130 dB. To dźwięk, który ma zwrócić uwagę osób w pobliżu.", "The manufacturer states 130 dB. The sound is meant to attract the attention of people nearby.") },
-      { q: t("Czy alarm osobisty można zabrać do samolotu?", "Can I take a personal safety alarm on a plane?"), a: t("Producent opisuje go jako dopuszczony przez TSA. Przed lotem sprawdź aktualne zasady przewoźnika i lotniska.", "The manufacturer describes it as TSA-approved. Before flying, check the current rules of your airline and airport.") },
+      { q: t("Jak głośny jest alarm osobisty?", "How loud is the personal safety alarm?"), a: t("Opis sklepu podaje około 130 dB.", "The store listing states about 130 dB.") },
+      { q: t("Czy alarm ma latarkę?", "Does the alarm include a flashlight?"), a: t("Tak, model z oferty ma wbudowaną latarkę LED.", "Yes, the store model has a built-in LED flashlight.") },
     ],
     guides: ["location-sharing-family-safety", "edc-essentials-solo-travelers"],
   },
@@ -207,31 +207,31 @@ export const productSeo: Record<string, ProductSeoEntry> = {
   },
   "solar-emergency-radio": {
     brand: "Security Mood",
-    title: t("Radio awaryjne NOAA z korbką, panelem solarnym i powerbankiem", "NOAA Emergency Radio with Hand Crank, Solar Panel & Power Bank"),
+    title: t("Radio awaryjne 5000 mAh z korbką, panelem solarnym i wyświetlaczem", "5000 mAh Emergency Radio with Crank, Solar Panel & Display"),
     description: t(
-      "Radio awaryjne zasilane na 5 sposobów: panel solarny, korbka, USB, baterie AAA i akumulator. Odbiór komunikatów, latarka LED i ładowanie telefonu podczas przerwy w dostawie prądu.",
-      "Emergency radio powered five ways: solar panel, hand crank, USB, AAA batteries and internal battery. Alerts, an LED flashlight and phone charging during a power outage."
+      "Radio awaryjne 5000 mAh: korbka, panel solarny, USB, pasma AM/FM/NOAA, wyświetlacz i latarka. Sprawdź użycie podczas przerwy w dostawie prądu.",
+      "5000 mAh emergency radio: crank, solar panel, USB, AM/FM/NOAA bands, display and flashlight. See how to use it during a power cut."
     ),
-    h1: t("Radio awaryjne z korbką i panelem solarnym", "Emergency radio with hand crank and solar panel"),
-    name: t("Radio awaryjne z korbką i panelem solarnym", "Emergency Radio with Hand Crank and Solar Panel"),
+    h1: t("Radio awaryjne 5000 mAh z korbką i panelem solarnym", "5000 mAh emergency radio with crank and solar panel"),
+    name: t("Radio awaryjne 5000 mAh", "5000 mAh Emergency Radio"),
     imageAlt: t("Pomarańczowe radio awaryjne z panelem solarnym i korbką", "Orange emergency radio with solar panel and hand crank"),
     summary: t(
-      "Radio awaryjne pozwala słuchać komunikatów, gdy nie działa internet lub prąd. Kilka źródeł zasilania – korbka, panel solarny, USB i baterie – sprawia, że radio można uruchomić także podczas dłuższej awarii.",
-      "An emergency radio lets you hear announcements when the internet or power is down. Several power sources – hand crank, solar panel, USB and batteries – mean it can run even during a longer outage."
+      "Radio awaryjne z akumulatorem 5000 mAh pozwala słuchać komunikatów, gdy nie działa prąd lub internet. Ładuje się korbką, panelem solarnym lub przez USB. Ma cyfrowy wyświetlacz, latarkę LED i wyjście USB do awaryjnego doładowania telefonu.",
+      "An emergency radio with a 5000 mAh battery lets you hear announcements when power or internet is down. It charges by crank, solar panel or USB. It has a digital display, LED flashlight and USB output for an emergency phone top-up."
     ),
     bestFor: t("Zestaw awaryjny w domu, torbę ewakuacyjną i samochód.", "A home emergency kit, evacuation bag and car."),
     howToUse: [
-      t("Naładuj akumulator i sprawdź odbiór stacji radiowych w swojej okolicy.", "Charge the battery and check reception of radio stations in your area."),
+      t("Naładuj akumulator i sprawdź odbiór stacji w swojej okolicy.", "Charge the battery and check reception of stations in your area."),
       t("Podczas awarii rozłóż antenę i wyszukaj stacje nadające komunikaty.", "During an outage, extend the antenna and look for stations broadcasting announcements."),
-      t("Korbkę i panel solarny traktuj jako zasilanie awaryjne, gdy nie ma innej możliwości.", "Treat the crank and solar panel as backup power when nothing else is available."),
+      t("Korbkę traktuj jako zasilanie awaryjne, bo ładowanie jest powolne.", "Treat the crank as backup power, because charging is slow."),
     ],
     limitations: t(
-      "Funkcja alertów pogodowych NOAA działa w USA. W Polsce korzystaj z lokalnych stacji radiowych i komunikatów RCB. Ładowanie korbką jest powolne.",
-      "NOAA weather alerts work in the US. Elsewhere, rely on local radio stations and official alerts. Crank charging is slow."
+      "Alerty NOAA działają w USA. W Polsce korzystaj z lokalnych stacji i komunikatów RCB.",
+      "NOAA alerts work in the US. In Poland, use local radio stations and official RCB alerts."
     ),
     faqs: [
-      { q: t("Czy radio odbiera alerty RCB?", "Does the radio receive Polish emergency alerts?"), a: t("Radio odbiera zwykłe stacje FM/AM, więc komunikaty usłyszysz w programach radiowych. Alerty RCB są wysyłane SMS-em na telefony.", "The radio receives regular FM/AM stations, so you can hear announcements on radio programmes. Polish RCB alerts are sent by SMS to phones.") },
-      { q: t("Czy radiem można naładować telefon?", "Can the radio charge a phone?"), a: t("Ma wbudowany akumulator i port do ładowania małych urządzeń. Traktuj to jako awaryjne doładowanie, a nie pełne ładowanie.", "It has a built-in battery and a port for charging small devices. Treat it as an emergency top-up, not a full charge.") },
+      { q: t("Czy radio odbiera alerty RCB?", "Does the radio receive Polish emergency alerts?"), a: t("Radio odbiera zwykłe stacje AM/FM. Alerty RCB są wysyłane SMS-em na telefony.", "The radio receives regular AM/FM stations. Polish RCB alerts are sent by SMS to phones.") },
+      { q: t("Czy radiem można naładować telefon?", "Can the radio charge a phone?"), a: t("Ma wyjście USB do awaryjnego doładowania małych urządzeń.", "It has a USB output for an emergency top-up of small devices.") },
     ],
     guides: ["backup-power-home-emergency", "household-communications-plan-outage", "winter-storm-power-outage-home-safety"],
   },
@@ -386,33 +386,32 @@ export const productSeo: Record<string, ProductSeoEntry> = {
     guides: ["safe-water-after-emergency-advisory", "emergency-water-storage-home"],
   },
   "faraday-bag": {
-    brand: "Mission Darkness",
-    title: t("Torba Faradaya na telefon – blokada sygnału Mission Darkness", "Faraday Bag for Phones – Mission Darkness Signal Blocking"),
+    brand: "Security Mood",
+    title: t("Torba Faradaya 20 × 12 cm na telefon i kluczyk", "Faraday Bag 20 × 12 cm for Phone & Key Fob"),
     description: t(
-      "Torba Faradaya Mission Darkness bez okienka blokuje sygnał telefonu i kluczyka zbliżeniowego. Sprawdź, do czego służy worek Faradaya, jak go używać i jak przetestować szczelność.",
-      "Mission Darkness non-window Faraday bag blocks phone and key fob signals. See what a Faraday bag is for, how to use it and how to test that it seals properly."
+      "Torba Faradaya 20 × 12 cm z zamknięciem na rzep. Blokuje sygnał telefonu i kluczyka. Sprawdź, jak jej używać i jak przetestować szczelność.",
+      "Faraday bag 20 × 12 cm with hook-and-loop closure. Blocks phone and key-fob signals. See how to use it and how to test the seal."
     ),
-    h1: t("Torba Faradaya na telefon Mission Darkness", "Mission Darkness Faraday bag for phones"),
-    name: t("Torba Faradaya na telefon", "Faraday Bag for Phones"),
-    imageAlt: t("Czarna torba Faradaya Mission Darkness na telefon", "Black Mission Darkness Faraday bag for phones"),
+    h1: t("Torba Faradaya 20 × 12 cm na telefon i kluczyk", "Faraday bag 20 × 12 cm for phone and key fob"),
+    name: t("Torba Faradaya 20 × 12 cm", "Faraday Bag 20 × 12 cm"),
+    imageAlt: t("Czarna torba Faradaya na telefon lub kluczyk", "Black Faraday bag for a phone or key fob"),
     summary: t(
-      "Torba Faradaya to pokrowiec z materiału ekranującego, który odcina telefon lub kluczyk samochodowy od sygnałów radiowych: sieci komórkowej, Wi-Fi, Bluetooth i GPS. Przydaje się, gdy chcesz ograniczyć śledzenie lokalizacji urządzenia albo zabezpieczyć kluczyk zbliżeniowy.",
-      "A Faraday bag is a pouch made of shielding material that cuts a phone or car key fob off from radio signals: mobile network, Wi-Fi, Bluetooth and GPS. It is useful when you want to limit location tracking or protect a keyless car fob."
+      "Torba Faradaya w rozmiarze 20 × 12 cm to pokrowiec z warstwą ekranującą. Po dokładnym zamknięciu rzepa odcina telefon lub kluczyk od sieci komórkowej, Wi-Fi, Bluetooth i GPS.",
+      "The 20 × 12 cm Faraday bag is a pouch with a shielding layer. When the hook-and-loop closure is fully sealed, it cuts a phone or key fob off from mobile network, Wi-Fi, Bluetooth and GPS."
     ),
-    bestFor: t("Ochronę kluczyków zbliżeniowych przed kradzieżą na tzw. walizkę oraz prywatność telefonu w podróży.", "Protecting keyless car fobs from relay theft and keeping a phone private while travelling."),
+    bestFor: t("Ochronę kluczyków zbliżeniowych i ograniczenie łączności telefonu.", "Protecting keyless car fobs and limiting a phone's radio connection."),
     howToUse: [
-      t("Włóż telefon lub kluczyk do środka i dokładnie zamknij zamknięcie.", "Put the phone or key fob inside and close the seal completely."),
+      t("Włóż telefon lub kluczyk i dokładnie zamknij rzep.", "Put the phone or key fob inside and close the hook-and-loop seal fully."),
       t("Zadzwoń na schowany telefon – jeśli nie dzwoni, torba blokuje sygnał.", "Call the stored phone – if it does not ring, the bag is blocking the signal."),
-      t("Regularnie powtarzaj test, bo materiał może się zużywać.", "Repeat the test regularly, because the material can wear out."),
+      t("Powtarzaj test, bo materiał może się zużywać.", "Repeat the test, because the material can wear out."),
     ],
     limitations: t(
-      "Telefon w torbie nie odbiera połączeń ani powiadomień. Torba nie chroni danych na urządzeniu ani nie zastępuje blokady ekranu.",
-      "A phone inside the bag cannot receive calls or notifications. The bag does not protect data on the device or replace a screen lock."
+      "Telefon w torbie nie odbiera połączeń. Torba nie chroni danych na urządzeniu.",
+      "A phone inside the bag cannot receive calls. The bag does not protect data on the device."
     ),
     faqs: [
-      { q: t("Czy torba Faradaya blokuje GPS?", "Does a Faraday bag block GPS?"), a: t("Tak, prawidłowo zamknięta torba odcina sygnały radiowe, w tym GPS, sieć komórkową, Wi-Fi i Bluetooth.", "Yes, a properly closed bag blocks radio signals, including GPS, mobile network, Wi-Fi and Bluetooth.") },
-      { q: t("Czy torba Faradaya chroni kluczyk samochodowy?", "Does a Faraday bag protect a car key fob?"), a: t("Tak, kluczyk w szczelnej torbie nie wysyła sygnału, który złodzieje mogą wzmocnić przy kradzieży na tzw. walizkę.", "Yes, a fob inside a sealed bag does not emit the signal that thieves can relay in a relay attack.") },
-      { q: t("Jak sprawdzić, czy torba działa?", "How do I check if the bag works?"), a: t("Włóż telefon, zamknij torbę i zadzwoń na ten numer. Brak sygnału oznacza, że torba działa.", "Put a phone inside, close the bag and call that number. If it does not ring, the bag works.") },
+      { q: t("Czy torba Faradaya blokuje GPS?", "Does a Faraday bag block GPS?"), a: t("Tak, prawidłowo zamknięta torba odcina sygnały radiowe, w tym GPS.", "Yes, a properly closed bag blocks radio signals, including GPS.") },
+      { q: t("Jaki jest rozmiar torby?", "What size is the bag?"), a: t("Oferta sklepu podaje 20 × 12 cm.", "The store listing states 20 × 12 cm.") },
     ],
     guides: ["digital-privacy-cyber-shield-guide", "travel-privacy-kit"],
   },
@@ -448,61 +447,61 @@ export const productSeo: Record<string, ProductSeoEntry> = {
   },
   "portable-safe": {
     brand: "Security Mood",
-    title: t("Przenośny sejf z linką – skrytka na klucze i dokumenty", "Portable Lock Box Safe – Secure Storage for Keys & Documents"),
+    title: t("Przenośny sejf z linką stalową i zamkiem szyfrowym", "Portable Safe with Steel Cable & Combination Lock"),
     description: t(
-      "Przenośny sejf zamykany na szyfr, do użytku w domu i w podróży. Sprawdź, jak zabezpieczyć klucze, dokumenty i drobne wartościowe rzeczy w hotelu lub wynajmie.",
-      "Portable combination lock box for home and travel. See how to secure keys, documents and small valuables in a hotel or rental."
+      "Przenośny sejf z zamkiem 4-cyfrowym i linką stalową około 50 cm. Sprawdź, jak przechować klucze i dokumenty w podróży.",
+      "Portable safe with a 4-digit lock and a steel cable of about 50 cm. See how to store keys and documents while travelling."
     ),
-    h1: t("Przenośny sejf – skrytka na klucze i drobne wartościowe rzeczy", "Portable lock box safe for keys and small valuables"),
-    name: t("Przenośny sejf z linką", "Portable Lock Box Safe"),
+    h1: t("Przenośny sejf z linką stalową i zamkiem 4-cyfrowym", "Portable safe with steel cable and 4-digit lock"),
+    name: t("Przenośny sejf z linką stalową", "Portable Safe with Steel Cable"),
     imageAlt: t("Przenośny sejf z linką zabezpieczającą", "Portable safe with security cable"),
     summary: t(
-      "Przenośny sejf to niewielka skrytka zamykana na kod, którą można przymocować linką do stałego elementu. Sprawdza się na klucze zapasowe, dokumenty i drobne przedmioty.",
-      "A portable safe is a small combination lock box that can be attached with a cable to a fixed object. It works well for spare keys, documents and small items."
+      "Przenośny sejf zamykany na 4-cyfrowy szyfr i przypinany linką stalową pozwala zostawić klucze, telefon lub dokumenty. Wymiary zewnętrzne to około 24 × 14 × 5,8 cm. To lekka skrytka, a nie sejf antywłamaniowy.",
+      "A portable safe with a 4-digit combination lock and steel cable lets you leave keys, a phone or documents. External dimensions are about 24 × 14 × 5.8 cm. It is a light lock box, not a burglary-resistant safe."
     ),
-    bestFor: t("Podróże, wynajem krótkoterminowy, przechowalnie i dom.", "Travel, short-term rentals, storage areas and home."),
+    bestFor: t("Podróże, kemping, plażę, rower i przechowanie kluczy.", "Travel, camping, the beach, a bicycle and storing keys."),
     howToUse: [
       t("Ustaw własny kod i sprawdź, czy działa.", "Set your own code and check that it works."),
       t("Przymocuj sejf linką do stabilnego elementu.", "Attach the safe with its cable to a stable object."),
       t("Nie zapisuj kodu na sejfie ani obok niego.", "Do not write the code on or near the safe."),
     ],
     limitations: t(
-      "Mały sejf chroni przed przypadkowym dostępem, ale nie zastępuje sejfu antywłamaniowego.",
-      "A small lock box protects against casual access but does not replace a burglary-resistant safe."
+      "Mały sejf chroni przed przypadkowym dostępem, ale nie zastępuje sejfu antywłamaniowego do domu.",
+      "A small lock box protects against casual access but does not replace a burglary-resistant home safe."
     ),
     faqs: [
-      { q: t("Czy sejf można zostawić na zewnątrz?", "Can the safe be left outdoors?"), a: t("Sprawdź w specyfikacji producenta, czy model jest odporny na warunki atmosferyczne.", "Check the manufacturer's specifications to see whether the model is weather-resistant.") },
-      { q: t("Co można w nim przechowywać?", "What can I store in it?"), a: t("Klucze, karty, dokumenty i drobne przedmioty, które mieszczą się w środku.", "Keys, cards, documents and small items that fit inside.") },
+      { q: t("Czy to sejf antywłamaniowy?", "Is this a burglary-resistant safe?"), a: t("Nie. Oferta opisuje przenośną skrytkę z linką.", "No. The listing describes a portable lock box with a cable.") },
+      { q: t("Co można w nim przechowywać?", "What can I store in it?"), a: t("Klucze, karty, telefon i drobne dokumenty, które mieszczą się w środku.", "Keys, cards, a phone and small documents that fit inside.") },
     ],
     guides: ["hotel-room-security-checklist"],
   },
   "webcam-covers": {
-    brand: "CloudValley",
-    title: t("Zaślepka na kamerę laptopa CloudValley – zestaw 2 szt.", "CloudValley Webcam Cover Slide – 2-Pack Laptop Camera Cover"),
+    brand: "Security Mood",
+    title: t("Zaślepki na kamerę – ultracienkie, czarne i białe", "Ultra-Thin Webcam Covers – Black and White"),
     description: t(
-      "Ultracienkie zaślepki CloudValley na kamerę laptopa, tabletu lub telefonu, 2 sztuki. Prosty sposób na fizyczne zasłonięcie obiektywu, gdy z kamery nie korzystasz.",
-      "Ultra-thin CloudValley covers for laptop, tablet or phone cameras, 2 pack. A simple way to physically cover the lens when you are not using the camera."
+      "Ultracienkie przesuwane zaślepki na kamerę laptopa, tabletu lub telefonu, w kolorze czarnym i białym. Grubość około 0,7 mm.",
+      "Ultra-thin sliding covers for laptop, tablet or phone cameras, in black and white. About 0.7 mm thick."
     ),
-    h1: t("Zaślepki na kamerę CloudValley – zestaw 2 szt.", "CloudValley webcam covers – 2 pack"),
-    name: t("Zaślepki na kamerę CloudValley (2 szt.)", "CloudValley Webcam Covers (2 Pack)"),
+    h1: t("Zaślepki na kamerę – ultracienkie, czarne i białe", "Ultra-thin webcam covers – black and white"),
+    name: t("Zaślepki na kamerę ultracienkie", "Ultra-Thin Webcam Covers"),
     imageAlt: t("Cienka zaślepka na kamerę laptopa", "Thin laptop webcam cover"),
     summary: t(
-      "Zaślepka na kamerę to fizyczna przesłona, która zakrywa obiektyw, gdy nie prowadzisz rozmowy wideo. Daje pewność, że kamera nie pokaże obrazu, nawet jeśli aplikacja uzyska do niej dostęp.",
-      "A webcam cover is a physical slider that covers the lens when you are not on a video call. It ensures the camera cannot show an image even if an app gains access to it."
+      "Zaślepka na kamerę to fizyczna przesłona, która zakrywa obiektyw, gdy nie prowadzisz rozmowy wideo. Model z oferty jest ultracienki, około 0,7 mm i 18 × 9 mm, w kolorze czarnym i białym.",
+      "A webcam cover is a physical slider that covers the lens when you are not on a video call. The store model is ultra-thin, about 0.7 mm and 18 × 9 mm, in black and white."
     ),
-    bestFor: t("Pracę zdalną, naukę online i każdego, kto chce mieć kontrolę nad kamerą.", "Remote work, online learning and anyone who wants control over the camera."),
+    bestFor: t("Pracę zdalną i każdego, kto chce fizycznie zasłonić kamerę.", "Remote work and anyone who wants to physically cover a camera."),
     howToUse: [
-      t("Przyklej zaślepkę nad obiektywem, nie zasłaniając czujników.", "Stick the cover over the lens without blocking sensors."),
+      t("Oczyść powierzchnię wokół kamery i przyklej zaślepkę nad obiektywem.", "Clean the area around the camera and stick the cover over the lens."),
       t("Zasuwaj ją zawsze, gdy nie korzystasz z kamery.", "Slide it closed whenever you are not using the camera."),
       t("Sprawdź, czy nie przeszkadza w zamykaniu laptopa.", "Check that it does not interfere with closing the laptop."),
     ],
     limitations: t(
-      "Zaślepka nie blokuje mikrofonu. Grubsze zaślepki mogą przeszkadzać w zamknięciu niektórych laptopów.",
-      "A cover does not block the microphone. Thicker covers may interfere with closing some laptops."
+      "Zaślepka nie blokuje mikrofonu.",
+      "A cover does not block the microphone."
     ),
     faqs: [
-      { q: t("Czy zaślepka chroni przed podsłuchem?", "Does a webcam cover protect against eavesdropping?"), a: t("Nie, blokuje tylko obraz z kamery. Mikrofon działa niezależnie.", "No, it only blocks the camera image. The microphone works independently.") },
-      { q: t("Czy zaślepka pasuje do telefonu?", "Does the cover fit a phone?"), a: t("Można jej używać na kamerach laptopów, tabletów i telefonów, o ile jest miejsce na przyklejenie.", "It can be used on laptop, tablet and phone cameras as long as there is room to attach it.") },
+      { q: t("Czy zaślepka chroni przed podsłuchem?", "Does a webcam cover protect against eavesdropping?"), a: t("Nie, blokuje tylko obraz z kamery.", "No, it only blocks the camera image.") },
+      { q: t("Jakie kolory są w zestawie?", "Which colours are in the set?"), a: t("Oferta sklepu podaje kolor czarny i biały.", "The store listing states black and white.") },
     ],
     guides: ["secure-your-smart-home-guide", "digital-privacy-cyber-shield-guide"],
   },
@@ -567,18 +566,18 @@ export const productSeo: Record<string, ProductSeoEntry> = {
     guides: ["digital-privacy-cyber-shield-guide", "travel-privacy-kit"],
   },
   "first-aid-kit": {
-    brand: "Surviveware",
-    title: t("Apteczka wodoodporna Surviveware – zestaw pierwszej pomocy", "Surviveware Waterproof First Aid Kit – Emergency Medical Kit"),
+    brand: "Security Mood",
+    title: t("Apteczka 150 elementów w wodoodpornym etui", "150-Piece First Aid Kit in a Waterproof Hard Case"),
     description: t(
-      "Wodoodporna apteczka Surviveware do domu, samochodu i podróży. Sprawdź, co powinna zawierać apteczka, jak ją uzupełniać i gdzie przechowywać.",
-      "Surviveware waterproof first aid kit for home, car and travel. See what a first aid kit should contain, how to restock it and where to keep it."
+      "Apteczka 150 elementów w czerwonym etui z twardej skorupy EVA. Do domu, samochodu, podróży i na szlak.",
+      "150-piece first aid kit in a red hard waterproof EVA case. For home, car, travel and trails."
     ),
-    h1: t("Apteczka wodoodporna Surviveware", "Surviveware waterproof first aid kit"),
-    name: t("Apteczka wodoodporna Surviveware", "Surviveware Waterproof First Aid Kit"),
-    imageAlt: t("Apteczka pierwszej pomocy w wodoodpornym etui", "First aid kit in a waterproof case"),
+    h1: t("Apteczka 150 elementów w wodoodpornym etui", "150-piece first aid kit in a waterproof hard case"),
+    name: t("Apteczka 150 elementów", "150-Piece First Aid Kit"),
+    imageAlt: t("Czerwona apteczka w wodoodpornym etui z twardej skorupy", "Red first aid kit in a waterproof hard case"),
     summary: t(
-      "Apteczka to podstawowy element zestawu awaryjnego w domu, samochodzie i torbie podróżnej. Wodoodporne etui chroni zawartość przed wilgocią.",
-      "A first aid kit is a basic part of an emergency kit at home, in the car and in a travel bag. A waterproof case protects the contents from moisture."
+      "Apteczka z 150 elementami jest spakowana w czerwone etui z twardej skorupy EVA. Wymiary to około 16,5 × 12,5 × 7 cm, waga około 0,33 kg. Karabińczyk pozwala przypiąć ją do plecaka.",
+      "The 150-piece first aid kit is packed in a red hard waterproof EVA case. Dimensions are about 16.5 × 12.5 × 7 cm and weight about 0.33 kg. A carabiner lets you clip it to a backpack."
     ),
     bestFor: t("Dom, samochód, wyjazdy i aktywności na świeżym powietrzu.", "Home, car, trips and outdoor activities."),
     howToUse: [
@@ -587,12 +586,12 @@ export const productSeo: Record<string, ProductSeoEntry> = {
       t("Trzymaj apteczkę w znanym, łatwo dostępnym miejscu.", "Keep the kit in a known, easily accessible place."),
     ],
     limitations: t(
-      "Apteczka nie zastępuje pomocy medycznej. W nagłym zagrożeniu dzwoń pod numer 112. Rozważ kurs pierwszej pomocy.",
-      "A first aid kit does not replace medical help. In an emergency call your local emergency number. Consider taking a first aid course."
+      "Apteczka nie zastępuje pomocy medycznej. W nagłym zagrożeniu dzwoń pod numer 112.",
+      "A first aid kit does not replace medical help. In an emergency call your local emergency number."
     ),
     faqs: [
-      { q: t("Gdzie trzymać apteczkę?", "Where should I keep a first aid kit?"), a: t("W suchym miejscu, które znają wszyscy domownicy, oraz dodatkowo w samochodzie.", "In a dry place known to everyone in the household, plus one in the car.") },
-      { q: t("Jak często sprawdzać apteczkę?", "How often should I check the kit?"), a: t("Najlepiej co kilka miesięcy i po każdym użyciu, uzupełniając zużyte materiały.", "Every few months and after each use, replacing used supplies.") },
+      { q: t("Ile elementów ma apteczka?", "How many pieces are in the kit?"), a: t("Oferta sklepu podaje 150 elementów.", "The store listing states 150 pieces.") },
+      { q: t("Gdzie trzymać apteczkę?", "Where should I keep a first aid kit?"), a: t("W suchym miejscu znanym domownikom oraz dodatkowo w samochodzie.", "In a dry place known to the household, plus one in the car.") },
     ],
     guides: ["emergency-planning-accessibility", "generator-carbon-monoxide-safety"],
   },
@@ -657,203 +656,204 @@ export const productSeo: Record<string, ProductSeoEntry> = {
     guides: ["bug-out-bag-essentials", "ultimate-survival-kit-checklist-2026"],
   },
   "outdoor-motion-alarm": {
-    brand: "Guardline",
-    title: t("Alarm na podjazd Guardline – czujnik ruchu z sygnalizacją", "Guardline Driveway Alarm – Motion Sensor Alert System"),
+    brand: "HTZSAFE",
+    title: t("Alarm na podjazd HTZSAFE – czujnik PIR i odbiornik", "HTZSAFE Driveway Alarm – PIR Sensor & Receiver"),
     description: t(
-      "Alarm na podjazd Guardline z czujnikiem ruchu sygnalizuje, że ktoś zbliża się do posesji. Sprawdź, gdzie zamontować czujnik i jak wykorzystać wczesne ostrzeganie.",
-      "Guardline driveway alarm with motion sensor signals when someone approaches your property. See where to place the sensor and how to use early warning."
+      "Bezprzewodowy alarm HTZSAFE z czujnikiem ruchu PIR i odbiornikiem do gniazdka. Sprawdź montaż i ograniczenia wczesnego ostrzegania.",
+      "Wireless HTZSAFE alarm with PIR motion sensor and plug-in receiver. See installation and the limits of early warning."
     ),
-    h1: t("Alarm na podjazd Guardline z czujnikiem ruchu", "Guardline driveway alarm with motion sensor"),
-    name: t("Alarm na podjazd Guardline", "Guardline Driveway Alarm"),
+    h1: t("Bezprzewodowy alarm na podjazd HTZSAFE", "HTZSAFE wireless driveway alarm"),
+    name: t("Alarm na podjazd HTZSAFE", "HTZSAFE Driveway Alarm"),
     imageAlt: t("Czujnik alarmu na podjazd zamontowany na zewnątrz", "Driveway alarm sensor mounted outdoors"),
     summary: t(
-      "Alarm na podjazd wykrywa ruch na posesji i powiadamia domowników sygnałem w odbiorniku. Daje wcześniejszą informację, że ktoś zbliża się do domu lub bramy.",
-      "A driveway alarm detects motion on the property and notifies people inside with a chime on the receiver. It gives earlier notice that someone is approaching the house or gate."
+      "Alarm HTZSAFE KIT1 sygnalizuje ruch na podjeździe, przy furtce lub wejściu. Czujnik PIR wysyła sygnał do odbiornika wtykanego do gniazdka w domu. Baterie do czujnika nie są dołączone.",
+      "The HTZSAFE KIT1 alarm signals motion on a driveway, at a gate or entrance. The PIR sensor sends a signal to a receiver plugged into a mains socket indoors. Sensor batteries are not included."
     ),
-    bestFor: t("Domy z podjazdem, działki i posesje, gdzie wejście jest oddalone od budynku.", "Homes with driveways and properties where the entrance is far from the building."),
+    bestFor: t("Domy z podjazdem i posesje, gdzie wejście jest oddalone od budynku.", "Homes with driveways and properties where the entrance is far from the building."),
     howToUse: [
       t("Zamontuj czujnik przy wjeździe lub ścieżce prowadzącej do domu.", "Mount the sensor near the driveway or path leading to the house."),
-      t("Ustaw odbiornik w miejscu, gdzie dobrze słychać sygnał.", "Place the receiver where the chime is easy to hear."),
-      t("Przetestuj zasięg i ogranicz fałszywe alarmy, zmieniając ustawienie czujnika.", "Test the range and reduce false alarms by adjusting the sensor."),
+      t("Włóż odbiornik do gniazdka w miejscu, gdzie dobrze słychać sygnał.", "Plug the receiver into a socket where the chime is easy to hear."),
+      t("Ustaw głośność i czułość, aby ograniczyć fałszywe alarmy.", "Set volume and sensitivity to reduce false alarms."),
     ],
     limitations: t(
-      "Alarm informuje o ruchu, ale nie rozpoznaje, kto się zbliża. Zwierzęta i przejeżdżające pojazdy mogą wywoływać powiadomienia.",
-      "The alarm reports motion but does not identify who is approaching. Animals and passing vehicles can trigger alerts."
+      "Alarm informuje o ruchu, ale nie rozpoznaje, kto się zbliża, i nie wysyła powiadomienia na telefon.",
+      "The alarm reports motion but does not identify who is approaching and does not send a phone notification."
     ),
     faqs: [
-      { q: t("Czy alarm działa bez Wi-Fi?", "Does the alarm work without Wi-Fi?"), a: t("Takie zestawy zwykle komunikują się bezprzewodowo między czujnikiem a odbiornikiem. Sprawdź specyfikację modelu.", "Such sets usually communicate wirelessly between sensor and receiver. Check the model specifications.") },
-      { q: t("Czy czujnik zadziała na zwierzęta?", "Will the sensor trigger on animals?"), a: t("Może, dlatego warto ustawić go tak, aby ograniczyć wykrywanie małych zwierząt.", "It can, so position it to reduce detection of small animals.") },
+      { q: t("Czy w zestawie są baterie do czujnika?", "Are sensor batteries included?"), a: t("Nie. Oferta sklepu podaje, że baterie do czujnika nie są dołączone.", "No. The store listing states that sensor batteries are not included.") },
+      { q: t("Czy odbiornik wymaga Wi-Fi?", "Does the receiver need Wi-Fi?"), a: t("Odbiornik wtyka się do gniazdka i komunikuje się z czujnikiem bezprzewodowo.", "The receiver plugs into a socket and communicates wirelessly with the sensor.") },
     ],
     guides: ["five-minute-home-security-audit", "home-security-audit-checklist"],
   },
   "emergency-blanket-set": {
-    brand: "Swiss Safe",
-    title: t("Koc termiczny ratunkowy NRC Swiss Safe – zestaw awaryjny", "Swiss Safe Emergency Mylar Blankets – Thermal Blanket Set"),
+    brand: "Rhino Rescue",
+    title: t("Koce termiczne Rhino Rescue – zestaw 10 szt.", "Rhino Rescue Emergency Thermal Blankets – 10 Pack"),
     description: t(
-      "Koce termiczne NRC Swiss Safe do zestawu awaryjnego, samochodu i torby ewakuacyjnej. Sprawdź, jak folia termiczna pomaga ograniczyć utratę ciepła i jak jej używać.",
-      "Swiss Safe emergency Mylar blankets for emergency kits, cars and evacuation bags. See how a thermal blanket helps limit heat loss and how to use it."
+      "Zestaw 10 koców termicznych Rhino Rescue, około 1,6 × 2,1 m. Do apteczki, samochodu i torby ewakuacyjnej.",
+      "10-pack of Rhino Rescue emergency blankets, about 1.6 × 2.1 m. For a first aid kit, car and evacuation bag."
     ),
-    h1: t("Koce termiczne ratunkowe NRC Swiss Safe", "Swiss Safe emergency Mylar blankets"),
-    name: t("Koce termiczne NRC Swiss Safe", "Swiss Safe Emergency Mylar Blankets"),
+    h1: t("Koce termiczne ratunkowe Rhino Rescue – 10 szt.", "Rhino Rescue emergency thermal blankets – 10 pack"),
+    name: t("Koce termiczne Rhino Rescue (10 szt.)", "Rhino Rescue Emergency Blankets (10 Pack)"),
     imageAlt: t("Złożone koce termiczne ratunkowe w srebrnej folii", "Folded silver emergency thermal blankets"),
     summary: t(
-      "Koc termiczny, nazywany też folią NRC, to lekka folia, która odbija ciepło ciała. Zajmuje mało miejsca, dlatego warto mieć go w samochodzie, plecaku ewakuacyjnym i apteczce.",
-      "An emergency blanket, also called a space blanket, is a light foil sheet that reflects body heat. It takes little space, so it is worth keeping in the car, evacuation bag and first aid kit."
+      "Koc termiczny odbija ciepło ciała i chroni przed wiatrem oraz wilgocią. Zestaw 10 sztuk pozwala wyposażyć apteczkę, samochód i torbę ewakuacyjną. Wymiary to około 1,6 × 2,1 m, kolor srebrno-złoty.",
+      "An emergency blanket reflects body heat and helps shield from wind and moisture. The 10-pack can supply a first aid kit, car and evacuation bag. Size is about 1.6 × 2.1 m, silver-gold."
     ),
-    bestFor: t("Zestaw samochodowy, torbę ewakuacyjną, awarie ogrzewania i aktywności na zewnątrz.", "Car kits, evacuation bags, heating failures and outdoor activities."),
+    bestFor: t("Zestaw samochodowy, torbę ewakuacyjną i apteczkę.", "Car kits, evacuation bags and first aid kits."),
     howToUse: [
       t("Owiń osobę folią, zostawiając odkrytą twarz.", "Wrap the person in the blanket, leaving the face uncovered."),
       t("Odizoluj ją od zimnego podłoża.", "Insulate the person from the cold ground."),
-      t("Jeśli objawy wychłodzenia są poważne, wezwij pomoc pod numerem 112.", "If signs of hypothermia are serious, call emergency services."),
+      t("Jeśli objawy wychłodzenia są poważne, wezwij pomoc.", "If signs of hypothermia are serious, call for help."),
     ],
     limitations: t(
-      "Koc termiczny ogranicza utratę ciepła, ale nie zastępuje ciepłej odzieży i śpiwora przy długim przebywaniu na mrozie.",
-      "A thermal blanket limits heat loss but does not replace warm clothing and a sleeping bag during long exposure to cold."
+      "Koc ratunkowy jest jednorazowy lub do ograniczonego użytku i nie zastępuje śpiwora.",
+      "An emergency blanket is single-use or limited-use and does not replace a sleeping bag."
     ),
     faqs: [
-      { q: t("Którą stroną używać koca termicznego?", "Which side of a thermal blanket goes outside?"), a: t("Stosuj się do instrukcji producenta; najważniejsze jest dokładne owinięcie ciała.", "Follow the manufacturer's instructions; the most important thing is to wrap the body well.") },
-      { q: t("Czy koc można użyć ponownie?", "Can the blanket be reused?"), a: t("Cienka folia łatwo się rwie, więc po użyciu sprawdź jej stan.", "Thin foil tears easily, so check its condition after use.") },
+      { q: t("Ile koców jest w zestawie?", "How many blankets are in the pack?"), a: t("Oferta sklepu podaje 10 sztuk.", "The store listing states 10 pieces.") },
+      { q: t("Czy koc zastąpi śpiwór?", "Can the blanket replace a sleeping bag?"), a: t("Nie. Przy długim przebywaniu na mrozie potrzebna jest ciepła odzież i śpiwór.", "No. Long exposure to cold needs warm clothing and a sleeping bag.") },
     ],
     guides: ["winter-storm-power-outage-home-safety", "emergency-vehicle-kit-winter-guide"],
   },
   "solar-motion-light": {
     brand: "Security Mood",
-    title: t("Lampa solarna z czujnikiem ruchu na zewnątrz", "Solar Motion Sensor Light for Outdoors"),
+    title: t("Lampa solarna 234 LED z czujnikiem ruchu i pilotem, IP65", "234 LED Solar Motion Light with Remote, IP65"),
     description: t(
-      "Zewnętrzna lampa solarna z czujnikiem ruchu oświetla wejście, podjazd lub ogród po zmroku bez kabli. Sprawdź, gdzie ją zamontować i jak działa ładowanie słoneczne.",
-      "Outdoor solar motion sensor light illuminates an entrance, driveway or garden after dark without wiring. See where to mount it and how solar charging works."
+      "Lampa solarna 234 LED z osobnym panelem na kablu, czujnikiem ruchu, pilotem i obudową IP65. Sprawdź montaż przy wejściu lub podjeździe.",
+      "234 LED solar light with a separate cable panel, motion sensor, remote and IP65 housing. See placement at an entrance or driveway."
     ),
-    h1: t("Lampa solarna z czujnikiem ruchu", "Solar motion sensor light"),
-    name: t("Lampa solarna z czujnikiem ruchu", "Solar Motion Sensor Light"),
+    h1: t("Lampa solarna 234 LED z czujnikiem ruchu", "234 LED solar motion sensor light"),
+    name: t("Lampa solarna 234 LED", "234 LED Solar Motion Light"),
     imageAlt: t("Lampa solarna z czujnikiem ruchu zamontowana na ścianie zewnętrznej", "Solar motion sensor light mounted on an exterior wall"),
     summary: t(
-      "Lampa solarna z czujnikiem ruchu włącza się, gdy ktoś pojawi się w jej zasięgu. Oświetlenie wejścia i ciemnych miejsc wokół domu działa odstraszająco i ułatwia bezpieczne dojście do drzwi.",
-      "A solar motion sensor light switches on when someone enters its range. Lighting the entrance and dark areas around a home deters intruders and makes getting to the door safer."
+      "Lampa solarna z 234 diodami LED oświetla wejście, podjazd lub ogród bez podłączania do prądu. Osobny panel łączy się z lampą kablem. Czujnik ruchu i pilot pozwalają wybrać sposób świecenia. Obudowa ma klasę IP65.",
+      "A solar light with 234 LEDs illuminates an entrance, driveway or garden without mains wiring. A separate panel connects to the lamp with a cable. The motion sensor and remote let you choose the lighting mode. The housing is rated IP65."
     ),
-    bestFor: t("Wejścia do domu, podjazdy, garaże, ogrody i domki letniskowe.", "Entrances, driveways, garages, gardens and summer houses."),
+    bestFor: t("Wejścia, podjazdy, garaże i ogrody.", "Entrances, driveways, garages and gardens."),
     howToUse: [
-      t("Zamontuj lampę w miejscu nasłonecznionym, skierowaną na obserwowany obszar.", "Mount the light in a sunny spot, facing the area you want to cover."),
-      t("Ustaw czułość czujnika i czas świecenia.", "Adjust sensor sensitivity and lighting duration."),
-      t("Regularnie czyść panel solarny.", "Clean the solar panel regularly."),
+      t("Ustaw panel w nasłonecznionym miejscu, bez zacienienia.", "Place the panel in a sunny spot without shade."),
+      t("Skieruj lampę na obserwowany obszar.", "Point the lamp at the area you want to cover."),
+      t("Wybierz tryb czujnika ruchu albo słabsze świecenie od zmierzchu do świtu.", "Choose motion mode or the lower dusk-to-dawn light."),
     ],
     limitations: t(
-      "Zimą i w zacienionych miejscach panel ładuje się słabiej. Lampa nie zastępuje zamków ani alarmu.",
-      "In winter and shaded spots the panel charges less. The light does not replace locks or an alarm."
+      "Czas świecenia zależy od nasłonecznienia. Lampa nie zastępuje zamków ani alarmu.",
+      "Lighting time depends on daytime sun. The light does not replace locks or an alarm."
     ),
     faqs: [
-      { q: t("Czy lampa solarna wymaga podłączenia do prądu?", "Does a solar light need mains power?"), a: t("Nie, ładuje się z panelu solarnego.", "No, it charges from its solar panel.") },
-      { q: t("Czy najemca może zamontować lampę solarną?", "Can a renter install a solar light?"), a: t("Często tak, bo wiele modeli montuje się bez okablowania. Sprawdź sposób montażu i zasady wynajmu.", "Often yes, because many models mount without wiring. Check the mounting method and your rental rules.") },
+      { q: t("Czy panel jest wbudowany w lampę?", "Is the panel built into the lamp?"), a: t("Nie. Panel jest osobny i łączy się z lampą kablem.", "No. The panel is separate and connects to the lamp with a cable.") },
+      { q: t("Czy lampa wymaga prądu?", "Does the light need mains power?"), a: t("Nie, ładuje się z panelu solarnego.", "No, it charges from the solar panel.") },
     ],
     guides: ["best-home-security-upgrades-for-renters", "blackout-home-security-plan"],
   },
   "window-alarm-kit": {
-    brand: "GE",
-    title: t("Alarm na okno i drzwi GE – czujnik otwarcia, zestaw 2 szt.", "GE Window and Door Alarm – Opening Sensor, 2 Pack"),
+    brand: "KERUI",
+    title: t("Alarm na okno i drzwi KERUI 90 dB – zestaw 2 szt.", "KERUI 90 dB Window and Door Alarm – 2 Pack"),
     description: t(
-      "Alarm GE na okno i drzwi, zestaw 2 sztuk: czujnik otwarcia, który uruchamia głośny sygnał po otwarciu okna lub drzwi. Proste zabezpieczenie do mieszkania i wynajmu.",
-      "GE window and door alarm, 2 pack: an opening sensor that sounds a loud alert when a window or door opens. Simple security for apartments and rentals."
+      "Alarm KERUI na okno i drzwi, zestaw 2 sztuk, około 90 dB. Montaż na taśmę, baterie LR44 w zestawie. Do mieszkania, domu i wynajmu.",
+      "KERUI window and door alarm, 2 pack, about 90 dB. Tape mounting, LR44 batteries included. For apartments, homes and rentals."
     ),
-    h1: t("Alarm na okno i drzwi GE – czujnik otwarcia w zestawie 2 szt.", "GE window and door alarm – opening sensor, 2 pack"),
-    name: t("Alarm na okno i drzwi GE (2 szt.)", "GE Window and Door Alarm (2 Pack)"),
-    imageAlt: t("Alarm GE montowany na oknie lub drzwiach", "GE alarm mounted on a window or door"),
+    h1: t("Alarm na okno i drzwi KERUI 90 dB – zestaw 2 szt.", "KERUI 90 dB window and door alarm – 2 pack"),
+    name: t("Alarm na okno i drzwi KERUI 90 dB (2 szt.)", "KERUI 90 dB Window and Door Alarm (2 Pack)"),
+    imageAlt: t("Alarm KERUI montowany na oknie lub drzwiach", "KERUI alarm mounted on a window or door"),
     summary: t(
-      "Alarm na okno i drzwi składa się z dwóch części: po otwarciu okna lub drzwi rozdzielenie elementów uruchamia sygnał dźwiękowy. To tani sposób, aby dowiedzieć się o próbie wejścia.",
-      "A window and door alarm has two parts: when the window or door opens, the parts separate and trigger a sound. It is an inexpensive way to learn about an attempted entry."
+      "Alarm KERUI włącza sygnał około 90 dB, gdy drzwi lub okno zostaną otwarte i rozdzielą się dwie części czujnika magnetycznego. Zestaw 2 sztuk pozwala zabezpieczyć dwa skrzydła, np. drzwi wejściowe i okno. Montaż na taśmę nie wymaga wiercenia. Każdy alarm zasila 3 baterie LR44, dołączone do zestawu.",
+      "The KERUI alarm sounds about 90 dB when a door or window opens and the two magnetic sensor parts separate. The 2-pack can cover two openings, for example an entrance door and a window. Tape mounting needs no drilling. Each alarm uses 3 LR44 batteries, included."
     ),
-    bestFor: t("Mieszkania, wynajmowane lokale, drzwi balkonowe i okna na parterze.", "Apartments, rentals, balcony doors and ground-floor windows."),
+    bestFor: t("Mieszkania, wynajem, drzwi balkonowe i okna, w tym alarm do mieszkania bez wiercenia.", "Apartments, rentals, balcony doors and windows, including a no-drill apartment alarm."),
     howToUse: [
-      t("Przyklej obie części zgodnie z instrukcją na ramie i skrzydle.", "Attach both parts to the frame and sash as instructed."),
-      t("Włącz alarm i przetestuj go, otwierając okno.", "Arm the alarm and test it by opening the window."),
-      t("Wymieniaj baterie, gdy sygnał słabnie.", "Replace batteries when the sound weakens."),
+      t("Przyklej alarm na ramie, a magnes na skrzydle, tak aby przy zamknięciu elementy były obok siebie.", "Stick the alarm on the frame and the magnet on the sash so the parts sit together when closed."),
+      t("Włącz alarm i przetestuj go, otwierając okno lub drzwi.", "Arm the alarm and test it by opening the window or door."),
+      t("Wymieniaj baterie LR44, gdy sygnał słabnie.", "Replace the LR44 batteries when the sound weakens."),
     ],
     limitations: t(
-      "Alarm ostrzega dźwiękiem, ale nie blokuje otwarcia. Nie wysyła powiadomień na telefon, jeśli model tego nie obsługuje.",
-      "The alarm warns with sound but does not block opening. It does not send phone notifications unless the model supports it."
+      "Alarm ostrzega dźwiękiem około 90 dB, ale nie blokuje otwarcia i nie wysyła powiadomień na telefon.",
+      "The alarm warns with a sound of about 90 dB but does not block opening and does not send phone notifications."
     ),
     faqs: [
-      { q: t("Czy alarm na okno wymaga wiercenia?", "Does a window alarm require drilling?"), a: t("Zwykle nie, takie alarmy montuje się na taśmę lub klej, co jest wygodne dla najemców.", "Usually not; such alarms attach with tape or adhesive, which is convenient for renters.") },
-      { q: t("Czy alarm nadaje się na drzwi balkonowe?", "Can the alarm be used on balcony doors?"), a: t("Tak, można go zamontować na drzwiach balkonowych i tarasowych.", "Yes, it can be mounted on balcony and patio doors.") },
+      { q: t("Czy alarm na okno wymaga wiercenia?", "Does a window alarm require drilling?"), a: t("Nie. Alarm KERUI z oferty montuje się na taśmę, co jest wygodne dla najemców.", "No. The KERUI alarm in the store mounts with tape, which is convenient for renters.") },
+      { q: t("Jak głośny jest alarm KERUI?", "How loud is the KERUI alarm?"), a: t("Oferta sklepu podaje sygnał około 90 dB.", "The store listing states an alert of about 90 dB.") },
+      { q: t("Jakie baterie są w zestawie?", "Which batteries are included?"), a: t("3 baterie LR44 na każdy alarm.", "3 LR44 batteries per alarm.") },
     ],
     guides: ["best-window-alarm-kit-for-apartments", "home-security-audit-checklist", "best-home-security-upgrades-for-renters"],
   },
   "door-wedge-alarm": {
-    brand: "SABRE",
-    title: t("Alarm do drzwi z klinem SABRE 120 dB – blokada pod drzwi", "SABRE 120 dB Door Wedge Alarm – Door Stop Alarm"),
+    brand: "Security Mood",
+    title: t("Alarm do drzwi z klinem 125 dB – zestaw 2 szt.", "125 dB Door Wedge Alarm – 2 Pack"),
     description: t(
-      "Alarm SABRE w kształcie klina pod drzwi, 120 dB: blokuje drzwi od wewnątrz i uruchamia syrenę przy próbie otwarcia. Przydatny w hotelu, akademiku i wynajmie.",
-      "SABRE door wedge alarm, 120 dB: blocks a door from inside and sounds a siren if someone tries to open it. Useful in hotels, dorms and rentals."
+      "Klin alarmowy około 125 dB, zestaw 2 sztuk, z regulacją czułości. Bez montażu, do domu, hotelu i wynajmu.",
+      "Door wedge alarm of about 125 dB, 2 pack, with sensitivity adjustment. No installation, for home, hotel and rentals."
     ),
-    h1: t("Alarm do drzwi z klinem SABRE 120 dB", "SABRE 120 dB door wedge alarm"),
-    name: t("Alarm do drzwi z klinem SABRE", "SABRE Door Wedge Alarm"),
+    h1: t("Alarm do drzwi z klinem 125 dB – zestaw 2 szt.", "125 dB door wedge alarm – 2 pack"),
+    name: t("Alarm do drzwi z klinem 125 dB (2 szt.)", "125 dB Door Wedge Alarm (2 Pack)"),
     imageAlt: t("Alarm w kształcie klina wsunięty pod drzwi", "Wedge-shaped alarm placed under a door"),
     summary: t(
-      "Alarm z klinem wsuwa się pod drzwi od wewnątrz. Klin utrudnia otwarcie drzwi, a nacisk na urządzenie uruchamia głośną syrenę. Nie wymaga montażu, więc łatwo zabrać go w podróż.",
-      "A wedge alarm slides under a door from the inside. The wedge makes opening harder, and pressure on the device triggers a loud siren. It needs no installation, so it is easy to take travelling."
+      "Klin wsuwa się pod drzwi od wewnątrz. Gdy ktoś próbuje otworzyć drzwi, klin zostaje dociśnięty i włącza sygnał około 125 dB. Zestaw 2 sztuk ma włącznik i regulację czułości. Wymiary jednego klina to około 12,5 × 4,5 × 4 cm.",
+      "The wedge slides under a door from the inside. If someone tries to open the door, the wedge is pressed and sounds an alert of about 125 dB. The 2-pack has an on/off switch and sensitivity adjustment. Each wedge is about 12.5 × 4.5 × 4 cm."
     ),
-    bestFor: t("Pokoje hotelowe, akademiki, wynajem krótkoterminowy i sypialnie.", "Hotel rooms, dorms, short-term rentals and bedrooms."),
+    bestFor: t("Drzwi wejściowe, pokój, hotel i wynajem, gdy drzwi otwierają się do wewnątrz.", "Entrance doors, bedrooms, hotels and rentals when the door opens inward."),
     howToUse: [
       t("Wsuń klin pod zamknięte drzwi od wewnątrz.", "Slide the wedge under the closed door from the inside."),
-      t("Włącz alarm zgodnie z instrukcją.", "Switch the alarm on as instructed."),
-      t("Wyjmij klin przed wyjściem.", "Remove the wedge before leaving."),
+      t("Włącz alarm i ustaw czułość.", "Switch the alarm on and set the sensitivity."),
+      t("Wyjmij klin przed wyjściem i nie zastawiaj drogi ewakuacji.", "Remove the wedge before leaving and never block an escape route."),
     ],
     limitations: t(
-      "Działa tylko od wewnątrz i najlepiej na drzwiach otwieranych do środka. Skuteczność zależy od szczeliny pod drzwiami i rodzaju podłogi.",
-      "It works only from the inside and best on inward-opening doors. Effectiveness depends on the gap under the door and the floor type."
+      "Klin działa najlepiej na równej podłodze i przy drzwiach otwieranych do wewnątrz. Nie zastępuje zamka.",
+      "The wedge works best on a level floor and inward-opening doors. It does not replace a lock."
     ),
     faqs: [
-      { q: t("Czy alarm z klinem nadaje się do hotelu?", "Is a wedge alarm suitable for hotels?"), a: t("Tak, nie wymaga montażu i można go szybko ustawić po wejściu do pokoju.", "Yes, it needs no installation and can be set quickly after entering the room.") },
-      { q: t("Czy klin pasuje do każdych drzwi?", "Does the wedge fit every door?"), a: t("Nie zawsze. Przy dużej szczelinie pod drzwiami klin może nie działać prawidłowo.", "Not always. With a large gap under the door, the wedge may not work properly.") },
+      { q: t("Ile klinów jest w zestawie?", "How many wedges are in the pack?"), a: t("Oferta sklepu podaje 2 sztuki.", "The store listing states 2 pieces.") },
+      { q: t("Jak głośny jest alarm z klinem?", "How loud is the wedge alarm?"), a: t("Oferta podaje około 125 dB.", "The listing states about 125 dB.") },
     ],
     guides: ["hotel-room-security-checklist", "apartment-door-security-renters"],
   },
   "hidden-camera-detector": {
-    brand: "Security Mood",
-    title: t("Detektor ukrytych kamer – wykrywacz RF do hotelu", "Hidden Camera Detector – RF Bug & Camera Finder for Hotels"),
+    brand: "Baseus",
+    title: t("Detektor ukrytych kamer Baseus – soczewka, IR i latarka", "Baseus Hidden Camera Detector – Lens, IR & Flashlight"),
     description: t(
-      "Detektor ukrytych kamer z wykrywaniem sygnału RF i wyszukiwaniem obiektywów. Sprawdź, jak krok po kroku sprawdzić pokój hotelowy lub wynajem i jakie są ograniczenia wykrywacza.",
-      "Hidden camera detector with RF signal detection and lens finding. See how to check a hotel room or rental step by step and what a detector cannot do."
+      "Detektor Baseus z filtrem optycznym, detekcją podczerwieni, latarką LED i alarmem wibracyjnym na klamkę. To detektor optyczny, nie wykrywacz RF.",
+      "Baseus detector with optical filter, infrared detection, LED flashlight and handle vibration alarm. An optical detector, not an RF finder."
     ),
-    h1: t("Detektor ukrytych kamer i podsłuchów RF", "Hidden camera and RF bug detector"),
-    name: t("Detektor ukrytych kamer", "Hidden Camera Detector"),
+    h1: t("Detektor ukrytych kamer Baseus", "Baseus hidden camera detector"),
+    name: t("Detektor ukrytych kamer Baseus", "Baseus Hidden Camera Detector"),
     imageAlt: t("Detektor ukrytych kamer używany do sprawdzenia pokoju", "Hidden camera detector used to check a room"),
     summary: t(
-      "Detektor ukrytych kamer pomaga znaleźć podejrzane obiektywy i urządzenia nadające sygnał radiowy w hotelu lub wynajmowanym mieszkaniu. Najlepsze efekty daje połączenie wykrywacza z dokładnym obejrzeniem pomieszczenia i sprawdzeniem światłem latarki.",
-      "A hidden camera detector helps find suspicious lenses and devices transmitting radio signals in a hotel or rental. It works best combined with a careful look around the room and a flashlight check."
+      "Detektor Baseus pomaga sprawdzić pokój hotelowy, wynajem lub przebieralnię. Filtr optyczny ułatwia zauważenie odbicia obiektywu, a czujnik podczerwieni pomaga wykryć kamery z diodami IR. Można go też zawiesić na klamce jako prosty alarm wibracyjny. To nie jest wykrywacz sygnału radiowego RF.",
+      "The Baseus detector helps check a hotel room, rental or changing room. The optical filter makes lens reflections easier to spot, and the infrared sensor helps find cameras with IR LEDs. It can also hang on a door handle as a simple vibration alarm. It is not an RF radio-signal finder."
     ),
-    bestFor: t("Pokoje hotelowe, apartamenty na wynajem krótkoterminowy i przebieralnie.", "Hotel rooms, short-term rentals and changing rooms."),
+    bestFor: t("Pokoje hotelowe, wynajem krótkoterminowy i przebieralnie.", "Hotel rooms, short-term rentals and changing rooms."),
     howToUse: [
-      t("Zgaś światło i obejrzyj pokój, szukając nietypowych przedmiotów skierowanych na łóżko lub łazienkę.", "Turn off the lights and look around for unusual objects pointed at the bed or bathroom."),
-      t("Użyj trybu wykrywania obiektywów, oświetlając podejrzane miejsca.", "Use the lens-finding mode while illuminating suspicious spots."),
-      t("Sprawdź pomieszczenie wykrywaczem RF, pamiętając, że routery i telefony też nadają sygnał.", "Scan the room with the RF detector, remembering that routers and phones also emit signals."),
+      t("Przyciemnij pokój i powoli przesuwaj detektor, patrząc przez filtr.", "Dim the room and slowly move the detector while looking through the filter."),
+      t("Obejrzyj czujniki dymu, ładowarki i gniazdka także wzrokiem.", "Also inspect smoke detectors, chargers and sockets by eye."),
+      t("W razie potrzeby zawieś detektor na klamce jako alarm wibracyjny.", "If needed, hang the detector on a door handle as a vibration alarm."),
     ],
     limitations: t(
-      "Żaden wykrywacz nie daje stuprocentowej pewności. Kamery bez transmisji bezprzewodowej nie zostaną wykryte przez tryb RF.",
-      "No detector gives complete certainty. Cameras that do not transmit wirelessly will not be found by RF mode."
+      "Żaden detektor nie daje stuprocentowej pewności. Ten model nie wykrywa sygnału RF.",
+      "No detector gives complete certainty. This model does not detect RF signals."
     ),
     faqs: [
-      { q: t("Jak wykryć ukrytą kamerę w hotelu?", "How do I find a hidden camera in a hotel?"), a: t("Obejrzyj czujniki dymu, ładowarki, zegary i inne przedmioty, poszukaj odblasku obiektywu latarką i użyj detektora. W razie znalezienia kamery zgłoś to obsłudze i policji.", "Inspect smoke detectors, chargers, clocks and other objects, look for lens reflections with a flashlight and use a detector. If you find a camera, report it to staff and the police.") },
-      { q: t("Czy telefon wykryje ukrytą kamerę?", "Can a phone detect a hidden camera?"), a: t("Aplikacje mają ograniczone możliwości. Latarka w telefonie może pomóc zauważyć odblask obiektywu.", "Apps have limited abilities. A phone flashlight can help spot a lens reflection.") },
+      { q: t("Czy detektor Baseus wykrywa sygnał RF?", "Does the Baseus detector find RF signals?"), a: t("Nie. Oferta opisuje detektor optyczny z filtrem, podczerwienią i latarką.", "No. The listing describes an optical detector with a filter, infrared sensor and flashlight.") },
+      { q: t("Jak wykryć ukrytą kamerę w hotelu?", "How do I find a hidden camera in a hotel?"), a: t("Obejrzyj pomieszczenie, poszukaj odblasku obiektywu i użyj detektora. W razie znalezienia kamery zgłoś to obsłudze i policji.", "Inspect the room, look for a lens reflection and use the detector. If you find a camera, report it to staff and the police.") },
     ],
     guides: ["how-to-use-a-hidden-camera-detector", "hotel-room-security-checklist"],
   },
   "rfid-passport-wallet": {
-    brand: "Security Mood",
-    title: t("Etui na paszport RFID – portfel podróżny na dokumenty", "RFID Passport Holder – Travel Wallet for Documents & Cards"),
+    brand: "HOMEFISH",
+    title: t("Etui na paszport RFID HOMEFISH – portfel podróżny", "HOMEFISH RFID Passport Holder – Travel Wallet"),
     description: t(
-      "Etui podróżne na paszport z ochroną RFID, miejsce na karty, gotówkę i dokumenty. Sprawdź, jak zorganizować dokumenty w podróży i kiedy ochrona RFID ma znaczenie.",
-      "RFID passport travel holder with space for cards, cash and documents. See how to organise travel documents and when RFID protection matters."
+      "Etui HOMEFISH na paszport z ochroną RFID, kieszeniami na karty i zamknięciem na gumkę. Sprawdź, jak zorganizować dokumenty w podróży.",
+      "HOMEFISH RFID passport holder with card slots and elastic closure. See how to organise travel documents."
     ),
-    h1: t("Etui na paszport RFID – portfel podróżny", "RFID passport holder – travel wallet"),
-    name: t("Etui na paszport RFID", "RFID Passport Holder"),
+    h1: t("Etui na paszport RFID HOMEFISH", "HOMEFISH RFID passport holder"),
+    name: t("Etui na paszport RFID HOMEFISH", "HOMEFISH RFID Passport Holder"),
     imageAlt: t("Etui podróżne obok paszportu i karty pokładowej", "Travel wallet beside a passport and boarding pass"),
     summary: t(
-      "Etui na paszport porządkuje paszport, karty pokładowe, karty płatnicze i gotówkę w jednym miejscu. Warstwa RFID ogranicza ryzyko odczytu dokumentów z chipem przez osoby postronne.",
-      "A passport holder keeps your passport, boarding passes, payment cards and cash in one place. The RFID layer reduces the risk of strangers reading chip-enabled documents."
+      "Etui HOMEFISH mieści paszport, karty i drobne dokumenty. Warstwa RFID ogranicza odczyt kart zbliżeniowych. Materiał to ekoskóra PU, kolor szary w wariancie BlackA, zamknięcie na gumkę.",
+      "The HOMEFISH holder keeps a passport, cards and small documents together. The RFID layer limits reading of contactless cards. The material is PU leather, grey in the BlackA variant, with an elastic closure."
     ),
     bestFor: t("Lotniska, podróże zagraniczne i wyjazdy służbowe.", "Airports, international travel and business trips."),
     howToUse: [
-      t("Trzymaj paszport i kartę pokładową w osobnych przegródkach.", "Keep your passport and boarding pass in separate slots."),
-      t("Zapasową kartę płatniczą przechowuj oddzielnie od głównej.", "Keep a backup payment card separate from your main one."),
+      t("Włóż paszport do głównej przegrody, a karty do kieszeni.", "Put the passport in the main sleeve and cards in the slots."),
+      t("Zamknij etui gumką, aby nie otworzyło się w torbie.", "Close the holder with the elastic so it does not open in a bag."),
       t("Noś etui w zamkniętej torbie lub wewnętrznej kieszeni.", "Carry the holder in a closed bag or inside pocket."),
     ],
     limitations: t(
@@ -861,8 +861,8 @@ export const productSeo: Record<string, ProductSeoEntry> = {
       "The holder does not protect against theft of the whole bag. RFID protection does not guard against online fraud."
     ),
     faqs: [
-      { q: t("Czy paszport ma chip RFID?", "Does a passport have an RFID chip?"), a: t("Wiele współczesnych paszportów ma chip zbliżeniowy. Etui RFID ogranicza możliwość jego odczytu z zewnątrz.", "Many modern passports have a contactless chip. An RFID holder limits the possibility of reading it from outside.") },
-      { q: t("Czy etui zmieści kilka paszportów?", "Can the holder fit several passports?"), a: t("To zależy od modelu. Sprawdź wymiary w ofercie sprzedawcy.", "It depends on the model. Check the dimensions in the seller's listing.") },
+      { q: t("Czy etui ma ochronę RFID?", "Does the holder have RFID protection?"), a: t("Tak, oferta sklepu podaje ochronę RFID.", "Yes, the store listing states RFID protection.") },
+      { q: t("Z czego jest wykonane etui?", "What is the holder made of?"), a: t("Z ekoskóry PU.", "PU leather.") },
     ],
     guides: ["rfid-passport-wallet-travel-checklist", "travel-privacy-kit"],
   },

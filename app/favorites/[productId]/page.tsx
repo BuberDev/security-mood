@@ -14,7 +14,8 @@ import { ProductDetailsSection } from "@/components/product-page/product-details
 import { ShopProductSales } from "@/components/shop/shop-product-sales";
 import { T } from "@/components/translated-text";
 import { getAffiliateRoute } from "@/lib/affiliate";
-import { getCommerceCtaLabel, getStoreOfferJsonLd, isShopifyCommerceUrl } from "@/lib/commerce";
+import { getCommerceCtaLabel, isShopifyCommerceUrl } from "@/lib/commerce";
+import { getProductOfferJsonLd } from "@/lib/product-offer";
 import { getRequestLocale } from "@/lib/i18n/request";
 import { localizePathname } from "@/lib/i18n/path";
 import { buildPageMetadata } from "@/lib/page-metadata";
@@ -130,7 +131,7 @@ export default async function ProductPage({ params }: ProductPageProps) {
   // Products sold in the Security Mood store carry an Offer pointing at the store
   // product page. Amazon affiliate products keep no Offer: their price and
   // availability belong to third-party sellers.
-  const storeOffer = getStoreOfferJsonLd(product.id);
+  const storeOffer = getProductOfferJsonLd(product.id, pageUrl);
 
   const productJsonLd = {
     "@context": "https://schema.org",

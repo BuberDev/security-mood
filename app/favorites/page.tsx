@@ -14,6 +14,8 @@ import { getRequestLocale } from "@/lib/i18n/request";
 
 import { breadcrumbLabels, generateBreadcrumbsJsonLd, localizedAbsoluteUrl, toAbsoluteUrl, toJsonLd } from "@/lib/seo";
 import { getCategoryById, getFavoritesCollections, siteMeta } from "@/lib/site-data";
+import { shopCategories } from "@/lib/shop-categories";
+import { LocalizedLink } from "@/components/localized-link";
 
 export async function generateMetadata(): Promise<Metadata> {
   const locale = await getRequestLocale();
@@ -112,6 +114,46 @@ export default async function FavoritesPage() {
             description="Window and door alarms, door security bars, personal alarms, anti-theft backpacks, Faraday bags, RFID wallets, emergency radios and power stations, grouped by use."
             as="h1"
           />
+
+          <div className="mt-8 max-w-3xl space-y-4 text-base leading-relaxed text-text-secondary">
+            {locale === "pl" ? (
+              <>
+                <p>
+                  Ta strona zbiera produkty Security Mood do ochrony domu i bezpieczeństwa osobistego. Znajdziesz tu alarm na okno i drzwi KERUI 90 dB, blokadę drzwi, alarm osobisty 130 dB, przenośny sejf z linką oraz detektor ukrytych kamer Baseus.
+                </p>
+                <p>
+                  Każda karta prowadzi do strony produktu z opisem, ograniczeniami i ceną ze sklepu, jeśli produkt jest w ofercie Security Mood. Kategorie zakupowe pomagają porównać alarmy, zamki, kamery i sejfy bez przechodzenia od razu do sprzedawcy.
+                </p>
+              </>
+            ) : (
+              <>
+                <p>
+                  This page lists Security Mood products for home security and personal safety. You will find the KERUI 90 dB window and door alarm, a door barricade, a 130 dB personal alarm, a portable safe with cable and the Baseus hidden camera detector.
+                </p>
+                <p>
+                  Each card opens a product page with usage notes, limitations and the store price when the item is sold by Security Mood. Buying categories help you compare alarms, locks, cameras and safes before you leave for the seller.
+                </p>
+              </>
+            )}
+          </div>
+
+          <div className="mt-8 flex flex-wrap gap-3">
+            {shopCategories.map((category) => (
+              <LocalizedLink
+                key={category.id}
+                href={`/categories/${category.id}`}
+                className="rounded-full border border-white/15 px-4 py-2 text-sm text-text-primary hover:border-accent-gold hover:text-accent-gold"
+              >
+                {category.h1[locale]}
+              </LocalizedLink>
+            ))}
+            <LocalizedLink
+              href="/favorites/window-alarm-kit"
+              className="rounded-full border border-accent-gold/40 px-4 py-2 text-sm text-accent-gold hover:text-text-primary"
+            >
+              {locale === "pl" ? "Alarm na okno i drzwi KERUI" : "KERUI window and door alarm"}
+            </LocalizedLink>
+          </div>
 
           <div className="mt-8 flex flex-wrap gap-4">
             <CTAButton href="/landing" label="Shop by Need" variant="secondary" />

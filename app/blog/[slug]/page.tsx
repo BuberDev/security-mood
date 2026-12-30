@@ -5,6 +5,7 @@ import { notFound } from "next/navigation";
 import { ArrowRight, ExternalLink, Flame, Layers3, Star } from "lucide-react";
 
 import { ArticleCard } from "@/components/article-card";
+import { RelatedCommerceBlock } from "@/components/related-commerce-block";
 import { Container } from "@/components/container";
 import { CTAButton } from "@/components/cta-button";
 import { InlineCtaPanel } from "@/components/inline-cta-panel";
@@ -432,6 +433,13 @@ export default async function ArticlePage({ params }: ArticlePageProps) {
               {article.sections.length % 2 !== 0 ? (
                 <ArticleProductBlock productId={article.sections[article.sections.length - 1].productId} />
               ) : null}
+
+              <RelatedCommerceBlock
+                locale={locale}
+                categoryId={article.categoryId}
+                productIds={article.sections.map((section) => section.productId)}
+                slug={article.slug}
+              />
             </article>
 
             <aside className="hidden lg:block lg:sticky lg:top-28">

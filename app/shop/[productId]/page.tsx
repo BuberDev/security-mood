@@ -9,12 +9,13 @@ import { buildPageMetadata } from "@/lib/page-metadata";
 import { shopPageSeo } from "@/lib/product-seo";
 import { breadcrumbLabels, generateBreadcrumbsJsonLd, toAbsoluteUrl, toJsonLd } from "@/lib/seo";
 import { getCatalogShopProducts, getShopProductById } from "@/lib/shop-data";
-import { getStoreOfferJsonLd } from "@/lib/commerce";
+import { getProductOfferJsonLd } from "@/lib/product-offer";
+import { getShopCanonicalPath } from "@/lib/shop-canonical";
 
 type Props = { params: Promise<{ productId: string }> };
 
 export async function generateStaticParams() {
-  return getCatalogShopProducts().map((p) => ({ productId: p.id }));
+  return [];
 }
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
@@ -41,6 +42,11 @@ export default async function ShopProductPage({ params }: Props) {
   if (!product) notFound();
 
   const locale = await getRequestLocale();
+  const canonicalPath = getShopCanonicalPath(productId);
+
+  if (canonicalPath) {
+    permanentRedirect(localizePathname(canonicalPath, locale));
+  }
 
   // Canonical page for these lives at /favorites/[productId] instead.
   if (product.hideFromShopCatalog) {
@@ -69,7 +75,7 @@ export default async function ShopProductPage({ params }: Props) {
     url: pageUrl,
     inLanguage: locale,
     ...(seo && seo.brand !== "Security Mood" ? { brand: { "@type": "Brand", name: seo.brand } } : {}),
-    ...(getStoreOfferJsonLd(product.id) ? { offers: getStoreOfferJsonLd(product.id) } : {}),
+    ...(getProductOfferJsonLd(product.id, pageUrl) ? { offers: getProductOfferJsonLd(product.id, pageUrl) } : {}),
   };
 
   const faqJsonLd =

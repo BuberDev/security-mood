@@ -5,7 +5,7 @@ import { localizePathname } from "@/lib/i18n/path";
 import { articles, getLandingPages, products } from "@/lib/site-data";
 import { SITE_URL } from "@/lib/site";
 import { getEditorialArticles } from "@/lib/editorial-articles";
-import { getCatalogShopProducts } from "@/lib/shop-data";
+import { shopCategories } from "@/lib/shop-categories";
 
 function localizedEntry(
   pathname: string,
@@ -37,6 +37,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...localizedEntry("/blog", now, "daily", 0.9),
     ...localizedEntry("/favorites", now, "weekly", 0.8),
     ...localizedEntry("/shop", now, "weekly", 0.7),
+    ...localizedEntry("/categories", now, "weekly", 0.84),
     ...localizedEntry("/landing", now, "weekly", 0.78),
     ...localizedEntry("/about", now, "monthly", 0.5),
   ];
@@ -53,8 +54,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     localizedEntry(`/favorites/${product.id}`, now, "weekly", 0.72)
   );
 
-  const shopRoutes = getCatalogShopProducts().flatMap((product) =>
-    localizedEntry(`/shop/${product.id}`, now, "weekly", 0.66)
+  const categoryRoutes = shopCategories.flatMap((category) =>
+    localizedEntry(`/categories/${category.id}`, now, "weekly", 0.83)
   );
 
   const landingRoutes = getLandingPages().flatMap((page) =>
@@ -66,7 +67,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...editorialArticleRoutes,
     ...articleRoutes,
     ...productRoutes,
-    ...shopRoutes,
+    ...categoryRoutes,
     ...landingRoutes,
   ];
 }

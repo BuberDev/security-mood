@@ -111,6 +111,9 @@ function HoverFooter() {
       title: "Shop & Support",
       links: [
         { label: "Amazon Favorites", href: "/favorites" },
+        { label: "Categories", href: "/categories" },
+        { label: "Window and door alarms", href: "/categories/window-and-door-alarms" },
+        { label: "Door locks and barricades", href: "/categories/door-locks-and-barricades" },
         { label: "Latest Articles", href: "/blog" },
         { label: "Newsletter", href: "#footer-newsletter", pulse: true },
         { label: "About us", href: "/about" },

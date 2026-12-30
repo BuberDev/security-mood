@@ -3,6 +3,7 @@ import Image from "next/image";
 import { CheckCircle2, ExternalLink, ShieldCheck } from "lucide-react";
 
 import { Container } from "@/components/container";
+import { RelatedCommerceBlock } from "@/components/related-commerce-block";
 import { LocalizedLink } from "@/components/localized-link";
 import { Section } from "@/components/section";
 import { Badge } from "@/components/ui/badge";
@@ -203,6 +204,13 @@ export function EditorialArticleView({ article, locale }: EditorialArticleViewPr
                 );
               })}
             </div>
+
+            <RelatedCommerceBlock
+              locale={locale}
+              categoryId={article.categoryId}
+              productIds={article.productIds}
+              slug={article.slug}
+            />
 
             <aside className="mt-16 rounded-3xl border border-white/10 bg-white/[0.02] p-6 md:p-8">
               <h2 className="font-heading text-3xl">{locale === "pl" ? "Powiązane przewodniki i produkty" : "Related guides and products"}</h2>

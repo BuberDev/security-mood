@@ -8,6 +8,7 @@ import type { Locale } from "@/lib/i18n/config";
 import type { ProductSeoEntry } from "@/lib/product-seo";
 import { articles, getCategoryById, landingPages, products, type CategoryId } from "@/lib/site-data";
 import { getProductSeo } from "@/lib/product-seo";
+import { getShopCategoriesForProduct } from "@/lib/shop-categories";
 import { translateText } from "@/lib/i18n/messages";
 
 type Props = {
@@ -96,6 +97,15 @@ export function ProductDetailsSection({ productId, seo, locale, categoryId }: Pr
               <LocalizedLink href="/favorites" className="mt-4 inline-flex text-sm font-semibold text-accent-gold hover:text-text-primary">
                 {pl ? "Wszystkie produkty →" : "All products →"}
               </LocalizedLink>
+              {getShopCategoriesForProduct(productId).map((shopCategory) => (
+                <LocalizedLink
+                  key={shopCategory.id}
+                  href={`/categories/${shopCategory.id}`}
+                  className="mt-2 block text-sm text-accent-gold hover:text-text-primary"
+                >
+                  {shopCategory.h1[locale]} →
+                </LocalizedLink>
+              ))}
             </div>
           </aside>
         </div>

@@ -9,6 +9,13 @@ const DUPLICATE_LANDING_REDIRECTS: Array<[string, string]> = [
   ["blackout-home-security-plan", "power-outage-readiness"],
 ];
 
+const DUPLICATE_SHOP_REDIRECTS: Array<[string, string]> = [
+  ["tactical-blackout-flashlight", "/favorites/tactical-flashlight"],
+  ["emp-shield-radio", "/favorites/solar-emergency-radio"],
+  ["door-barricade-lock", "/favorites/door-security-bar"],
+  ["shelter-in-place-bundle", "/landing/shelter-in-place-kit"],
+];
+
 const nextConfig: NextConfig = {
   images: {
     remotePatterns: [
@@ -23,18 +30,32 @@ const nextConfig: NextConfig = {
     ],
   },
   async redirects() {
-    return DUPLICATE_LANDING_REDIRECTS.flatMap(([from, to]) => [
-      {
-        source: "/:locale(en|pl)/landing/" + from,
-        destination: "/:locale/landing/" + to,
-        permanent: true,
-      },
-      {
-        source: "/landing/" + from,
-        destination: "/en/landing/" + to,
-        permanent: true,
-      },
-    ]);
+    return [
+      ...DUPLICATE_LANDING_REDIRECTS.flatMap(([from, to]) => [
+        {
+          source: "/:locale(en|pl)/landing/" + from,
+          destination: "/:locale/landing/" + to,
+          permanent: true,
+        },
+        {
+          source: "/landing/" + from,
+          destination: "/en/landing/" + to,
+          permanent: true,
+        },
+      ]),
+      ...DUPLICATE_SHOP_REDIRECTS.flatMap(([from, to]) => [
+        {
+          source: "/:locale(en|pl)/shop/" + from,
+          destination: "/:locale" + to,
+          statusCode: 301 as const,
+        },
+        {
+          source: "/shop/" + from,
+          destination: "/en" + to,
+          statusCode: 301 as const,
+        },
+      ]),
+    ];
   },
   turbopack: {
     root: path.join(__dirname),

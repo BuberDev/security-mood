@@ -21,11 +21,10 @@ type PageMetadataInput = {
   noIndex?: boolean;
 };
 
-/** Appends the brand only when the result stays within a sensible SERP length. */
+/** Appends the brand suffix on every page title that does not already include it. */
 export function withBrand(title: string) {
   if (title.includes("Security Mood")) return title;
-  const full = title + BRAND_SUFFIX;
-  return full.length <= 65 ? full : title;
+  return title + BRAND_SUFFIX;
 }
 
 export function buildPageMetadata({

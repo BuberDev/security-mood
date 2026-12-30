@@ -346,10 +346,10 @@ export const categories: Category[] = [
 export const products: Product[] = [
   {
     id: "biometric-smart-lock",
-    name: "Fortress™ Biometric Smart Lock",
+    name: "Tuya Biometric Smart Lock with Handle",
     categoryId: "home-security",
-    benefit: "Fingertip security with military-grade precision.",
-    description: "A biometric smart lock for your front door, combining a fast fingerprint reader, app-based lock control, and a zinc-alloy body built to military-grade standards.",
+    benefit: "Fingerprint, code, card and app access on a handle lock.",
+    description: "A Tuya electronic handle lock that opens with a fingerprint, keypad code, card, app or mechanical key. The handle can be set for left- or right-opening doors.",
     trustSignal: "Top rated",
     image: "/images/products/biometric_lock.png",
     imageAlt: "Biometric Smart Lock installed on a premium wooden door",
@@ -358,22 +358,22 @@ export const products: Product[] = [
   },
   {
     id: "mini-spy-camera-4k",
-    name: "InvisiGuard™ 4K Mini Camera",
+    name: "1080p Wi-Fi Mini Camera with Magnetic Mount",
     categoryId: "home-security",
-    benefit: "See everything. Invisible protection, 24/7.",
-    description: "An ultra-compact 4K camera with motion detection and night mode that streams live to your phone. Built for discreet monitoring of pets, deliveries, or a spare room.",
+    benefit: "Live 1080p view on your phone, with motion alerts and night mode.",
+    description: "A compact Wi-Fi mini camera with 1080p video, motion detection, night mode and a magnetic mount. Use it in your own home to check on pets, deliveries or a spare room.",
     trustSignal: "Popular",
     image: "/images/products/mini_camera.png",
-    imageAlt: "Tiny 4k mini security camera on a dark surface",
+    imageAlt: "Small Wi-Fi mini camera placed on a dark surface",
     amazonUrl: getShopifyProductUrl("mini-spy-camera-4k"),
     price: 119.99, // PLN, Security Mood store price
   },
   {
     id: "anti-theft-smart-backpack",
-    name: "UrbanSafe™ Anti-Theft Smart Backpack",
+    name: "FENRUIEN Anti-Theft Laptop Backpack",
     categoryId: "personal-safety",
-    benefit: "Your mobile safe for modern travel.",
-    description: "Designed for modern nomads: hidden zippers, an RFID-blocking card pocket, a USB charging port, and cut-resistant material to protect your gear on every trip.",
+    benefit: "Hidden pocket, TSA combination lock and USB pass-through for travel.",
+    description: "FENRUIEN Upgrade backpack for a laptop up to 15.6 inches, with a hidden rear pocket, TSA combination lock, USB port and a luggage strap.",
     trustSignal: "Editor favorite",
     image: "/images/products/anti_theft_backpack.png",
     imageAlt: "Person wearing modern tactical black anti-theft smart backpack",
@@ -396,15 +396,15 @@ export const products: Product[] = [
   },
   {
     id: "personal-safety-alarm",
-    name: "Birdie Personal Safety Alarm",
+    name: "130 dB Personal Safety Alarm with LED Light",
     categoryId: "personal-safety",
-    benefit: "Instant deterrent with 130dB siren and strobe light.",
+    benefit: "About 130 dB alert and a built-in LED flashlight on a keychain.",
     description:
-      "A compact, stylish alarm that helps detour potential threats and draw attention in emergency situations.",
+      "A penguin-shaped personal alarm that sounds about 130 dB when the pin is pulled. It includes an LED flashlight, ring and lanyard.",
     trustSignal: "Popular",
     image:
       "/Birdie–The Original_Personal_Safety_Alarm.png",
-    imageAlt: "Personal safety alarm in charcoal grey",
+    imageAlt: "Grey personal safety alarm with keychain and LED light",
     amazonUrl: getShopifyProductUrl("personal-safety-alarm"),
     price: 69.99, // PLN, Security Mood store price
   },
@@ -424,14 +424,14 @@ export const products: Product[] = [
   },
   {
     id: "solar-emergency-radio",
-    name: "NOAA Emergency 5-Way Powered Weather Radio",
+    name: "5000 mAh Emergency Radio with Crank, Solar Panel and Display",
     categoryId: "emergency-prep",
     benefit: "Critical communication and power during grid failures.",
     description:
-      "A 5000mAh monster with 5-way power (Solar, Crank, USB, AAA, Internal), AM/FM/Shortwave, and a built-in LED flashlight.",
+      "A 5000 mAh emergency radio with crank, solar and USB charging, AM/FM/NOAA bands, a digital display and an LED flashlight.",
     trustSignal: "Top rated",
     image: "/radio_survival.png",
-    imageAlt: "Orange NOAA survival radio with solar panel and hand crank",
+    imageAlt: "Orange emergency radio with solar panel and hand crank",
     amazonUrl: getShopifyProductUrl("solar-emergency-radio"),
     price: 249.99, // PLN, Security Mood store price
   },
@@ -502,14 +502,14 @@ export const products: Product[] = [
   },
   {
     id: "faraday-bag",
-    name: "Mission Darkness Non-Window Faraday Bag for Phones",
+    name: "Faraday Bag 20 × 12 cm for Phone and Key Fob",
     categoryId: "cyber-shield",
-    benefit: "Total RF shielding for phones and key fobs.",
+    benefit: "Hook-and-loop pouch that blocks phone and key-fob radio signals.",
     description:
-      "Blocks all wireless signals (WiFi, Cellular, GPS, RFID) to prevent tracking and remote hacking.",
+      "A 20 × 12 cm Faraday pouch with a shielding layer and hook-and-loop closure. A phone or car key fob inside is cut off from mobile, Wi-Fi, Bluetooth and GPS signals.",
     trustSignal: "Popular",
     image: "/images/products/mission-darkness-faraday-bag.png",
-    imageAlt: "Mission Darkness non-window faraday bag for phones",
+    imageAlt: "Black Faraday bag for a phone or key fob",
     amazonUrl: getShopifyProductUrl("faraday-bag"),
     price: 71.99, // PLN, Security Mood store price
   },
@@ -528,27 +528,27 @@ export const products: Product[] = [
   },
   {
     id: "portable-safe",
-    name: "Portable Indoor/Outdoor Lock Box Safe",
+    name: "Portable Safe with Steel Cable and 4-Digit Lock",
     categoryId: "home-security",
-    benefit: "Security for valuables in high-traffic or travel areas.",
+    benefit: "Combination lock box that clips to a fixed object with a steel cable.",
     description:
-      "A lightweight but rugged lockbox that anchors to fixed objects, perfect for travel and dorm rooms.",
+      "A portable safe with a 4-digit combination lock and a steel cable about 50 cm long. It holds keys, cards, a phone or documents and is splash-resistant.",
     trustSignal: "Top rated",
     image: "/images/products/safego-portable-safe.png",
-    imageAlt: "Orange SAFEGO portable indoor outdoor lock box safe",
+    imageAlt: "Portable safe with steel security cable",
     amazonUrl: getShopifyProductUrl("portable-safe"),
     price: 159.99, // PLN, Security Mood store price
   },
   {
     id: "webcam-covers",
-    name: "CloudValley Webcam Cover Slide, Ultra-Thin 2 Pack",
+    name: "Ultra-Thin Sliding Webcam Covers, Black and White",
     categoryId: "cyber-shield",
     benefit: "Physical assurance against camera hacking.",
     description:
       "Ultra-thin covers that slide to block your camera, ensuring your privacy is never compromised.",
     trustSignal: "Top rated",
     image: "/images/products/cloudvalley-webcam-cover.png",
-    imageAlt: "CloudValley white ultra-thin webcam cover slide two pack",
+    imageAlt: "Ultra-thin sliding webcam cover",
     amazonUrl: getShopifyProductUrl("webcam-covers"),
     price: 61.99, // PLN, Security Mood store price
   },
@@ -580,14 +580,14 @@ export const products: Product[] = [
   },
   {
     id: "first-aid-kit",
-    name: "Surviveware Waterproof First Aid Kit",
+    name: "150-Piece First Aid Kit in a Waterproof Hard Case",
     categoryId: "emergency-prep",
     benefit: "Comprehensive medical readiness for any terrain.",
     description:
       "An organized, waterproof kit with labeled compartments for fast deployment in high-stress moments.",
     trustSignal: "Top rated",
     image: "/Mini_First_Aid_Kit_150_pcs_Waterproof_Travel_Emergency.png",
-    imageAlt: "Tactical gear layout with red elements",
+    imageAlt: "Red hard-shell waterproof first aid kit",
     amazonUrl: getShopifyProductUrl("first-aid-kit"),
     price: 139.99, // PLN, Security Mood store price
   },
@@ -619,11 +619,11 @@ export const products: Product[] = [
   },
   {
     id: "outdoor-motion-alarm",
-    name: "Guardline Driveway Alarm & Sensor",
+    name: "HTZSAFE Wireless Driveway Alarm with PIR Sensor",
     categoryId: "home-security",
     benefit: "Early warning system for perimeter breaches.",
     description:
-      "Long-range wireless motion sensors that alert you before someone reaches your front door.",
+      "A wireless HTZSAFE KIT1 set with a PIR motion sensor and a plug-in indoor receiver. It signals movement on a driveway, gate or entrance.",
     trustSignal: "Popular",
     image: "/images/products/driveway_alarm.svg",
     imageAlt: "Motion sensor mounted on a post",
@@ -632,11 +632,11 @@ export const products: Product[] = [
   },
   {
     id: "emergency-blanket-set",
-    name: "Swiss Safe Emergency Mylar Blankets",
+    name: "Rhino Rescue Emergency Thermal Blankets, 10 Pack",
     categoryId: "emergency-prep",
-    benefit: "Prevents hypothermia by retaining 90% of body heat.",
+    benefit: "Ten compact thermal blankets for a kit, car or evacuation bag.",
     description:
-      "Space-age blankets that are compact, waterproof, and windproof—essential for every car and go-bag.",
+      "A 10-pack of Rhino Rescue emergency blankets, about 1.6 × 2.1 m, silver-gold. The foil reflects body heat and helps shield from wind and moisture.",
     trustSignal: "Popular",
     image: "/images/products/emergency_blanket.svg",
     imageAlt: "Reflective emergency blanket folded",
@@ -645,11 +645,11 @@ export const products: Product[] = [
   },
   {
     id: "solar-motion-light",
-    name: "Solar Motion Sensor Lights Outdoor",
+    name: "234 LED Solar Motion Sensor Light with Remote and Separate Panel",
     categoryId: "home-security",
     benefit: "Bright perimeter lighting that discourages unwanted approach after dark.",
     description:
-      "A weather-resistant solar light with motion activation for driveways, fences, and side entrances.",
+      "A 234 LED solar light with a separate cable-connected panel, motion sensor, remote control and IP65 housing for an entrance, driveway or garden.",
     trustSignal: "Top rated",
     image: "/Solar_Motion_Sensor_Lights_Outdoor.png",
     imageAlt: "Outdoor wall light illuminating a house exterior at night",
@@ -658,37 +658,37 @@ export const products: Product[] = [
   },
   {
     id: "window-alarm-kit",
-    name: "GE Personal Security Window and Door Alarm, 2 Pack",
+    name: "KERUI 90 dB Window and Door Alarm, 2 Pack",
     categoryId: "home-security",
-    benefit: "Budget-friendly first-line alert for windows, patio doors, and rentals.",
+    benefit: "Magnetic opening sensors that sound about 90 dB, mounted with tape.",
     description:
-      "A simple peel-and-stick alarm set that adds instant sound-based deterrence without tools or drilling.",
+      "A KERUI 2-pack of magnetic window and door alarms. When the two parts separate, the alarm sounds about 90 dB. Each unit uses 3 LR44 batteries, included.",
     trustSignal: "Popular",
     image: "/images/products/ge-window-door-alarm.png",
-    imageAlt: "GE Personal Security magnetic window and door alarm two pack",
+    imageAlt: "KERUI magnetic window and door alarm two pack",
     amazonUrl: getShopifyProductUrl("window-alarm-kit"),
     price: 66.99, // PLN, Security Mood store price
   },
   {
     id: "door-wedge-alarm",
-    name: "Sabre 120 dB Wedge Door Stop Security Alarm",
+    name: "125 dB Door Wedge Alarm, 2 Pack",
     categoryId: "home-security",
-    benefit: "Fast, rental-friendly protection for bedroom doors and hotel stays.",
+    benefit: "Door wedges that sound about 125 dB when pressed, no installation.",
     description:
-      "A compact wedge alarm that reinforces an entry point and sounds a loud alert when pressure is applied.",
+      "A 2-pack of door wedge alarms, about 12.5 × 4.5 × 4 cm. Slide a wedge under an inward-opening door; pressure triggers an alert of about 125 dB.",
     trustSignal: "Editor favorite",
     image: "/images/products/sabre-door-wedge-alarm.png",
-    imageAlt: "Sabre 120 dB wedge door stop security alarm with warning decals",
+    imageAlt: "Door wedge alarm placed under a door",
     amazonUrl: getShopifyProductUrl("door-wedge-alarm"),
     price: 99.99, // PLN, Security Mood store price
   },
   {
     id: "hidden-camera-detector",
-    name: "AI Hidden Camera Detector, Anti-Spy Camera Finder RF Signal",
+    name: "Baseus Hidden Camera Detector with Optical Filter and IR Sensor",
     categoryId: "cyber-shield",
     benefit: "Quick visual privacy checks for rentals, changing rooms, and travel stays.",
     description:
-      "A portable detector that helps reveal suspicious lenses so you can stay confident in unfamiliar spaces.",
+      "A Baseus detector with an optical filter, infrared sensor, LED flashlight and a vibration alarm for a door handle. It is an optical detector, not an RF finder.",
     trustSignal: "Top rated",
     image:
       "/Hidden_Camera_Detector.png",
@@ -698,11 +698,11 @@ export const products: Product[] = [
   },
   {
     id: "rfid-passport-wallet",
-    name: "RFID Passport Holder Travel Wallet – Secure Organizer for Cards, Cash & Documents^",
+    name: "HOMEFISH RFID Passport Holder Travel Wallet",
     categoryId: "cyber-shield",
     benefit: "Protects passports, cards, and travel documents in one slim organizer.",
     description:
-      "A slim RFID-blocking wallet built for airports, hotels, and everyday carry when you want secure, organized travel.",
+      "A HOMEFISH PU passport holder with card slots, RFID shielding and an elastic closure. It keeps a passport, cards and small documents together.",
     trustSignal: "Popular",
     image:
       "/RFID_Passport_Holder_Travel_Wallet.png",
@@ -743,32 +743,32 @@ export const products: Product[] = [
 export const productProofById: Record<string, ProductProof> = {
   "biometric-smart-lock": {
     rating: 4.9,
-    reviews: "1,200+ positive reviews",
+    reviews: "Store listing",
     socialProof: "Popular right now",
     highlights: [
-      "3D fingerprint scanner with 0.2s response time",
-      "AES-128 encryption protecting your data",
-      "Simple 15-minute installation",
+      "Opens with fingerprint, code, card, app or mechanical key",
+      "Tuya Bluetooth handle lock, black ZSF3 variant",
+      "Handle can be set for left- or right-opening doors",
     ],
   },
   "mini-spy-camera-4k": {
     rating: 4.8,
-    reviews: "8,500+ satisfied customers",
+    reviews: "Store listing",
     socialProof: "Trending on social media",
     highlights: [
-      "4K Ultra HD resolution",
-      "Invisible IR LEDs for night vision mode",
-      "AI-assisted motion detection",
+      "1080p live view over Wi-Fi",
+      "Magnetic mount, motion detection and night mode",
+      "Built-in battery or USB cable power",
     ],
   },
   "anti-theft-smart-backpack": {
     rating: 5.0,
-    reviews: "Tested by 10,000+ travelers",
+    reviews: "Store listing",
     socialProof: "Most saved on Pinterest this week",
     highlights: [
-      "Patented hidden-zipper system",
-      "Cut-resistant Kevlar-blend fabric",
-      "RFID-blocking pocket for credit cards",
+      "Fits a laptop up to 15.6 inches",
+      "TSA combination lock and hidden rear pocket",
+      "USB pass-through and luggage strap",
     ],
   },
 
@@ -784,12 +784,12 @@ export const productProofById: Record<string, ProductProof> = {
   },
   "personal-safety-alarm": {
     rating: 4.9,
-    reviews: "22,400+ reviews",
+    reviews: "Store listing",
     socialProof: "Trending on social media",
     highlights: [
-      "Deafening alarm attracts immediate attention",
-      "TSA-approved for safe air travel",
-      "Swappable batteries last up to 40 minutes of use",
+      "About 130 dB alert when the pin is pulled",
+      "Built-in LED flashlight",
+      "Key ring and lanyard, about 30 g",
     ],
   },
   "hardware-security-key": {
@@ -804,12 +804,12 @@ export const productProofById: Record<string, ProductProof> = {
   },
   "solar-emergency-radio": {
     rating: 4.9,
-    reviews: "13,000+ reviews",
+    reviews: "Store listing",
     socialProof: "Limited-time favorite",
     highlights: [
-      "Massive 5000mAh built-in battery",
-      "5-way charging for total grid independence",
-      "NOAA All Hazards weather alerts included",
+      "5000 mAh battery with USB power-bank output",
+      "Charging by crank, solar panel or USB",
+      "AM / FM / NOAA bands, digital display and LED flashlight",
     ],
   },
   "smart-door-lock": {
@@ -864,12 +864,12 @@ export const productProofById: Record<string, ProductProof> = {
   },
   "faraday-bag": {
     rating: 4.6,
-    reviews: "7,021 ratings",
+    reviews: "Store listing",
     socialProof: "Trending on social media",
     highlights: [
-      "Non-window Faraday bag for phones",
-      "Blocks cellular, Wi-Fi, GPS, RFID, and Bluetooth",
-      "Built for device shielding and digital forensics",
+      "Size 20 × 12 cm for a phone or key fob",
+      "Hook-and-loop closure",
+      "Shielding layer blocks radio signals when fully closed",
     ],
   },
   "emergency-food-supply": {
@@ -884,22 +884,22 @@ export const productProofById: Record<string, ProductProof> = {
   },
   "portable-safe": {
     rating: 4.5,
-    reviews: "3,859 ratings",
+    reviews: "Store listing",
     socialProof: "Most loved by routine creators",
     highlights: [
-      "Key and 3-digit combination access",
-      "Portable indoor/outdoor lock box",
-      "Bright orange body for travel and beach use",
+      "4-digit combination lock, no key",
+      "Steel cable about 50 cm long",
+      "Outer size about 24 × 14 × 5.8 cm",
     ],
   },
   "webcam-covers": {
     rating: 4.6,
-    reviews: "54,147 ratings",
+    reviews: "Store listing",
     socialProof: "Popular right now",
     highlights: [
-      "Ultra-thin 0.023 inch slide design",
-      "White 2-pack for laptops, tablets, and desktops",
-      "Physical camera privacy in one motion",
+      "Ultra-thin sliding cover, about 0.7 mm",
+      "Black and white covers in the set",
+      "Fits laptop, monitor, tablet or phone cameras",
     ],
   },
   "rfid-wallet": {
@@ -924,12 +924,12 @@ export const productProofById: Record<string, ProductProof> = {
   },
   "first-aid-kit": {
     rating: 4.9,
-    reviews: "15,000+ reviews",
+    reviews: "Store listing",
     socialProof: "Most saved on Pinterest this week",
     highlights: [
-      "ANSI and OSHA compliant medical supplies",
-      "Internal organization for fast access",
-      "Rugged 600D polyester case",
+      "150 pieces in a hard waterproof EVA case",
+      "Case about 16.5 × 12.5 × 7 cm, about 0.33 kg",
+      "Carabiner for attaching to a backpack",
     ],
   },
   "tactical-flashlight": {
@@ -954,72 +954,72 @@ export const productProofById: Record<string, ProductProof> = {
   },
   "outdoor-motion-alarm": {
     rating: 4.5,
-    reviews: "8,300+ reviews",
+    reviews: "Store listing",
     socialProof: "Popular right now",
     highlights: [
-      "1/4 mile wireless transmission range",
-      "Weatherproof sensors (IP65 rated)",
-      "Expandable with up to 16 sensors",
+      "HTZSAFE KIT1: PIR sensor and plug-in receiver",
+      "Receiver uses an EU mains plug",
+      "Sensor batteries are not included",
     ],
   },
   "emergency-blanket-set": {
     rating: 4.8,
-    reviews: "12,900+ reviews",
+    reviews: "Store listing",
     socialProof: "Most loved by routine creators",
     highlights: [
-      "Durable, tear-resistant insulation",
-      "Highly reflective for signal rescue",
-      "Fits easily in glove box or pocket",
+      "10 emergency blankets in the set",
+      "About 1.6 × 2.1 m, silver-gold",
+      "Foil reflects body heat and helps block wind",
     ],
   },
   "solar-motion-light": {
     rating: 4.7,
-    reviews: "18,200+ reviews",
+    reviews: "Store listing",
     socialProof: "Popular right now",
     highlights: [
-      "Brightens dark entry points automatically",
-      "Helps deter unwanted approach after sunset",
-      "Weather-ready for outdoor security coverage",
+      "234 white LEDs",
+      "Separate solar panel on a cable, IP65 housing",
+      "Motion sensor and remote control",
     ],
   },
   "window-alarm-kit": {
     rating: 4.5,
-    reviews: "16,800 ratings",
+    reviews: "Store listing",
     socialProof: "Trending on social media",
     highlights: [
-      "2-pack magnetic window/door alarm",
-      "Battery-operated with batteries included",
-      "115 dB alarm for DIY home protection",
+      "KERUI magnetic 2-pack",
+      "About 90 dB when the sensor parts separate",
+      "Tape mounting, 3 LR44 batteries included per alarm",
     ],
   },
   "door-wedge-alarm": {
     rating: 4.4,
-    reviews: "6,962 ratings",
+    reviews: "Store listing",
     socialProof: "Limited-time favorite",
     highlights: [
-      "120 dB wireless wedge door stop alarm",
-      "Audible up to 1,500 ft",
-      "Compact for home, travel, apartment, or dorm",
+      "About 125 dB alert",
+      "2-pack, about 12.5 × 4.5 × 4 cm",
+      "On/off switch and sensitivity adjustment",
     ],
   },
   "hidden-camera-detector": {
     rating: 4.5,
-    reviews: "7,600+ reviews",
+    reviews: "Store listing",
     socialProof: "Most saved on Pinterest this week",
     highlights: [
-      "Helps reveal suspicious lenses in unfamiliar spaces",
-      "Perfect for rentals, changing rooms, and hotels",
-      "Simple privacy scan for peace of mind on the go",
+      "Optical filter to spot lens reflections",
+      "Infrared detection, LED flashlight",
+      "Vibration alarm when hung on a door handle",
     ],
   },
   "rfid-passport-wallet": {
     rating: 4.7,
-    reviews: "11,100+ reviews",
+    reviews: "Store listing",
     socialProof: "Popular right now",
     highlights: [
-      "Keeps travel documents organized and protected",
-      "Blocks RFID skimming in airports and transit hubs",
-      "Slim profile fits easily into carry-on bags",
+      "HOMEFISH PU passport holder",
+      "Card slots and RFID shielding",
+      "Elastic closure, grey BlackA variant",
     ],
   },
   "portable-power-station": {

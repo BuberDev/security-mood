@@ -2,6 +2,7 @@ import { getEditorialArticles } from "@/lib/editorial-articles";
 import { SITE_URL } from "@/lib/site";
 import { articles, products } from "@/lib/site-data";
 import { getProductSeo } from "@/lib/product-seo";
+import { shopCategories } from "@/lib/shop-categories";
 import { translationCatalog } from "@/lib/i18n/catalog";
 
 export const dynamic = "force-static";
@@ -68,6 +69,9 @@ ${productLines}
 - [English product library](${SITE_URL}/en/favorites)
 - [Sklep (PL)](${SITE_URL}/pl/shop)
 - [Shop (EN)](${SITE_URL}/en/shop)
+- [Kategorie produktów (PL)](${SITE_URL}/pl/categories)
+- [Product categories (EN)](${SITE_URL}/en/categories)
+${shopCategories.map((category) => `- [${category.h1.pl}](${SITE_URL}/pl/categories/${category.id}) / [${category.h1.en}](${SITE_URL}/en/categories/${category.id})`).join("\n")}
 - [Zestawy przygotowawcze (PL)](${SITE_URL}/pl/landing)
 - [Prep kits (EN)](${SITE_URL}/en/landing)
 - [XML sitemap](${SITE_URL}/sitemap.xml)

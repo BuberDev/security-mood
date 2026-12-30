@@ -9,6 +9,8 @@ import { getRequestLocale } from "@/lib/i18n/request";
 import { translateText } from "@/lib/i18n/messages";
 import { getCatalogShopProducts } from "@/lib/shop-data";
 import { formatPlnPrice, isShopifyStoreOffer } from "@/lib/commerce";
+import { getShopCardHref } from "@/lib/shop-canonical";
+import { shopCategories } from "@/lib/shop-categories";
 
 const shopProducts = getCatalogShopProducts();
 
@@ -49,7 +51,9 @@ export default async function ShopPage() {
             className="text-4xl md:text-6xl font-semibold text-white mb-6"
             style={{ fontFamily: "'Playfair Display', Georgia, serif" }}
           >
-            <T text="Your Essential Gear" />
+            {locale === "pl"
+              ? "Sklep Security Mood: alarmy, blokady drzwi i sprzęt awaryjny"
+              : "Security Mood shop: alarms, door bars and emergency gear"}
           </h1>
           <p className="text-base md:text-lg max-w-xl mx-auto" style={{ color: "#a8a8a8" }}>
             <T text="Professional-grade security products for when you need them most." />
@@ -76,6 +80,27 @@ export default async function ShopPage() {
         </Container>
       </section>
 
+      <section className="border-b border-white/10 py-10 px-4">
+        <Container>
+          <p className="max-w-3xl text-sm leading-relaxed" style={{ color: "#a8a8a8" }}>
+            {locale === "pl"
+              ? "Karty poniżej prowadzą do stron produktów. Zakup w sklepie Security Mood albo u sprzedawcy partnerskiego zostaje na przycisku Kup teraz na karcie produktu."
+              : "The cards below open product pages. Buying from the Security Mood store or an affiliate seller stays on the Buy button on the product page."}
+          </p>
+          <div className="mt-6 flex flex-wrap gap-3">
+            {shopCategories.map((category) => (
+              <LocalizedLink
+                key={category.id}
+                href={`/categories/${category.id}`}
+                className="rounded-full border border-white/15 px-4 py-2 text-sm text-white hover:border-[#c9a96e]"
+              >
+                {category.h1[locale]}
+              </LocalizedLink>
+            ))}
+          </div>
+        </Container>
+      </section>
+
       {/* Products */}
       <section className="py-16 px-4">
         <Container>
@@ -84,6 +109,7 @@ export default async function ShopPage() {
               const cardClassName =
                 "group block rounded-2xl border border-white/10 overflow-hidden hover:border-white/25 transition-all duration-300";
               const cardStyle = { background: "rgb(255 255 255 / 0.02)" };
+              const detailsHref = getShopCardHref(product.id);
               const cardContent = (
                 <>
                   {/* Image */}
@@ -179,25 +205,10 @@ export default async function ShopPage() {
                 </>
               );
 
-              if (product.price > 0) {
-                return (
-                  <a
-                    key={product.id}
-                    href={product.shopifyUrl}
-                    target="_blank"
-                    rel="noopener noreferrer sponsored"
-                    className={cardClassName}
-                    style={cardStyle}
-                  >
-                    {cardContent}
-                  </a>
-                );
-              }
-
               return (
                 <LocalizedLink
                   key={product.id}
-                  href={product.shopifyUrl}
+                  href={detailsHref}
                   className={cardClassName}
                   style={cardStyle}
                 >

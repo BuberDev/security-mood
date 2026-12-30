@@ -26,8 +26,9 @@ const nav = [
   { href: "/", label: "Home" },
   { href: "/blog", label: "Guides" },
   { href: "/shop", label: "Shop" },
+  { href: "/categories", label: "Categories" },
+  { href: "/favorites", label: "Products" },
   { href: "/landing", label: "Prep Kits" },
-  { href: "/favorites", label: "Deployments" },
 ];
 
 export function SiteHeader({ searchProducts }: SiteHeaderProps) {
