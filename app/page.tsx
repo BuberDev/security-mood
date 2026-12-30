@@ -10,6 +10,7 @@ import { Card } from "@/components/ui/card";
 import { Heading } from "@/components/heading";
 import { InlineCtaPanel } from "@/components/inline-cta-panel";
 import { LandingPageCard } from "@/components/landing-page-card";
+import { LocalizedLink } from "@/components/localized-link";
 import { FadeIn } from "@/components/motion/fade-in";
 import { NewsletterBlock } from "@/components/newsletter-block";
 import { ProductCard } from "@/components/product-card";
@@ -29,6 +30,7 @@ import { getRequestLocale } from "@/lib/i18n/request";
 
 import { breadcrumbLabels, generateBreadcrumbsJsonLd, localizedAbsoluteUrl, toAbsoluteUrl, toJsonLd } from "@/lib/seo";
 import { categories, getAmazonFavorites, getFeaturedArticles, getLandingPages, siteMeta } from "@/lib/site-data";
+import { shopCategories } from "@/lib/shop-categories";
 
 export async function generateMetadata(): Promise<Metadata> {
   const locale = await getRequestLocale();
@@ -207,6 +209,11 @@ export default async function HomePage() {
                 className="font-heading text-5xl sm:text-6xl md:text-7xl lg:text-7xl xl:text-8xl leading-[1.05] text-white font-medium relative z-10"
                 style={{ textShadow: "0 0 40px rgba(0,0,0,1), 0 0 20px rgba(0,0,0,1), 0 4px 8px rgba(0,0,0,0.8)" }}
               >
+                <span className="mb-4 block font-sans text-sm font-semibold uppercase tracking-[0.18em] text-amber-400 sm:text-base">
+                  {locale === "pl"
+                    ? "Security Mood: alarmy, blokady drzwi i ochrona domu"
+                    : "Security Mood: alarms, door locks and home security"}
+                </span>
                 <T text="Be Prepared" /> <br className="hidden sm:block" />
                 <span className="text-slate-200"><T text="Be Safe." /></span>
               </h1>
@@ -235,6 +242,63 @@ export default async function HomePage() {
 
         </Container>
       </section>
+
+      <Section className="border-b border-white/10 py-12 md:py-16">
+        <Container>
+          <Heading
+            eyebrow={locale === "pl" ? "Ochrona domu i bezpieczeństwo osobiste" : "Home security and personal safety"}
+            title={
+              locale === "pl"
+                ? "Alarm na okno i drzwi, blokada drzwi, sejf i detektor kamer"
+                : "Window alarms, door bars, safes and camera detectors"
+            }
+            description={
+              locale === "pl"
+                ? "Security Mood zbiera produkty pod konkretne zakupy: alarm do mieszkania, blokadę drzwi antywłamaniową, sejf domowy, detektor ukrytych kamer i alarm osobisty. Poniżej są kategorie z kartami produktów i poradnikami."
+                : "Security Mood groups products around specific purchases: apartment alarms, door barricade locks, home safes, hidden camera detectors and personal alarms. The categories below link to product pages and guides."
+            }
+          />
+          <div className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            {shopCategories.map((category) => (
+              <LocalizedLink
+                key={category.id}
+                href={`/categories/${category.id}`}
+                className="rounded-2xl border border-white/12 bg-white/[0.02] p-5 transition-colors hover:border-accent-gold/50"
+              >
+                <h3 className="font-heading text-2xl text-text-primary">{category.h1[locale]}</h3>
+                <p className="mt-2 text-sm leading-relaxed text-text-secondary">{category.description[locale]}</p>
+              </LocalizedLink>
+            ))}
+          </div>
+          <p className="mt-8 max-w-3xl text-base leading-relaxed text-text-secondary">
+            {locale === "pl" ? (
+              <>
+                Szukasz alarmu na okno i drzwi? Zobacz{" "}
+                <LocalizedLink href="/favorites/window-alarm-kit" className="text-accent-gold hover:text-text-primary">
+                  alarm KERUI 90 dB w zestawie 2 sztuk
+                </LocalizedLink>
+                {" "}albo przejdź do{" "}
+                <LocalizedLink href="/favorites" className="text-accent-gold hover:text-text-primary">
+                  pełnej listy produktów
+                </LocalizedLink>
+                .
+              </>
+            ) : (
+              <>
+                Looking for a window and door alarm? See the{" "}
+                <LocalizedLink href="/favorites/window-alarm-kit" className="text-accent-gold hover:text-text-primary">
+                  KERUI 90 dB 2-pack
+                </LocalizedLink>
+                {" "}or open the{" "}
+                <LocalizedLink href="/favorites" className="text-accent-gold hover:text-text-primary">
+                  full product list
+                </LocalizedLink>
+                .
+              </>
+            )}
+          </p>
+        </Container>
+      </Section>
 
       <Section className="border-b border-white/10 py-8 md:py-10">
         <Container>
