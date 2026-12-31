@@ -25,10 +25,8 @@ const trackingCookieOptions = {
 export function proxy(request: NextRequest) {
   const host = (request.headers.get("host") ?? "").toLowerCase().split(":")[0];
   if (REDIRECT_HOSTS.has(host)) {
-    const target = new URL(
-      request.nextUrl.pathname + request.nextUrl.search,
-      "https://securitymood.com"
-    );
+    const pathname = request.nextUrl.pathname === "/" ? "/en" : request.nextUrl.pathname;
+    const target = new URL(pathname + request.nextUrl.search, "https://securitymood.com");
     return NextResponse.redirect(target, 308);
   }
 
@@ -39,7 +37,11 @@ export function proxy(request: NextRequest) {
 
   let response: NextResponse;
 
-  if (!pathnameLocale && !isNonLocalizedRoute) {
+  if (!pathnameLocale && isUnknownLanguagePrefix(pathname)) {
+    const requestHeaders = new Headers(request.headers);
+    requestHeaders.set("x-security-mood-locale", defaultLocale);
+    response = NextResponse.next({ request: { headers: requestHeaders } });
+  } else if (!pathnameLocale && !isNonLocalizedRoute) {
     const cookieLocale = request.cookies.get(localeCookieName)?.value;
     const locale = isLocale(cookieLocale)
       ? cookieLocale
@@ -95,6 +97,11 @@ export function proxy(request: NextRequest) {
   }
 
   return response;
+}
+
+function isUnknownLanguagePrefix(pathname: string) {
+  const firstSegment = pathname.split("/")[1]?.toLowerCase() ?? "";
+  return /^[a-z]{2}$/.test(firstSegment) && !isLocale(firstSegment) && firstSegment !== "go";
 }
 
 function getPreferredLocale(acceptLanguage: string | null): Locale {

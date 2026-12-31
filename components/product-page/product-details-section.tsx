@@ -3,10 +3,10 @@ import { ArrowRight, BookOpen } from "lucide-react";
 import { Container } from "@/components/container";
 import { LocalizedLink } from "@/components/localized-link";
 import { Section } from "@/components/section";
-import { getEditorialArticle } from "@/lib/editorial-articles";
+import { getGuideInfo } from "@/lib/guide-info";
 import type { Locale } from "@/lib/i18n/config";
 import type { ProductSeoEntry } from "@/lib/product-seo";
-import { articles, getCategoryById, landingPages, products, type CategoryId } from "@/lib/site-data";
+import { getCategoryById, products, type CategoryId } from "@/lib/site-data";
 import { getProductSeo } from "@/lib/product-seo";
 import { getShopCategoriesForProduct } from "@/lib/shop-categories";
 import { translateText } from "@/lib/i18n/messages";
@@ -18,20 +18,13 @@ type Props = {
   categoryId: CategoryId;
 };
 
-function guideInfo(slug: string, locale: Locale): { href: string; title: string } | null {
-  const editorial = getEditorialArticle(slug);
-  if (editorial) return { href: `/blog/${slug}`, title: editorial.locales[locale].title };
-  const article = articles.find((item) => item.slug === slug);
-  if (article) return { href: `/blog/${slug}`, title: translateText(locale, article.title) };
-  const landing = landingPages.find((item) => item.slug === slug);
-  if (landing) return { href: `/landing/${slug}`, title: translateText(locale, landing.title) };
-  return null;
-}
-
 /** Product-specific, localized explanation: how to use, limitations, related guides and category links. */
 export function ProductDetailsSection({ productId, seo, locale, categoryId }: Props) {
   const pl = locale === "pl";
-  const guides = seo.guides.map((slug) => guideInfo(slug, locale)).filter((g): g is { href: string; title: string } => Boolean(g));
+  const guides = seo.guides
+    .map((slug) => getGuideInfo(slug, locale))
+    .filter((g): g is { href: string; title: string } => Boolean(g))
+    .filter((guide, index, list) => list.findIndex((item) => item.href === guide.href) === index);
   const category = getCategoryById(categoryId);
   const siblings = products
     .filter((p) => p.categoryId === categoryId && p.id !== productId)

@@ -11,12 +11,13 @@ import { breadcrumbLabels, generateBreadcrumbsJsonLd, toAbsoluteUrl, toJsonLd } 
 import { getCatalogShopProducts, getShopProductById } from "@/lib/shop-data";
 import { getProductOfferJsonLd } from "@/lib/product-offer";
 import { getShopCanonicalPath } from "@/lib/shop-canonical";
+import { getProductById } from "@/lib/site-data";
 
 type Props = { params: Promise<{ productId: string }> };
 
-export async function generateStaticParams() {
-  return [];
-}
+// Shop product URLs 301 to favorites in next.config.ts. Keep this route dynamic so a
+// request that still reaches the page can redirect or 404 instead of throwing 500.
+export const dynamic = "force-dynamic";
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { productId } = await params;
@@ -38,9 +39,6 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
 export default async function ShopProductPage({ params }: Props) {
   const { productId } = await params;
-  const product = getShopProductById(productId);
-  if (!product) notFound();
-
   const locale = await getRequestLocale();
   const canonicalPath = getShopCanonicalPath(productId);
 
@@ -48,10 +46,12 @@ export default async function ShopProductPage({ params }: Props) {
     permanentRedirect(localizePathname(canonicalPath, locale));
   }
 
-  // Canonical page for these lives at /favorites/[productId] instead.
-  if (product.hideFromShopCatalog) {
+  if (getProductById(productId) || getShopProductById(productId)?.hideFromShopCatalog) {
     permanentRedirect(localizePathname(`/favorites/${productId}`, locale));
   }
+
+  const product = getShopProductById(productId);
+  if (!product) notFound();
   const seo = shopPageSeo[product.id];
   const related = getCatalogShopProducts().filter((p) => p.id !== product.id).slice(0, 2);
   const pageUrl = toAbsoluteUrl(localizePathname(`/shop/${product.id}`, locale));

@@ -3,27 +3,18 @@ import { ArrowRight } from "lucide-react";
 import { Container } from "@/components/container";
 import { LocalizedLink } from "@/components/localized-link";
 import { Section } from "@/components/section";
-import { getEditorialArticle } from "@/lib/editorial-articles";
+import { getGuideInfo } from "@/lib/guide-info";
 import type { Locale } from "@/lib/i18n/config";
-import { translateText } from "@/lib/i18n/messages";
 import { shopPageSeo } from "@/lib/product-seo";
-import { articles, landingPages } from "@/lib/site-data";
-
-function guideInfo(slug: string, locale: Locale) {
-  const editorial = getEditorialArticle(slug);
-  if (editorial) return { href: `/blog/${slug}`, title: editorial.locales[locale].title };
-  const article = articles.find((item) => item.slug === slug);
-  if (article) return { href: `/blog/${slug}`, title: translateText(locale, article.title) };
-  const landing = landingPages.find((item) => item.slug === slug);
-  if (landing) return { href: `/landing/${slug}`, title: translateText(locale, landing.title) };
-  return null;
-}
 
 export function ShopPageIntro({ productId, locale }: { productId: string; locale: Locale }) {
   const seo = shopPageSeo[productId];
   if (!seo) return null;
   const pl = locale === "pl";
-  const guides = seo.guides.map((slug) => guideInfo(slug, locale)).filter((g) => g !== null);
+  const guides = seo.guides
+    .map((slug) => getGuideInfo(slug, locale))
+    .filter((g) => g !== null)
+    .filter((guide, index, list) => list.findIndex((item) => item.href === guide.href) === index);
 
   return (
     <Section className="border-t border-white/10">

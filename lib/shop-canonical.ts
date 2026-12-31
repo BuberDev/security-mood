@@ -14,5 +14,5 @@ export function getShopCanonicalPath(productId: string) {
 }
 
 export function getShopCardHref(productId: string) {
-  return getShopCanonicalPath(productId) ?? `/shop/${productId}`;
+  return getShopCanonicalPath(productId) ?? `/favorites/${productId}`;
 }
