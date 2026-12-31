@@ -2488,6 +2488,24 @@ export const consolidatedLandingSlugs = new Set([
   "blackout-home-security-plan",
 ]);
 
+export const consolidatedLandingRedirects: Record<string, string> = {
+  "crisis-readiness-72-hour-checklist": "crisis-readiness-kit",
+  "bug-out-bag-essentials-checklist": "bug-out-bag-essentials",
+  "shelter-in-place-readiness-guide": "shelter-in-place-kit",
+  "emergency-vehicle-kit-winter-guide": "emergency-vehicle-kit",
+  "blackout-home-security-plan": "power-outage-readiness",
+};
+
+export function getCanonicalLandingSlug(slug: string) {
+  return consolidatedLandingRedirects[slug] ?? slug;
+}
+
+export function getCanonicalLandingPage(slug: string) {
+  const canonicalSlug = getCanonicalLandingSlug(slug);
+  if (consolidatedLandingSlugs.has(canonicalSlug)) return undefined;
+  return landingPages.find((page) => page.slug === canonicalSlug);
+}
+
 export function getLandingPages() {
   return landingPages
     .filter((page) => !consolidatedLandingSlugs.has(page.slug))

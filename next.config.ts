@@ -55,6 +55,16 @@ const nextConfig: NextConfig = {
           statusCode: 301 as const,
         },
       ]),
+      {
+        source: "/:locale(en|pl)/shop/:productId",
+        destination: "/:locale/favorites/:productId",
+        statusCode: 301 as const,
+      },
+      {
+        source: "/shop/:productId",
+        destination: "/en/favorites/:productId",
+        statusCode: 301 as const,
+      },
     ];
   },
   turbopack: {

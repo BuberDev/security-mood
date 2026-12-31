@@ -1,7 +1,7 @@
 import {
   getArticleBySlug,
+  getCanonicalLandingPage,
   getCategoryById,
-  getLandingPageBySlug,
   getProductById,
   type CategoryId,
 } from "@/lib/site-data";
@@ -156,7 +156,7 @@ export function resolvePinTargetHref(target: PinTarget) {
   }
 
   if (target.type === "landing") {
-    const landingPage = getLandingPageBySlug(target.slug);
+    const landingPage = getCanonicalLandingPage(target.slug);
     return landingPage ? `/landing/${landingPage.slug}` : "/landing";
   }
 
