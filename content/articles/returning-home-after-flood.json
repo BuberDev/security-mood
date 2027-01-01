@@ -1,0 +1,455 @@
+{
+  "version": 1,
+  "topicKey": "returning-home-after-flood",
+  "slug": "returning-home-after-flood",
+  "status": "published",
+  "categoryId": "home-security",
+  "publishedAt": "2027-01-01",
+  "updatedAt": "2027-01-01",
+  "heroImage": "/images/blog/editorial/home-security-audit-hero.webp",
+  "author": {
+    "name": "Security Mood Research Desk",
+    "role": {
+      "en": "Security and resilience editorial team",
+      "pl": "Redakcja bezpieczeństwa i odporności"
+    },
+    "credentials": {
+      "en": "Guidance reviewed against public primary sources; no certification or laboratory testing is claimed.",
+      "pl": "Porady zweryfikowane na podstawie publicznych źródeł pierwotnych; redakcja nie deklaruje certyfikatów ani testów laboratoryjnych."
+    }
+  },
+  "internalLinks": [
+    {
+      "href": "/blog/generator-carbon-monoxide-safety",
+      "label": {
+        "en": "Generator Safety During a Power Outage: How to Prevent Carbon Monoxide Poisoning",
+        "pl": "Bezpieczne używanie generatora podczas awarii prądu: jak uniknąć zatrucia tlenkiem węgla"
+      }
+    },
+    {
+      "href": "/blog/safe-water-after-emergency-advisory",
+      "label": {
+        "en": "How to use water safely during an emergency advisory",
+        "pl": "Jak bezpiecznie korzystać z wody podczas komunikatu kryzysowego"
+      }
+    },
+    {
+      "href": "/blog/backup-power-home-emergency",
+      "label": {
+        "en": "Safe backup power for a home emergency: compare options and build a practical checklist",
+        "pl": "Bezpieczne zasilanie awaryjne domu: porównanie rozwiązań i praktyczna lista kontrolna"
+      }
+    },
+    {
+      "href": "/blog/home-security-audit-checklist",
+      "label": {
+        "en": "Evidence-based home security audit checklist: inspect, prioritize and verify",
+        "pl": "Lista audytu bezpieczeństwa domu oparta na dowodach: sprawdź, ustal priorytety i zweryfikuj"
+      }
+    }
+  ],
+  "productIds": [
+    "tactical-flashlight",
+    "first-aid-kit"
+  ],
+  "locales": {
+    "en": {
+      "title": "A safety checklist before returning to a flooded home",
+      "excerpt": "Wait for the official all-clear, then check power, gas, mold, sewage, food and water in the right order. A calm checklist based on CDC, Ready.gov and EPA guidance.",
+      "heroAlt": "Person inspecting the entrance and walls of a house before going back inside after a flood",
+      "quickAnswer": "Go back only after local authorities say it is safe, and in daylight with a flashlight, never candles. If the building looks damaged, wait for an inspection. Do not touch the power while standing in water, leave at once if you smell gas, air the house out for at least 30 minutes, assume mold after several closed days, and throw out food the water touched.",
+      "keyTakeaways": [
+        "Return only when authorities say it is safe, and if the structure looks damaged, wait until a building inspector has examined it.",
+        "Never switch power on or off, or use an electrical tool, while standing in water; have an electrician check the system before the power goes back on.",
+        "If you smell gas, turn off the main valve if you can, open windows, leave immediately and do not create any spark.",
+        "After several days closed up, air the house for at least 30 minutes before staying, and assume there is mold and possibly sewage.",
+        "Run generators and petrol pumps only outdoors, at least about 6 metres (20 feet) from doors, windows and vents."
+      ],
+      "methodology": "The Security Mood Research Desk compared public flood recovery guidance from the U.S. Centers for Disease Control and Prevention, Ready.gov (FEMA) and the U.S. Environmental Protection Agency, all checked on 2027-01-01. These are U.S. public sources, so emergency numbers, inspection services and insurance rules differ where you live. This is general safety guidance, not a structural, electrical or medical assessment of your home; local authorities and qualified professionals take priority.",
+      "sections": [
+        {
+          "id": "before-you-go-back",
+          "heading": "Before you go back: wait for the all-clear and plan the visit",
+          "answer": "Returning too early is one of the biggest risks after a flood. Ready.gov advises going home only when authorities say it is safe, and the CDC adds that a visibly damaged house should not be entered until a building inspector has examined it. Plan the first visit as a short, daylight inspection.",
+          "paragraphs": [
+            "Follow official instructions from your local authorities rather than neighbours or social media. Ready.gov also recommends avoiding driving except in emergencies, because roads can be undermined and floodwater can hide debris, open drains or downed power lines that electrically charge the water. Do not wade through floodwater to reach your door if you can avoid it.",
+            "The CDC suggests returning during the day so that you do not need to use lights inside. Bring battery-powered flashlights or lanterns instead of candles, gas lanterns or torches, because a gas leak and an open flame are a dangerous combination. Charge your phone beforehand and tell someone when you are going and when you expect to be back.",
+            "Look at the building from the outside first. Sagging roofs, shifted walls, large cracks, a porch pulled away from the house or doors that suddenly stick can all point to structural damage. If anything looks wrong, stay out and arrange an inspection; a few more days of waiting is better than a collapse."
+          ],
+          "bullets": [
+            "Official all-clear from local authorities for your street or area",
+            "Daylight visit, flashlight and spare batteries, no candles or open flames",
+            "Rubber boots, heavy work gloves and protective clothing",
+            "Phone charged, someone told about your plan, no children on the first visit"
+          ],
+          "image": {
+            "src": "/images/blog/editorial/home-security-audit-door-inspection.webp",
+            "alt": "Person checking a front door frame and walls for damage before entering a house",
+            "caption": "Inspect the outside first. If the structure looks damaged, wait for a building inspector before you go in."
+          },
+          "sourceIds": [
+            "ready-floods",
+            "cdc-reentering"
+          ]
+        },
+        {
+          "id": "power-and-gas",
+          "heading": "Electricity and gas: the first hazards to control",
+          "answer": "Water and electricity are the most immediate danger inside a flooded home. Switch off the main power only if you can reach it from a dry spot, never while standing in water, and call an electrician otherwise. If you smell gas, leave at once without creating a spark.",
+          "paragraphs": [
+            "According to the CDC, if there is standing water in the house and you can turn off the main power from a dry location, do it, even if that delays cleaning. If reaching the switch would mean stepping into water, call an electrician to turn it off instead. The CDC warning is blunt: never turn power on or off yourself, or use an electric tool or appliance, while standing in water.",
+            "Before the power goes back on, have an electrician check the electrical system. All appliances and equipment must be completely dry before they return to service, and a qualified electrician should check anything you are unsure about. Ready.gov adds a simple rule for the whole clean-up: do not touch electrical equipment if it is wet or if you are standing in water.",
+            "Gas needs a different reaction. If you smell gas or suspect a leak, the CDC advises turning off the main gas valve, opening the windows and leaving immediately. Then notify the gas company, the police or the fire service. Do not turn on lights or do anything that could cause a spark, and do not return until you are told it is safe."
+          ],
+          "table": {
+            "headers": [
+              "Situation",
+              "What to do",
+              "What not to do"
+            ],
+            "rows": [
+              [
+                "Standing water, main switch reachable from a dry spot",
+                "Turn off the main power",
+                "Do not step into the water to reach it"
+              ],
+              [
+                "Main switch only reachable through water",
+                "Call an electrician",
+                "Do not touch the panel or any appliance"
+              ],
+              [
+                "Smell of gas or suspected leak",
+                "Close the main valve if possible, open windows, leave, call the gas company or emergency services",
+                "No lights, switches, lighters or phones used inside"
+              ],
+              [
+                "Power is about to be restored",
+                "Have an electrician check the system and dry every appliance first",
+                "Do not plug in wet equipment"
+              ]
+            ]
+          },
+          "sourceIds": [
+            "cdc-reentering",
+            "ready-floods"
+          ]
+        },
+        {
+          "id": "mold-and-sewage",
+          "heading": "Air the house out and assume mold and sewage",
+          "answer": "A house that was flooded and closed for several days should be treated as if it already has mold, and floodwater may also have carried sewage. Air it out for at least 30 minutes before staying, protect your skin and lungs, and keep vulnerable people away.",
+          "paragraphs": [
+            "The CDC recommends that if the house has been closed up for several days, you enter briefly to open doors and windows and let it air out for at least 30 minutes before you stay for any length of time. The same guidance says to assume a flooded house that was closed for several days has mold, and that a flooded home may also be contaminated with sewage, which can make people sick.",
+            "Ready.gov advises wearing heavy work gloves, protective clothing and boots during clean-up and using appropriate face coverings or masks when cleaning mold or debris. People with asthma or other lung conditions, and people with weakened immune systems, should not enter buildings with indoor water leaks or mold that can be seen or smelled. Children should not take part in disaster clean-up work.",
+            "Be alert for animals too. Ready.gov warns that snakes and other animals may have entered the house. Open cupboards, move piles and lift debris slowly, using a tool rather than your hands where you cannot see. The EPA's flooded homes guidance also flags other health hazards that can be disturbed during repairs, including asbestos and lead paint in older buildings, so check before you start tearing out walls or floors."
+          ],
+          "bullets": [
+            "Open doors and windows and wait at least 30 minutes before staying inside",
+            "Gloves, boots, protective clothing and a suitable mask for mold and debris",
+            "Keep children and people with lung conditions or weak immunity away",
+            "Check for asbestos or lead paint in older homes before removing materials"
+          ],
+          "image": {
+            "src": "/images/blog/survival_kit_checklist.svg",
+            "alt": "Checklist of protective equipment and supplies for cleaning a home after a flood",
+            "caption": "Protective gear comes before clean-up: gloves, boots, protective clothing and a mask suitable for mold and debris."
+          },
+          "sourceIds": [
+            "cdc-reentering",
+            "ready-floods",
+            "epa-flooded-homes"
+          ]
+        },
+        {
+          "id": "drying-and-generators",
+          "heading": "Drying out safely, including generators and pumps",
+          "answer": "Dry the house as soon as it is safe to limit mold, but never let the drying equipment become the next hazard. Petrol generators, pumps and pressure washers must run outdoors, at least about 6 metres from doors, windows and vents, because carbon monoxide can kill.",
+          "paragraphs": [
+            "Once an electrician has confirmed it is safe to use the power, the CDC suggests removing standing water with a wet-dry vacuum, a water transfer pump or a sump pump, while wearing rubber boots. If the weather allows, open windows and doors. Use fans and dehumidifiers, placing fans at a window or door so they blow air outwards rather than spreading mold spores through the house.",
+            "Do not switch on a flooded heating, ventilation or air-conditioning system until a professional experienced in mold clean-up has checked and cleaned it. The CDC explains that running a contaminated system can spread mold throughout the home. Outside, make sure gutters and the slope of the ground send rainwater away from the house so the basement can dry.",
+            "If there is no safe power, a portable generator can run pumps and fans, but only outdoors. The CDC says never to run a petrol engine inside a home, basement, garage, carport, porch or any enclosed or partly enclosed space, or less than 20 feet (about 6 metres) from a door, window or vent, even with the windows open. Connecting a generator to household wiring without an approved automatic transfer device is a fire risk and can endanger line workers restoring power."
+          ],
+          "image": {
+            "src": "/images/blog/portable_power_station_guide.png",
+            "alt": "Portable power equipment set up outdoors away from the windows and doors of a house",
+            "caption": "Run generators and petrol pumps outdoors only, at least about 6 metres from doors, windows and vents."
+          },
+          "sourceIds": [
+            "cdc-reentering",
+            "cdc-carbon-monoxide"
+          ]
+        },
+        {
+          "id": "food-water-and-records",
+          "heading": "Food, drinking water and what to keep",
+          "answer": "Anything the floodwater touched is suspect. Throw away food that may have been in contact with flood or storm water, follow local advice before drinking tap water, test a private well, and decide methodically what to clean, keep or remove.",
+          "paragraphs": [
+            "The CDC tells households to throw away food that may have touched flood or storm water, perishable food that was not kept cold during a power outage, and anything with an unusual smell, colour or texture. Unsafe food can make you sick even when it looks, smells and tastes normal, so the rule is simple: when in doubt, throw it out.",
+            "Floodwater can contaminate drinking water supplies, including private wells. Follow local guidance on whether tap water is safe, and get a private well tested before use. Until you know, use bottled, boiled or treated water for drinking, cooking, brushing teeth, washing dishes, making ice and preparing baby formula. Your local health authority can give specific instructions for boiling or treating water.",
+            "For everything else, the EPA's flooded homes guidance covers which items to keep, clean or remove, how to remove standing water, how to deal with wet walls and floors, and how to dispose of debris, along with information for renters. Before you throw out damaged belongings, photograph the rooms and items and check what your insurer or landlord needs; Ready.gov links to flood insurance claim resources for this reason."
+          ],
+          "bullets": [
+            "Discard food that touched floodwater or warmed up during the outage",
+            "Use bottled, boiled or treated water until local authorities confirm tap water is safe",
+            "Test a private well before using it after a flood",
+            "Photograph damage before removal and ask your insurer or landlord what they need"
+          ],
+          "sourceIds": [
+            "cdc-reentering",
+            "epa-flooded-homes",
+            "ready-floods"
+          ],
+          "productId": "first-aid-kit"
+        }
+      ],
+      "faq": [
+        {
+          "question": "How long should I wait before going back into a flooded house?",
+          "answer": "Wait until local authorities say it is safe for your area. If the building shows signs of damage, the CDC advises not going in until a building inspector has examined it. Once inside, air a house that was closed for days for at least 30 minutes before staying."
+        },
+        {
+          "question": "Can I turn the electricity back on myself once the water is gone?",
+          "answer": "It is safer not to. The CDC recommends having an electrician check the electrical system before the power is turned on again, and all appliances must be completely dry before use. Never touch switches or equipment while standing in water."
+        },
+        {
+          "question": "Is it safe to run a generator in the garage with the door open?",
+          "answer": "No. The CDC says never to run a petrol generator, pump or pressure washer inside a home, basement, garage, carport or porch, even with doors and windows open. Keep it outdoors and at least 20 feet, about 6 metres, from doors, windows and vents."
+        },
+        {
+          "question": "Do I need to throw away food in sealed packaging?",
+          "answer": "The CDC's rule is to discard food that may have come into contact with flood or storm water, perishables that were not kept cold, and anything that looks or smells unusual. If you are not sure whether an item is safe, throw it out, because contaminated food can look normal."
+        }
+      ],
+      "sources": [
+        {
+          "id": "cdc-reentering",
+          "title": "Safety Guidelines: Reentering Your Flooded Home",
+          "publisher": "Centers for Disease Control and Prevention (CDC)",
+          "url": "https://www.cdc.gov/floods/safety/reentering-your-flooded-home-safety.html",
+          "accessedAt": "2027-01-01"
+        },
+        {
+          "id": "ready-floods",
+          "title": "Floods",
+          "publisher": "Ready.gov (FEMA)",
+          "url": "https://www.ready.gov/floods",
+          "accessedAt": "2027-01-01"
+        },
+        {
+          "id": "epa-flooded-homes",
+          "title": "Flooded Homes Cleanup Guidance",
+          "publisher": "U.S. Environmental Protection Agency (EPA)",
+          "url": "https://www.epa.gov/flooded-homes",
+          "accessedAt": "2027-01-01"
+        },
+        {
+          "id": "cdc-carbon-monoxide",
+          "title": "Carbon Monoxide Poisoning",
+          "publisher": "Centers for Disease Control and Prevention (CDC)",
+          "url": "https://www.cdc.gov/carbon-monoxide/index.html",
+          "accessedAt": "2027-01-01"
+        }
+      ]
+    },
+    "pl": {
+      "title": "Lista bezpieczeństwa przed powrotem do domu po powodzi",
+      "excerpt": "Poczekaj na oficjalną zgodę, a potem sprawdź prąd, gaz, pleśń, ścieki, żywność i wodę we właściwej kolejności. Spokojna lista oparta na wytycznych CDC, Ready.gov i EPA.",
+      "heroAlt": "Osoba sprawdzająca wejście i ściany domu przed powrotem do środka po powodzi",
+      "quickAnswer": "Wracaj dopiero, gdy lokalne władze uznają to za bezpieczne, za dnia i z latarką, nigdy ze świeczką. Jeśli budynek wygląda na uszkodzony, poczekaj na inspekcję. Nie dotykaj instalacji, stojąc w wodzie, wyjdź natychmiast, gdy czujesz gaz, wietrz dom co najmniej 30 minut, zakładaj obecność pleśni i wyrzuć żywność, której dotknęła woda.",
+      "keyTakeaways": [
+        "Wracaj tylko po komunikacie władz, że jest bezpiecznie, a przy widocznych uszkodzeniach poczekaj, aż budynek obejrzy inspektor budowlany.",
+        "Nigdy nie włączaj ani nie wyłączaj prądu i nie używaj elektronarzędzi, stojąc w wodzie; przed ponownym włączeniem zasilania instalację musi sprawdzić elektryk.",
+        "Jeśli czujesz gaz, zakręć główny zawór, jeśli możesz, otwórz okna, natychmiast wyjdź i unikaj jakiejkolwiek iskry.",
+        "Dom zamknięty przez kilka dni wietrz co najmniej 30 minut, zanim w nim zostaniesz, i zakładaj, że jest tam pleśń, a być może także ścieki.",
+        "Agregaty i pompy spalinowe uruchamiaj wyłącznie na zewnątrz, co najmniej ok. 6 metrów od drzwi, okien i otworów wentylacyjnych."
+      ],
+      "methodology": "Redakcja Security Mood porównała publiczne wytyczne dotyczące powrotu do domu po powodzi opublikowane przez amerykańskie Centra Kontroli i Prewencji Chorób (CDC), Ready.gov (FEMA) oraz Agencję Ochrony Środowiska USA (EPA); wszystkie sprawdzono 2027-01-01. To źródła amerykańskie, więc numery alarmowe, służby inspekcyjne i zasady ubezpieczeń w Polsce są inne. W razie zagrożenia dzwoń pod 112 i stosuj się do komunikatów gminy oraz służb. To ogólne porady bezpieczeństwa, a nie ocena konstrukcji, instalacji czy zdrowia w Twoim domu.",
+      "sections": [
+        {
+          "id": "before-you-go-back",
+          "heading": "Zanim wrócisz: poczekaj na zgodę służb i zaplanuj wizytę",
+          "answer": "Zbyt wczesny powrót to jedno z największych zagrożeń po powodzi. Ready.gov zaleca wracać do domu dopiero wtedy, gdy władze uznają, że jest bezpiecznie, a CDC dodaje, że do widocznie uszkodzonego budynku nie należy wchodzić przed oceną inspektora budowlanego. Pierwszą wizytę zaplanuj jako krótką, dzienną inspekcję.",
+          "paragraphs": [
+            "Kieruj się oficjalnymi komunikatami lokalnych władz, a nie informacjami od sąsiadów czy z mediów społecznościowych. Ready.gov radzi też unikać jazdy samochodem poza nagłymi sytuacjami, bo drogi mogą być podmyte, a woda może ukrywać gruz, otwarte studzienki lub zerwane przewody, które elektryzują wodę. Jeśli to możliwe, nie brodź w wodzie powodziowej, żeby dojść do drzwi.",
+            "CDC sugeruje powrót w ciągu dnia, aby w środku nie trzeba było używać oświetlenia. Zabierz latarki lub lampy na baterie zamiast świec, lamp gazowych czy pochodni, bo wyciek gazu i otwarty ogień to groźne połączenie. Wcześniej naładuj telefon i powiedz komuś, kiedy jedziesz i kiedy planujesz wrócić.",
+            "Najpierw obejrzyj budynek z zewnątrz. Zapadnięty dach, przesunięte ściany, duże pęknięcia, odspojony ganek albo drzwi, które nagle się zacinają, mogą świadczyć o uszkodzeniu konstrukcji. Jeśli coś budzi wątpliwości, nie wchodź i zorganizuj inspekcję; kilka dni czekania jest lepsze niż zawalenie."
+          ],
+          "bullets": [
+            "Oficjalna zgoda lokalnych władz na powrót na Twoją ulicę lub do okolicy",
+            "Wizyta za dnia, latarka i zapasowe baterie, żadnych świec ani otwartego ognia",
+            "Gumowe buty, grube rękawice robocze i odzież ochronna",
+            "Naładowany telefon, ktoś zna Twój plan, dzieci nie uczestniczą w pierwszej wizycie"
+          ],
+          "image": {
+            "src": "/images/blog/editorial/home-security-audit-door-inspection.webp",
+            "alt": "Osoba sprawdzająca ościeżnicę drzwi i ściany domu przed wejściem do środka",
+            "caption": "Najpierw oceń budynek z zewnątrz. Jeśli konstrukcja wygląda na uszkodzoną, poczekaj na inspektora budowlanego."
+          },
+          "sourceIds": [
+            "ready-floods",
+            "cdc-reentering"
+          ]
+        },
+        {
+          "id": "power-and-gas",
+          "heading": "Prąd i gaz: pierwsze zagrożenia do opanowania",
+          "answer": "Woda i prąd to najbardziej bezpośrednie niebezpieczeństwo w zalanym domu. Wyłącz główne zasilanie tylko wtedy, gdy sięgniesz do wyłącznika z suchego miejsca, nigdy stojąc w wodzie; w przeciwnym razie wezwij elektryka. Jeśli czujesz gaz, wyjdź od razu i nie wywołuj iskry.",
+          "paragraphs": [
+            "Według CDC, jeśli w domu stoi woda, a do głównego wyłącznika da się dojść z suchego miejsca, należy wyłączyć zasilanie, nawet jeśli opóźni to sprzątanie. Jeśli dojście do wyłącznika wymagałoby wejścia do wody, trzeba wezwać elektryka. Ostrzeżenie CDC jest jednoznaczne: nigdy nie włączaj ani nie wyłączaj prądu samodzielnie i nie używaj urządzeń elektrycznych, stojąc w wodzie.",
+            "Zanim prąd zostanie ponownie włączony, instalację powinien sprawdzić elektryk. Wszystkie urządzenia muszą być całkowicie suche, zanim wrócą do użytku, a w razie wątpliwości warto zlecić ich kontrolę wykwalifikowanemu elektrykowi. Ready.gov dodaje prostą zasadę na cały czas sprzątania: nie dotykaj sprzętu elektrycznego, jeśli jest mokry albo jeśli stoisz w wodzie.",
+            "Gaz wymaga innej reakcji. Jeśli czujesz gaz lub podejrzewasz wyciek, CDC zaleca zakręcić główny zawór, otworzyć okna i natychmiast wyjść. Potem powiadom pogotowie gazowe lub służby ratunkowe, w Polsce także pod numerem 112. Nie zapalaj światła i nie rób niczego, co mogłoby wywołać iskrę, a do domu wróć dopiero, gdy służby potwierdzą, że jest bezpiecznie."
+          ],
+          "table": {
+            "headers": [
+              "Sytuacja",
+              "Co zrobić",
+              "Czego nie robić"
+            ],
+            "rows": [
+              [
+                "Stojąca woda, wyłącznik dostępny z suchego miejsca",
+                "Wyłącz główne zasilanie",
+                "Nie wchodź do wody, żeby do niego dojść"
+              ],
+              [
+                "Wyłącznik dostępny tylko przez wodę",
+                "Wezwij elektryka",
+                "Nie dotykaj rozdzielnicy ani urządzeń"
+              ],
+              [
+                "Zapach gazu lub podejrzenie wycieku",
+                "Zakręć zawór, jeśli możesz, otwórz okna, wyjdź, zadzwoń na pogotowie gazowe lub 112",
+                "Nie używaj w środku światła, włączników, zapalniczek ani telefonu"
+              ],
+              [
+                "Zasilanie ma wrócić",
+                "Zleć elektrykowi kontrolę instalacji i osusz wszystkie urządzenia",
+                "Nie podłączaj mokrego sprzętu"
+              ]
+            ]
+          },
+          "sourceIds": [
+            "cdc-reentering",
+            "ready-floods"
+          ]
+        },
+        {
+          "id": "mold-and-sewage",
+          "heading": "Przewietrz dom i zakładaj obecność pleśni oraz ścieków",
+          "answer": "Dom zalany i zamknięty przez kilka dni trzeba traktować tak, jakby już była w nim pleśń, a woda powodziowa mogła przynieść także ścieki. Przed dłuższym pobytem wietrz co najmniej 30 minut, chroń skórę i płuca, a osoby szczególnie wrażliwe trzymaj z daleka.",
+          "paragraphs": [
+            "CDC zaleca, aby w domu zamkniętym przez kilka dni wejść na chwilę, otworzyć drzwi i okna i wietrzyć go co najmniej 30 minut, zanim zostanie się dłużej. Te same wytyczne mówią, że zalany dom zamknięty przez kilka dni należy uznać za zagrzybiony, a zalane mieszkanie może być też skażone ściekami, które mogą wywołać choroby.",
+            "Ready.gov radzi nosić podczas sprzątania grube rękawice robocze, odzież ochronną i buty, a przy usuwaniu pleśni i gruzu używać odpowiedniej maseczki lub osłony twarzy. Osoby z astmą lub innymi chorobami płuc oraz z osłabioną odpornością nie powinny wchodzić do budynków z przeciekami lub pleśnią, którą widać albo czuć. Dzieci nie powinny brać udziału w sprzątaniu po katastrofie.",
+            "Uważaj też na zwierzęta. Ready.gov ostrzega, że do domu mogły dostać się węże i inne zwierzęta. Szafki, sterty rzeczy i gruz odsłaniaj powoli, a tam, gdzie nie widzisz, używaj narzędzia zamiast dłoni. Wytyczne EPA dla zalanych domów wskazują też inne zagrożenia, które można uwolnić podczas remontu, w tym azbest i farby ołowiowe w starszych budynkach, więc sprawdź to przed skuwaniem ścian czy podłóg."
+          ],
+          "bullets": [
+            "Otwórz drzwi i okna i odczekaj co najmniej 30 minut, zanim zostaniesz w środku",
+            "Rękawice, buty, odzież ochronna i maseczka odpowiednia do pleśni oraz pyłu",
+            "Dzieci i osoby z chorobami płuc lub słabą odpornością trzymaj z daleka",
+            "W starszym domu sprawdź obecność azbestu lub farb ołowiowych przed usuwaniem materiałów"
+          ],
+          "image": {
+            "src": "/images/blog/survival_kit_checklist.svg",
+            "alt": "Lista środków ochrony i zapasów potrzebnych do sprzątania domu po powodzi",
+            "caption": "Najpierw ochrona, potem sprzątanie: rękawice, buty, odzież ochronna i maseczka odpowiednia do pleśni i pyłu."
+          },
+          "sourceIds": [
+            "cdc-reentering",
+            "ready-floods",
+            "epa-flooded-homes"
+          ]
+        },
+        {
+          "id": "drying-and-generators",
+          "heading": "Bezpieczne osuszanie, w tym agregaty i pompy",
+          "answer": "Osusz dom jak najszybciej, gdy jest to bezpieczne, aby ograniczyć pleśń, ale nie pozwól, by sprzęt do osuszania stał się kolejnym zagrożeniem. Agregaty, pompy i myjki spalinowe muszą pracować na zewnątrz, co najmniej ok. 6 metrów od drzwi, okien i wentylacji, bo tlenek węgla zabija.",
+          "paragraphs": [
+            "Gdy elektryk potwierdzi, że można korzystać z prądu, CDC sugeruje usuwać stojącą wodę odkurzaczem do pracy na mokro i sucho, pompą do przepompowywania wody lub pompą zatapialną, pracując w gumowych butach. Jeśli pogoda pozwala, otwórz okna i drzwi. Używaj wentylatorów i osuszaczy, ustawiając wentylatory w oknie lub drzwiach tak, by wydmuchiwały powietrze na zewnątrz, zamiast roznosić zarodniki pleśni po domu.",
+            "Nie włączaj zalanej instalacji grzewczej, wentylacyjnej ani klimatyzacji, dopóki nie sprawdzi i nie wyczyści jej fachowiec z doświadczeniem w usuwaniu pleśni. CDC wyjaśnia, że uruchomienie skażonego systemu może rozprowadzić pleśń po całym domu. Na zewnątrz zadbaj, by rynny i spadek terenu odprowadzały deszczówkę od budynku, żeby piwnica mogła wyschnąć.",
+            "Jeśli nie ma bezpiecznego zasilania, pompy i wentylatory może zasilać przenośny agregat, ale wyłącznie na zewnątrz. CDC podkreśla, by nigdy nie uruchamiać silnika benzynowego w domu, piwnicy, garażu, wiacie, na ganku ani w żadnym zamkniętym lub częściowo zamkniętym miejscu, a także bliżej niż 20 stóp (ok. 6 metrów) od drzwi, okien i otworów wentylacyjnych, nawet przy otwartych oknach. Podłączenie agregatu do domowej instalacji bez zatwierdzonego automatycznego przełącznika grozi pożarem i może narazić monterów przywracających zasilanie."
+          ],
+          "image": {
+            "src": "/images/blog/portable_power_station_guide.png",
+            "alt": "Przenośne źródło zasilania ustawione na zewnątrz z dala od okien i drzwi domu",
+            "caption": "Agregaty i pompy spalinowe uruchamiaj tylko na zewnątrz, co najmniej ok. 6 metrów od drzwi, okien i wentylacji."
+          },
+          "sourceIds": [
+            "cdc-reentering",
+            "cdc-carbon-monoxide"
+          ]
+        },
+        {
+          "id": "food-water-and-records",
+          "heading": "Żywność, woda pitna i decyzje, co zatrzymać",
+          "answer": "Wszystko, czego dotknęła woda powodziowa, jest podejrzane. Wyrzuć żywność, która mogła mieć kontakt z wodą, przed piciem wody z kranu poczekaj na komunikat lokalnych służb, zbadaj wodę ze studni i metodycznie zdecyduj, co wyczyścić, zatrzymać lub usunąć.",
+          "paragraphs": [
+            "CDC zaleca wyrzucić żywność, która mogła mieć kontakt z wodą powodziową lub opadową, produkty łatwo psujące się, które nie były schłodzone podczas awarii prądu, oraz wszystko o nietypowym zapachu, kolorze lub konsystencji. Niebezpieczna żywność może zaszkodzić, nawet jeśli wygląda, pachnie i smakuje normalnie, więc zasada jest prosta: w razie wątpliwości wyrzuć.",
+            "Woda powodziowa może skazić źródła wody pitnej, w tym prywatne studnie. Stosuj się do komunikatów lokalnych władz i wodociągów, a wodę z własnej studni zbadaj przed użyciem. Do tego czasu do picia, gotowania, mycia zębów, zmywania, robienia lodu i przygotowywania mleka dla niemowląt używaj wody butelkowanej, przegotowanej lub uzdatnionej. Szczegółowe zalecenia dotyczące gotowania lub uzdatniania wody wydaje lokalny inspektor sanitarny.",
+            "W pozostałych sprawach wytyczne EPA dla zalanych domów opisują, które rzeczy zatrzymać, wyczyścić lub usunąć, jak pozbyć się stojącej wody, co zrobić z mokrymi ścianami i podłogami oraz jak utylizować odpady, a także zawierają informacje dla najemców. Zanim wyrzucisz zniszczone rzeczy, sfotografuj pomieszczenia i przedmioty i sprawdź, czego potrzebuje ubezpieczyciel lub wynajmujący; Ready.gov z tego powodu odsyła do materiałów o zgłaszaniu szkód powodziowych."
+          ],
+          "bullets": [
+            "Wyrzuć żywność, która miała kontakt z wodą lub ogrzała się podczas awarii",
+            "Używaj wody butelkowanej, przegotowanej lub uzdatnionej, dopóki służby nie potwierdzą, że woda z kranu jest bezpieczna",
+            "Zbadaj wodę z prywatnej studni przed użyciem po powodzi",
+            "Sfotografuj szkody przed usunięciem rzeczy i zapytaj ubezpieczyciela lub wynajmującego, czego potrzebuje"
+          ],
+          "sourceIds": [
+            "cdc-reentering",
+            "epa-flooded-homes",
+            "ready-floods"
+          ],
+          "productId": "first-aid-kit"
+        }
+      ],
+      "faq": [
+        {
+          "question": "Jak długo czekać z powrotem do zalanego domu?",
+          "answer": "Poczekaj, aż lokalne władze uznają, że w Twojej okolicy jest bezpiecznie. Jeśli budynek ma oznaki uszkodzeń, CDC radzi nie wchodzić przed oceną inspektora budowlanego. Dom zamknięty przez kilka dni wietrz co najmniej 30 minut, zanim zostaniesz w nim dłużej."
+        },
+        {
+          "question": "Czy mogę sam włączyć prąd, gdy woda już opadła?",
+          "answer": "Bezpieczniej tego nie robić. CDC zaleca, aby przed ponownym włączeniem zasilania instalację sprawdził elektryk, a wszystkie urządzenia były całkowicie suche. Nigdy nie dotykaj włączników ani sprzętu, stojąc w wodzie."
+        },
+        {
+          "question": "Czy agregat może pracować w garażu przy otwartej bramie?",
+          "answer": "Nie. CDC podkreśla, by nigdy nie uruchamiać agregatu, pompy ani myjki spalinowej w domu, piwnicy, garażu, wiacie czy na ganku, nawet przy otwartych drzwiach i oknach. Ustaw go na zewnątrz, co najmniej ok. 6 metrów od drzwi, okien i wentylacji."
+        },
+        {
+          "question": "Czy trzeba wyrzucić żywność w zamkniętych opakowaniach?",
+          "answer": "Zasada CDC mówi, by wyrzucić żywność, która mogła mieć kontakt z wodą powodziową lub opadową, produkty, które nie były schłodzone, oraz wszystko, co wygląda lub pachnie nietypowo. Jeśli nie masz pewności, wyrzuć, bo skażona żywność może wyglądać normalnie."
+        }
+      ],
+      "sources": [
+        {
+          "id": "cdc-reentering",
+          "title": "Safety Guidelines: Reentering Your Flooded Home (zasady bezpiecznego powrotu do zalanego domu)",
+          "publisher": "Centers for Disease Control and Prevention (CDC)",
+          "url": "https://www.cdc.gov/floods/safety/reentering-your-flooded-home-safety.html",
+          "accessedAt": "2027-01-01"
+        },
+        {
+          "id": "ready-floods",
+          "title": "Floods (powodzie)",
+          "publisher": "Ready.gov (FEMA)",
+          "url": "https://www.ready.gov/floods",
+          "accessedAt": "2027-01-01"
+        },
+        {
+          "id": "epa-flooded-homes",
+          "title": "Flooded Homes Cleanup Guidance (sprzątanie zalanego domu)",
+          "publisher": "U.S. Environmental Protection Agency (EPA)",
+          "url": "https://www.epa.gov/flooded-homes",
+          "accessedAt": "2027-01-01"
+        },
+        {
+          "id": "cdc-carbon-monoxide",
+          "title": "Carbon Monoxide Poisoning (zatrucie tlenkiem węgla)",
+          "publisher": "Centers for Disease Control and Prevention (CDC)",
+          "url": "https://www.cdc.gov/carbon-monoxide/index.html",
+          "accessedAt": "2027-01-01"
+        }
+      ]
+    }
+  }
+}
