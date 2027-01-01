@@ -1,6 +1,6 @@
-import Image from "next/image";
 import { ArrowRight, CalendarDays, Clock3 } from "lucide-react";
 
+import { ArticleImage } from "@/components/article-image";
 import { LocalizedLink } from "@/components/localized-link";
 import { T } from "@/components/translated-text";
 import { Badge } from "@/components/ui/badge";
@@ -17,15 +17,13 @@ export function ArticleCard({ article }: ArticleCardProps) {
   return (
     <Card className="group overflow-hidden border-white/12 bg-white/[0.02] transition-all duration-300 hover:-translate-y-1 hover:border-accent-gold/60">
       <LocalizedLink href={`/blog/${article.slug}`} className="block">
-        <div className="relative aspect-[2/3] overflow-hidden">
-          <Image
+        <div className="overflow-hidden bg-black">
+          <ArticleImage
             src={article.heroImage}
             alt={article.heroAlt}
-            fill
             sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
-            className="object-cover transition-transform duration-500 group-hover:scale-105"
+            className="h-auto w-full"
           />
-          <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-black/20 to-transparent" />
         </div>
 
         <div className="space-y-5 p-6">
