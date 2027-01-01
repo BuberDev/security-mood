@@ -44,7 +44,7 @@
     <foreignObject x="30" y="80" width="480" height="200">
       <div xmlns="http://www.w3.org/1999/xhtml" style="color: #ffffff; font-family: 'Inter', sans-serif; text-align: center; display: flex; flex-direction: column; justify-content: center; height: 100%;">
         <h2 style="margin: 0; font-size: 32px; font-weight: 900; letter-spacing: 2px; text-transform: uppercase; line-height: 1.35;">Travel Privacy Kit Guide</h2>
-        <p style="margin: 15px 0 0 0; font-size: 15px; font-weight: 700; color: #D4AF37; letter-spacing: 5px; text-transform: uppercase;">Hotel & Rental Security</p>
+        <p style="margin: 15px 0 0 0; font-size: 15px; font-weight: 700; color: #D4AF37; letter-spacing: 5px; text-transform: uppercase;">Hotel &amp; Rental Security</p>
       </div>
     </foreignObject>
     

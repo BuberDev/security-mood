@@ -2,6 +2,7 @@ import fs from "node:fs";
 import path from "node:path";
 
 import { editorialArticleSchema, type EditorialArticle } from "../../lib/editorial-article";
+import { inspectLocalImage, inspectRemoteImage } from "../../lib/public-image";
 import { products } from "../../lib/site-data";
 import { isApprovedPrimarySource } from "./sources";
 
@@ -12,8 +13,27 @@ function wordCount(value: string) {
   return value.trim().split(/\s+/).filter(Boolean).length;
 }
 
-function publicAssetExists(assetPath: string) {
-  return assetPath.startsWith("/") && fs.existsSync(path.join(projectRoot, "public", assetPath.slice(1)));
+function articleImagePaths(article: EditorialArticle) {
+  return [
+    article.heroImage,
+    ...Object.values(article.locales).flatMap((content) =>
+      content.sections.flatMap((section) => (section.image ? [section.image.src] : []))
+    ),
+  ];
+}
+
+async function validateArticleImages(article: EditorialArticle) {
+  const failures: string[] = [];
+  for (const imagePath of [...new Set(articleImagePaths(article))]) {
+    if (/^https?:\/\//i.test(imagePath)) {
+      const remoteFailure = await inspectRemoteImage(imagePath);
+      if (remoteFailure) failures.push(remoteFailure);
+      continue;
+    }
+    const localFailure = inspectLocalImage(imagePath);
+    if (localFailure) failures.push(localFailure);
+  }
+  return failures;
 }
 
 function validateEditorialRules(article: EditorialArticle) {
@@ -22,7 +42,8 @@ function validateEditorialRules(article: EditorialArticle) {
 
   if (!article.productIds.every((id) => productIds.has(id))) failures.push("contains an unknown productId");
   if (new Date(article.updatedAt) < new Date(article.publishedAt)) failures.push("updatedAt precedes publishedAt");
-  if (!publicAssetExists(article.heroImage)) failures.push(`hero image does not exist: ${article.heroImage}`);
+  const heroImageFailure = inspectLocalImage(article.heroImage);
+  if (heroImageFailure) failures.push(`hero ${heroImageFailure}`);
 
   for (const locale of ["en", "pl"] as const) {
     const content = article.locales[locale];
@@ -39,7 +60,10 @@ function validateEditorialRules(article: EditorialArticle) {
     if (new Set(sectionImages).size < 2) failures.push(`${locale} must use at least 2 distinct section images`);
     for (const section of content.sections) {
       if (!section.sourceIds.every((id) => sourceIds.has(id))) failures.push(`${locale}/${section.id} references an unknown source`);
-      if (section.image && !publicAssetExists(section.image.src)) failures.push(`${locale}/${section.id} image does not exist: ${section.image.src}`);
+      if (section.image) {
+        const imageFailure = inspectLocalImage(section.image.src);
+        if (imageFailure) failures.push(`${locale}/${section.id} ${imageFailure}`);
+      }
     }
   }
 
@@ -75,6 +99,8 @@ async function main() {
     const article = editorialArticleSchema.parse(raw);
     if (`${article.slug}.json` !== fileName) throw new Error(`${fileName}: filename must match slug`);
     validateEditorialRules(article);
+    const imageFailures = await validateArticleImages(article);
+    if (imageFailures.length) throw new Error(`${article.slug}:\n- ${imageFailures.join("\n- ")}`);
     if (process.argv.includes("--network")) await verifySources(article);
     console.log(`✓ ${article.slug} (${article.locales.en.sources.length} EN sources, ${article.locales.pl.sources.length} PL sources)`);
   }

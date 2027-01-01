@@ -5,6 +5,7 @@ import { notFound } from "next/navigation";
 import { ArrowRight, ExternalLink, Flame, Layers3, Star } from "lucide-react";
 
 import { ArticleCard } from "@/components/article-card";
+import { ArticleImage } from "@/components/article-image";
 import { RelatedCommerceBlock } from "@/components/related-commerce-block";
 import { Container } from "@/components/container";
 import { CTAButton } from "@/components/cta-button";
@@ -289,20 +290,17 @@ export default async function ArticlePage({ params }: ArticlePageProps) {
         dangerouslySetInnerHTML={{ __html: toJsonLd(faqJsonLd) }}
       />
       <section className="relative isolate overflow-hidden border-b border-white/10">
-        <div className="relative h-[58vh] min-h-[440px]">
-          <Image
+        <div className="relative flex min-h-[280px] w-full items-center justify-center bg-black">
+          <ArticleImage
             src={article.heroImage}
             alt={article.heroAlt}
-            fill
             priority
-            fetchPriority="high"
             sizes="100vw"
-            className="object-cover"
+            className="mx-auto h-auto max-h-[78vh] w-auto max-w-full object-contain"
           />
-          <div className="absolute inset-0 bg-black/55" />
         </div>
 
-        <Container className="relative -mt-40 pb-14">
+        <Container className="relative pb-14 pt-8">
           <div className="max-w-4xl rounded-[2.5rem] border border-white/12 bg-black/70 p-8 backdrop-blur-sm md:p-10">
             {category ? <Badge><T text={category.name} /></Badge> : null}
             <h1 className="mt-4 font-heading text-4xl leading-tight sm:text-5xl md:text-6xl"><T text={article.title} /></h1>

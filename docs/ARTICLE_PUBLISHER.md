@@ -12,7 +12,7 @@ The publisher creates source-reviewed bilingual articles and releases them throu
 - at least three useful internal links and one relevant product, without fear-based sales copy;
 - `BlogPosting`, `FAQPage`, and `BreadcrumbList` structured data generated from visible content.
 
-The validator rejects incomplete languages, unknown products, non-primary domains, broken source references, invalid dates, and schema violations.
+The validator rejects incomplete languages, unknown products, non-primary domains, broken source references, invalid dates, schema violations, and missing or unreadable article images.
 
 ## Commands
 

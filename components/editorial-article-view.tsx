@@ -2,6 +2,7 @@ import { translateText } from "@/lib/i18n/messages";
 import Image from "next/image";
 import { CheckCircle2, ExternalLink, ShieldCheck } from "lucide-react";
 
+import { ArticleImage } from "@/components/article-image";
 import { Container } from "@/components/container";
 import { RelatedCommerceBlock } from "@/components/related-commerce-block";
 import { LocalizedLink } from "@/components/localized-link";
@@ -105,11 +106,16 @@ export function EditorialArticleView({ article, locale }: EditorialArticleViewPr
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: toJsonLd(articleJsonLd) }} />
       <article>
         <header className="relative isolate overflow-hidden border-b border-white/10">
-          <div className="relative h-[58vh] min-h-[440px]">
-            <Image src={article.heroImage} alt={content.heroAlt} fill priority fetchPriority="high" sizes="100vw" className="object-cover" />
-            <div className="absolute inset-0 bg-gradient-to-t from-black via-black/55 to-black/10" />
+          <div className="relative flex min-h-[280px] w-full items-center justify-center bg-black">
+            <ArticleImage
+              src={article.heroImage}
+              alt={content.heroAlt}
+              priority
+              sizes="100vw"
+              className="mx-auto h-auto max-h-[78vh] w-auto max-w-full object-contain"
+            />
           </div>
-          <Container className="relative -mt-56 pb-14">
+          <Container className="relative pb-14 pt-8">
             <div className="max-w-4xl rounded-[2.5rem] border border-white/12 bg-black/80 p-8 backdrop-blur-md md:p-10">
               {category ? <Badge>{category.name}</Badge> : null}
               <h1 className="mt-4 font-heading text-4xl leading-tight text-text-primary sm:text-5xl md:text-6xl">{content.title}</h1>
@@ -165,15 +171,12 @@ export function EditorialArticleView({ article, locale }: EditorialArticleViewPr
                     </div>
                     {section.image ? (
                       <figure className="mt-8 overflow-hidden rounded-3xl border border-white/10 bg-white/[0.02]">
-                        <div className="relative aspect-[3/2]">
-                          <Image
-                            src={section.image.src}
-                            alt={section.image.alt}
-                            fill
-                            sizes="(min-width: 1024px) 896px, 100vw"
-                            className="object-cover"
-                          />
-                        </div>
+                        <ArticleImage
+                          src={section.image.src}
+                          alt={section.image.alt}
+                          sizes="(min-width: 1024px) 896px, 100vw"
+                          className="h-auto w-full"
+                        />
                         <figcaption className="border-t border-white/10 px-5 py-4 text-sm leading-6 text-text-secondary">
                           {section.image.caption}
                         </figcaption>
